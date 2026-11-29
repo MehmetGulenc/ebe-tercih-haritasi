@@ -174,6 +174,19 @@
     .modal-close { border: none; background: transparent; font-size: 1.5rem; cursor: pointer; color: var(--muted); }
     .modal p, .modal li { font-size: 0.85rem; color: var(--text-2); margin-bottom: 8px; }
     .modal ul { padding-left: 18px; }
+  
+    .radar-wrap { padding: 16px; display: flex; flex-direction: column; gap: 14px; }
+    .radar-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 11px 14px; }
+    .src-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+    .feed-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    @media (max-width: 960px) { .feed-grid { grid-template-columns: 1fr; } }
+    .feed-card { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 13px 15px; display: flex; flex-direction: column; gap: 7px; transition: border-color 0.14s ease; }
+    .feed-card:hover { border-color: var(--brand); }
+    .feed-title { font-size: 0.92rem; font-weight: 700; color: var(--text); text-decoration: none; line-height: 1.35; }
+    .feed-title:hover { color: var(--brand); text-decoration: underline; }
+    .notify-setup { background: linear-gradient(135deg, #ecfeff 0%, #f5f3ff 100%); border: 1px solid #a5f3fc; border-radius: 12px; padding: 12px 15px; font-size: 0.81rem; color: var(--text-2); }
+    .btn.rose-active { background: #be123c; border-color: #be123c; color: #fff; }
+
   </style>
 </head>
 <body>
@@ -189,6 +202,7 @@
       </div>
       <div class="header-controls">
         <input type="text" id="global-search" class="input-text" placeholder="İl, ilçe veya hastane ara..." />
+        <button class="btn" id="jump-radar" style="border-color:#be123c;color:#be123c;font-weight:700;">🔔 EbeRadar (<span id="radar-cnt">...</span>)</button>
         <button class="btn" id="open-news">📰 2026 &amp; 3+1 Kuralları</button>
         <button class="btn" id="open-summary">📊 6 Dönem Trendi</button>
         <button class="btn" id="open-conditions">🏥 ASM vs Hastane</button>
@@ -259,6 +273,8 @@
     <div class="card">
       <div class="tabs">
         <div class="group">
+          <button class="btn" data-tab="radar">📡 EbeRadar Canlı Akış &amp; Bildirimler</button>
+          <button class="btn" data-tab="hospitals">🏗️ Gelecek Hastaneler (2026–2027)</button>
           <button class="btn green-active" data-tab="strategy">🛡️ Sıralama &amp; 30 Tercihim (<span id="slot-cnt">0</span>/30)</button>
           <button class="btn" data-tab="scorer">🎛️ Kişisel Öncelik Skorlayıcı</button>
           <button class="btn" data-tab="compare">⚖️ Yan Yana Kıyas (<span id="cmp-cnt">0</span>/3)</button>
@@ -787,6 +803,8 @@
       document.getElementById("cmp-cnt").textContent = compareIds.length;
       document.getElementById("inst-filters").style.display = activeTab === "insts" ? "flex" : "none";
 
+      if (activeTab === "radar") { renderRadarTab(); return; }
+      if (activeTab === "hospitals") { renderHospitalsTab(); return; }
       if (activeTab === "strategy") {
         wrap.innerHTML = "";
         const sc = SCENARIOS[scenarioKey];
@@ -1077,9 +1095,9 @@
       b.classList.add("active"); colorMode = b.dataset.mode; updateMap();
     });
     document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => {
-      document.querySelectorAll("[data-tab]").forEach(x => { x.classList.remove("active","purple-active","green-active","teal-active"); });
+      document.querySelectorAll("[data-tab]").forEach(x => { x.classList.remove("active","purple-active","green-active","teal-active","rose-active"); });
       const t = b.dataset.tab;
-      b.classList.add(t==="strategy"?"green-active":(t==="scorer"||t==="compare"?"teal-active":(t==="forecast"?"purple-active":"active")));
+      b.classList.add(t==="radar"?"rose-active":(t==="strategy"?"green-active":(t==="scorer"||t==="compare"||t==="hospitals"?"teal-active":(t==="forecast"?"purple-active":"active"))));
       activeTab = t; renderBottom();
     });
     document.getElementById("scenario-select").onchange = e => { scenarioKey = e.target.value; updateMap(); renderDetail(); renderBottom(); };
@@ -1103,7 +1121,154 @@
     document.querySelectorAll("[data-close]").forEach(b => b.onclick = () => document.getElementById(b.dataset.close).classList.remove("open"));
     document.querySelectorAll(".modal-bg").forEach(m => m.onclick = e => { if (e.target === m) m.classList.remove("open"); });
 
-    buildMap(); renderLegend(); renderDetail(); renderBottom(); renderSummaryModal();
+    
+    let radarFeed = null, radarStatus = null, futureHosp = null;
+    let radarCat = "ALL", radarOnlyOfficial = false, hospYear = "ALL";
+
+    async function loadRadarData() {
+      try {
+        const [fRes, sRes, hRes] = await Promise.all([
+          fetch("./data/radar_feed.json?t=" + Date.now()),
+          fetch("./data/source_status.json?t=" + Date.now()),
+          fetch("./data/future_hospitals.json?t=" + Date.now())
+        ]);
+        if (fRes.ok) radarFeed = await fRes.json();
+        if (sRes.ok) radarStatus = await sRes.json();
+        if (hRes.ok) futureHosp = await hRes.json();
+        document.getElementById("radar-cnt").textContent = radarFeed ? radarFeed.items.length : "0";
+        if (activeTab === "radar" || activeTab === "hospitals") renderBottom();
+      } catch (e) {
+        document.getElementById("radar-cnt").textContent = "Yerel";
+      }
+    }
+
+    function renderRadarTab() {
+      const custom = document.getElementById("bottom-custom-area");
+      const wrap = document.getElementById("bottom-table-wrap");
+      wrap.innerHTML = "";
+      if (!radarFeed) {
+        custom.innerHTML = `<div class="radar-wrap"><div class="warn-box">📡 EbeRadar canlı verisi yalnızca yayındaki sitede (<code>https://mehmetgulenc.github.io/ebe-tercih-haritasi/</code>) veya yerel sunucuda yüklenir. GitHub Actions her 30 dakikada otomatik tarama yapar.</div></div>`;
+        return;
+      }
+      const q = norm(document.getElementById("global-search").value);
+      const items = radarFeed.items.filter(it => {
+        if (radarCat !== "ALL" && it.cat !== radarCat) return false;
+        if (radarOnlyOfficial && it.tier !== "official") return false;
+        if (q && !norm(it.title + " " + it.src + " " + it.cat).includes(q)) return false;
+        return true;
+      });
+      const srcHtml = (radarStatus?.sources || []).map(s =>
+        `<span class="badge ${s.ok ? "b-green" : "b-red"}" title="${s.error || ('Bulunan: ' + s.found + ', Eşleşen: ' + s.matched)}">${s.ok ? "●" : "✕"} ${s.name}</span>`
+      ).join("");
+
+      custom.innerHTML = `
+        <div class="radar-wrap">
+          <div class="notify-setup">
+            <strong>🔔 Telefonuna Anlık Bildirim Al (0 TL — 2 Dakikada Kurulum):</strong>
+            GitHub Actions her 30 dakikada bir resmî kaynakları ve haberleri otomatik tarar. Yeni kritik bir ebe alımı / kılavuz / bakan açıklaması (Önem ≥ 70) yakalandığında telefonuna anlık bildirim gelmesi için GitHub deponda <strong>Settings → Secrets and variables → Actions</strong> bölümüne:<br/>
+            • <strong>Telegram için:</strong> <code>TELEGRAM_BOT_TOKEN</code> ve <code>TELEGRAM_CHAT_ID</code> ekle, <em>veya</em><br/>
+            • <strong>ntfy.sh (en kolayı, bot gerekmez):</strong> Telefonuna ücretsiz <em>ntfy</em> uygulamasını kur, gizli bir konu adı seç (örn. <code>eberadar-ozel-9421</code>) ve GitHub Secrets'a <code>NTFY_TOPIC</code> olarak ekle!
+          </div>
+
+          <div class="radar-top">
+            <div>
+              <div style="font-size:0.84rem;font-weight:700;">📡 Son Otomatik Tarama: <span style="color:var(--brand);">${(radarFeed.updated_at || "").replace("T", " ").replace("Z", " UTC")}</span> • Toplam ${radarFeed.items.length} doğrulanmış gelişme</div>
+              <div class="src-pills">${srcHtml}</div>
+            </div>
+            <div class="group">
+              <select id="radar-cat-sel" class="btn" style="padding:5px 9px;">
+                <option value="ALL" ${radarCat==="ALL"?"selected":""}>Tüm Kategoriler (${radarFeed.items.length})</option>
+                <option value="Doğrudan İlgili" ${radarCat==="Doğrudan İlgili"?"selected":""}>🎯 Doğrudan İlgili</option>
+                <option value="Yüksek Önemli Gelişme" ${radarCat==="Yüksek Önemli Gelişme"?"selected":""}>🔥 Yüksek Önemli Gelişme</option>
+                <option value="Potansiyel İstihdam Fırsatı" ${radarCat==="Potansiyel İstihdam Fırsatı"?"selected":""}>🏗️ Potansiyel İstihdam Fırsatı</option>
+                <option value="Mesleki Gelişme" ${radarCat==="Mesleki Gelişme"?"selected":""}>📘 Mesleki Gelişme</option>
+              </select>
+              <label class="toggle-chk"><input type="checkbox" id="chk-radar-off" ${radarOnlyOfficial?"checked":""} /> Sadece Resmî</label>
+            </div>
+          </div>
+
+          <div class="feed-grid">
+            ${items.slice(0, 60).map(it => {
+              const cCls = it.cat==="Doğrudan İlgili" ? "b-red" : (it.cat==="Yüksek Önemli Gelişme" ? "b-purple" : (it.cat==="Potansiyel İstihdam Fırsatı" ? "b-teal" : "b-blue"));
+              const vCls = it.tier==="official" ? "b-green" : "b-gray";
+              return `
+                <div class="feed-card">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
+                    <div style="display:flex;gap:5px;flex-wrap:wrap;">
+                      <span class="badge ${cCls}">${it.cat}</span>
+                      <span class="badge ${vCls}">${it.verify}</span>
+                    </div>
+                    <span class="badge b-gray">Önem: ${it.imp}/100</span>
+                  </div>
+                  <a class="feed-title" href="${it.url}" target="_blank" rel="noopener noreferrer">${it.title} ↗</a>
+                  <div style="font-size:0.77rem;color:var(--text-2);"><strong>💡 Neden ilgilendiriyor?</strong> ${it.why}</div>
+                  <div style="font-size:0.75rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:4px;border-top:1px solid var(--border);">
+                    <span>🏛️ ${it.src}</span>
+                    <span>📅 ${(it.pub || "").slice(0, 16)}</span>
+                  </div>
+                </div>
+              `;
+            }).join("") || '<div style="padding:18px;color:var(--muted);">Bu filtrede haber bulunamadı.</div>'}
+          </div>
+        </div>
+      `;
+      document.getElementById("radar-cat-sel").onchange = e => { radarCat = e.target.value; renderRadarTab(); };
+      document.getElementById("chk-radar-off").onchange = e => { radarOnlyOfficial = e.target.checked; renderRadarTab(); };
+    }
+
+    function renderHospitalsTab() {
+      const custom = document.getElementById("bottom-custom-area");
+      const wrap = document.getElementById("bottom-table-wrap");
+      if (!futureHosp) {
+        custom.innerHTML = `<div class="radar-wrap"><div class="warn-box">🏗️ Gelecek hastaneler verisi yükleniyor...</div></div>`;
+        wrap.innerHTML = "";
+        return;
+      }
+      const q = norm(document.getElementById("global-search").value);
+      const list = futureHosp.hospitals.filter(h => {
+        if (hospYear !== "ALL" && String(h.year) !== hospYear) return false;
+        if (q && !norm(h.name + " " + h.city + " " + h.status).includes(q)) return false;
+        return true;
+      });
+      custom.innerHTML = `
+        <div class="radar-wrap" style="padding-bottom:8px;">
+          <div class="warn-box"><strong>⚠️ Önemli Ayrım:</strong> ${futureHosp.note} <strong>(${futureHosp.summary})</strong></div>
+          <div class="group">
+            <span class="g-label">Planlanan Açılış Yılı:</span>
+            <button class="btn ${hospYear==="ALL"?"active":""}" onclick="hospYear='ALL';renderHospitalsTab()">Tümü (${futureHosp.hospitals.length})</button>
+            <button class="btn ${hospYear==="2026"?"active":""}" onclick="hospYear='2026';renderHospitalsTab()">2026 (Hizmete Alınan / Tamamlanan)</button>
+            <button class="btn ${hospYear==="2027"?"active":""}" onclick="hospYear='2027';renderHospitalsTab()">2027 Hedefli</button>
+          </div>
+        </div>
+      `;
+      wrap.innerHTML = `
+        <table class="data-tbl">
+          <thead><tr><th>İl</th><th>Hastane Adı</th><th>Yatak</th><th>Kadın Doğum / Doğumhane</th><th>Hedef Yıl</th><th>Mevcut Durum</th><th>Ebe İstihdamı Önemi</th><th>Doğruluk</th></tr></thead>
+          <tbody>
+            ${list.map(h => `
+              <tr data-id="${h.pid}">
+                <td><strong>${h.city}</strong></td>
+                <td><strong>${h.name}</strong><div style="font-size:0.74rem;color:var(--muted);">${h.detail}</div></td>
+                <td><strong>${h.beds.toLocaleString("tr-TR")}</strong></td>
+                <td>${h.maternity}</td>
+                <td><span class="badge b-blue">${h.year}</span></td>
+                <td>${h.status}</td>
+                <td><span class="badge b-purple">${h.importance}</span></td>
+                <td><span class="badge b-green">${h.verify}</span></td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      `;
+      wrap.querySelectorAll("tbody tr").forEach(tr => tr.onclick = () => { selectCity(Number(tr.dataset.id)); window.scrollTo({top:0,behavior:"smooth"}); });
+    }
+
+    document.getElementById("jump-radar").onclick = () => {
+      document.querySelector('[data-tab="radar"]').click();
+      document.querySelector('[data-tab="radar"]').scrollIntoView({ behavior: "smooth" });
+    };
+    buildMap(); renderLegend(); renderDetail(); renderBottom(); renderSummaryModal(); loadRadarData();
+    
   </script>
 </body>
 </html>

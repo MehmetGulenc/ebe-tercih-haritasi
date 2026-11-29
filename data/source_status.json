@@ -1,0 +1,115 @@
+{
+  "updated_at": "2026-11-29T19:30:17Z",
+  "sources": [
+    {
+      "id": "osym",
+      "name": "ÖSYM Resmî Duyurular",
+      "url": "https://www.osym.gov.tr/TR,8797/kpss.html",
+      "tier": "official",
+      "ok": false,
+      "found": 0,
+      "matched": 0,
+      "checked_at": "2026-11-29T19:30:17Z",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "yhgm",
+      "name": "Sağlık Bakanlığı YHGM",
+      "url": "https://yhgm.saglik.gov.tr/",
+      "tier": "official",
+      "ok": true,
+      "found": 60,
+      "matched": 0,
+      "checked_at": "2026-11-29T19:30:17Z",
+      "error": null
+    },
+    {
+      "id": "saglik",
+      "name": "T.C. Sağlık Bakanlığı",
+      "url": "https://www.saglik.gov.tr/",
+      "tier": "official",
+      "ok": true,
+      "found": 60,
+      "matched": 0,
+      "checked_at": "2026-11-29T19:30:17Z",
+      "error": null
+    },
+    {
+      "id": "hsgm",
+      "name": "Halk Sağlığı GM (ASM/TSM)",
+      "url": "https://hsgm.saglik.gov.tr/",
+      "tier": "official",
+      "ok": true,
+      "found": 60,
+      "matched": 0,
+      "checked_at": "2026-11-29T19:30:17Z",
+      "error": null
+    },
+    {
+      "id": "resmigazete",
+      "name": "T.C. Resmî Gazete",
+      "url": "https://www.resmigazete.gov.tr/",
+      "tier": "official",
+      "ok": true,
+      "found": 7,
+      "matched": 0,
+      "checked_at": "2026-11-29T19:30:17Z",
+      "error": null
+    },
+    {
+      "id": "aa_guncel",
+      "name": "Anadolu Ajansı (Güncel)",
+      "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
+      "tier": "secondary",
+      "ok": true,
+      "found": 30,
+      "matched": 0,
+      "checked_at": "2026-11-29T19:30:17Z",
+      "error": null
+    },
+    {
+      "id": "trt_saglik",
+      "name": "TRT Haber (Sağlık)",
+      "url": "https://www.trthaber.com/saglik_articles.rss",
+      "tier": "secondary",
+      "ok": true,
+      "found": 40,
+      "matched": 6,
+      "checked_at": "2026-11-29T19:30:17Z",
+      "error": null
+    },
+    {
+      "id": "memurlar",
+      "name": "Memurlar.net",
+      "url": "https://www.memurlar.net/rss/haberler.xml",
+      "tier": "secondary",
+      "ok": false,
+      "found": 0,
+      "matched": 0,
+      "checked_at": "2026-11-29T19:30:17Z",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "gnews_ebe",
+      "name": "Google Haberler (Ebe & Sağlık Atama)",
+      "url": "https://news.google.com/rss/search?q=%22Sa%C4%9Fl%C4%B1k%20Bakanl%C4%B1%C4%9F%C4%B1%22%20%28ebe%20OR%20%22personel%20al%C4%B1m%C4%B1%22%20OR%20%2238%20bin%22%20OR%20%22tercih%20k%C4%B1lavuzu%22%29&hl=tr&gl=TR&ceid=TR:tr",
+      "tier": "secondary",
+      "ok": true,
+      "found": 40,
+      "matched": 33,
+      "checked_at": "2026-11-29T19:30:17Z",
+      "error": null
+    },
+    {
+      "id": "gnews_hosp",
+      "name": "Google Haberler (Yeni Hastane Yatırımları)",
+      "url": "https://news.google.com/rss/search?q=%28%22%C5%9Fehir%20hastanesi%22%20OR%20%22devlet%20hastanesi%22%29%20%28%22a%C3%A7%C4%B1lacak%22%20OR%20%22tamamlan%C4%B1yor%22%20OR%20%222027%22%20OR%20%222028%22%29%20%22Sa%C4%9Fl%C4%B1k%20Bakanl%C4%B1%C4%9F%C4%B1%22&hl=tr&gl=TR&ceid=TR:tr",
+      "tier": "secondary",
+      "ok": true,
+      "found": 16,
+      "matched": 14,
+      "checked_at": "2026-11-29T19:30:17Z",
+      "error": null
+    }
+  ]
+}
