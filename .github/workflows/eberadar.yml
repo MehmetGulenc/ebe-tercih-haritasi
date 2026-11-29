@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '*/30 * * * *'
   workflow_dispatch:
+    inputs:
+      test_notify:
+        description: 'Test bildirimi gönder (true/false)'
+        required: false
+        default: 'false'
 
 permissions:
   contents: write
@@ -25,7 +30,12 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: python3 scraper/radar_scraper.py
+        run: |
+          if [ "${{ github.event.inputs.test_notify }}" = "true" ]; then
+            python3 scraper/radar_scraper.py --test-notify
+          else
+            python3 scraper/radar_scraper.py
+          fi
 
       - name: Yeni veri varsa kaydet ve yayınla
         run: |

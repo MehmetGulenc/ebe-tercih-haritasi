@@ -188,6 +188,21 @@ def send_notifications(new_items):
                 print("ntfy err:", e)
 
 def main():
+    import sys
+    if "--test-notify" in sys.argv:
+        test_item = [{
+            "cat": "Test Bildirimi",
+            "imp": 99,
+            "title": "EbeRadar bildirim sistemi başarıyla bağlandı! Yeni ebe alımı, tercih kılavuzu ve Bakan açıklamaları bu kanaldan anlık gelecek.",
+            "src": "EbeRadar Sistem",
+            "verify": "Aktif",
+            "why": "GitHub Actions 30 dakikalık otomatik tarama ve bildirim hattı doğrulandı.",
+            "url": "https://mehmetgulenc.github.io/ebe-tercih-haritasi/"
+        }]
+        send_notifications(test_item)
+        print("Test notification dispatched.")
+        return
+
     existing = []
     if os.path.exists(FEED_PATH):
         try:
