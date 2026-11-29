@@ -1,124 +1,217 @@
 {
   "updated_at": "2026-11-29",
-  "note": "TBMM Plan ve Bütçe Komisyonu sunumları ve Sağlık Bakanlığı açıklamalarından derlenmiştir. Bir hastanenin açılması kesin yeni ebe kontenjanı anlamına gelmez; potansiyel istihdam fırsatı olarak değerlendirilmelidir.",
+  "note": "TBMM Plan ve Bütçe Komisyonu sunumları ile Sağlık Bakanlığı resmî yatırım programlarından derlenmiştir. Bir hastanenin açılması kesin yeni ebe kontenjanı anlamına gelmez; ebe kontenjanı resmî kılavuzda açıklanmadıkça 'Bilinmiyor' olarak gösterilir.",
   "summary": "2027 yılında 5'i şehir hastanesi olmak üzere toplam 46 yeni hastanenin hizmete alınması hedeflenmektedir.",
   "hospitals": [
     {
       "name": "Samsun Şehir Hastanesi",
       "pid": 55,
       "city": "Samsun",
+      "district": "Canik",
       "type": "Şehir Hastanesi",
       "beds": 1500,
-      "maternity": "Var (Kadın Doğum & Çocuk Kampüsü)",
-      "year": 2026,
+      "maternity": "Var (Kadın Doğum & Çocuk Hastanesi Kampüsü)",
       "status": "Tamamlandı / Hizmete Alınma Süreci",
-      "importance": "Çok Yüksek",
-      "verify": "Resmî Açıklama / Plan",
-      "detail": "Karadeniz'in en büyük sağlık komplekslerinden; 2026–2027 ebe atamalarında Samsun kontenjanını doğrudan etkileyebilecek ana yatırım."
+      "progress": "%95+ (Tamamlanma aşaması)",
+      "first_announced_date": "2025",
+      "latest_target_date": "2026",
+      "actual_open_date": "Kademeli geçiş sürüyor",
+      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor (Kılavuz bekleniyor)",
+      "year": 2026,
+      "verify": "Resmî Plan / Açıklama",
+      "source_url": "https://sygm.saglik.gov.tr/",
+      "last_verified": "2026-11-29",
+      "timeline": [
+        {"date": "2025", "event": "İnşaat ve tıbbi donanım süreçleri hızlandırıldı."},
+        {"date": "2026", "event": "1.500 yataklı tesisin tamamlanarak hizmete alınma süreci duyuruldu."}
+      ]
     },
     {
       "name": "Aydın Şehir Hastanesi",
       "pid": 9,
       "city": "Aydın",
+      "district": "Efeler",
       "type": "Şehir Hastanesi",
       "beds": 1300,
       "maternity": "Var (Kadın Doğum & Çocuk)",
-      "year": 2026,
       "status": "Tamamlandı / Hizmete Alınma Süreci",
-      "importance": "Çok Yüksek",
-      "verify": "Resmî Açıklama / Plan",
-      "detail": "Ege bölgesindeki en büyük yeni şehir hastanesi yatırımlarından; kadın doğum servisleri nedeniyle ebe istihdamı açısından kritik."
+      "progress": "%95+ (Tamamlanma aşaması)",
+      "first_announced_date": "2025",
+      "latest_target_date": "2026",
+      "actual_open_date": "Açılış süreci devam ediyor",
+      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor (Kılavuz bekleniyor)",
+      "year": 2026,
+      "verify": "Resmî Plan / Açıklama",
+      "source_url": "https://sygm.saglik.gov.tr/",
+      "last_verified": "2026-11-29",
+      "timeline": [
+        {"date": "2025", "event": "Fiziki gerçekleşme tamamlanma aşamasına geldi."},
+        {"date": "2026", "event": "1.300 yataklı tesisin 2026 açılış takviminde yer aldığı teyit edildi."}
+      ]
     },
     {
       "name": "Trabzon Şehir Hastanesi",
       "pid": 61,
       "city": "Trabzon",
+      "district": "Ortahisar (Akyazı)",
       "type": "Şehir Hastanesi",
       "beds": 950,
-      "maternity": "Var (Kasım 2026'da Kadın Doğum & Çocuk Poliklinikleri Başladı)",
+      "maternity": "Var (Kadın Doğum & Çocuk Poliklinikleri Kasım 2026'da Açıldı)",
+      "status": "Kademeli Hasta Kabulü Başladı",
+      "progress": "%100 (Kademeli taşınma)",
+      "first_announced_date": "2025",
+      "latest_target_date": "Kasım 2026 (Tam kapasite: 2027 başı)",
+      "actual_open_date": "2026-11 (Kademeli)",
+      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor (Kılavuz bekleniyor)",
       "year": 2026,
-      "status": "Kademeli Hasta Kabulü Başladı (Tam Kapasite 2027 Başı)",
-      "importance": "Çok Yüksek",
       "verify": "Resmî ve Kesinleşmiş",
-      "detail": "Kasım 2026 sonunda kadın doğum ve çocuk birimleriyle kademeli açılış yaptı; tam kapasiteye geçişte ek personel ihtiyacı doğabilir."
+      "source_url": "https://sygm.saglik.gov.tr/",
+      "last_verified": "2026-11-29",
+      "timeline": [
+        {"date": "2025", "event": "900+ yatak kapasiteli proje 2026 açılışına planlandı."},
+        {"date": "2026-11", "event": "Kadın doğum ve çocuk poliklinikleriyle kademeli hasta kabulüne başladı."}
+      ]
     },
     {
       "name": "Ordu Şehir Hastanesi",
       "pid": 52,
       "city": "Ordu",
+      "district": "Altınordu",
       "type": "Şehir Hastanesi",
       "beds": 1200,
       "maternity": "Var",
+      "status": "Hizmete Alındı",
+      "progress": "%100",
+      "first_announced_date": "2025",
+      "latest_target_date": "2026",
+      "actual_open_date": "2026",
+      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor (Kılavuz bekleniyor)",
       "year": 2026,
-      "status": "Hizmete Alındı / Tam Kapasite Geçişi",
-      "importance": "Yüksek",
       "verify": "Resmî ve Kesinleşmiş",
-      "detail": "Doğu Karadeniz'in yeni bölge hastanelerinden; 2026–2027 alımlarında il kontenjanını destekleyebilir."
+      "source_url": "https://sygm.saglik.gov.tr/",
+      "last_verified": "2026-11-29",
+      "timeline": [
+        {"date": "2026", "event": "1.200 yataklı tesis hizmete alındı."}
+      ]
     },
     {
       "name": "Şanlıurfa Şehir Hastanesi",
       "pid": 63,
       "city": "Şanlıurfa",
+      "district": "Eyyübiye",
       "type": "Şehir Hastanesi",
       "beds": 2000,
       "maternity": "Var (Yüksek Doğum Hızı Bölgesi)",
-      "year": 2026,
       "status": "Tamamlandı / Hizmete Alınma Süreci",
-      "importance": "Çok Yüksek",
-      "verify": "Resmî Açıklama / Plan",
-      "detail": "Türkiye'nin en yüksek doğum oranına sahip ilinde 2.000 yataklı dev tesis; yüksek ebe kontenjanı potansiyeli taşır."
+      "progress": "%95+",
+      "first_announced_date": "2025",
+      "latest_target_date": "2026",
+      "actual_open_date": "Açılış süreci devam ediyor",
+      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor (Kılavuz bekleniyor)",
+      "year": 2026,
+      "verify": "Resmî Plan / Açıklama",
+      "source_url": "https://sygm.saglik.gov.tr/",
+      "last_verified": "2026-11-29",
+      "timeline": [
+        {"date": "2026", "event": "2.000 yataklı tesisin tamamlanma ve hizmete alınma süreci bildirildi."}
+      ]
     },
     {
       "name": "Denizli Şehir Hastanesi",
       "pid": 20,
       "city": "Denizli",
+      "district": "Merkezefendi",
       "type": "Şehir Hastanesi",
       "beds": 1000,
       "maternity": "Var",
+      "status": "İnşaat Devam Ediyor",
+      "progress": "Yapım aşamasında",
+      "first_announced_date": "2026",
+      "latest_target_date": "2027",
+      "actual_open_date": "Henüz açılmadı",
+      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor",
       "year": 2027,
-      "status": "İnşaat Devam Ediyor (2027 Hedefli)",
-      "importance": "Çok Yüksek",
       "verify": "Resmî Plan / Hedef",
-      "detail": "Ege'nin konforlu illerinden Denizli'de 1.000 yataklı yatırım; 2027 alımlarında önemli potansiyel."
+      "source_url": "https://sygm.saglik.gov.tr/",
+      "last_verified": "2026-11-29",
+      "timeline": [
+        {"date": "2026-11", "event": "TBMM bütçe sunumunda 2027 açılış hedefli 5 şehir hastanesi arasında yer aldı."}
+      ]
     },
     {
       "name": "Sakarya Şehir Hastanesi",
       "pid": 54,
       "city": "Sakarya",
+      "district": "Adapazarı",
       "type": "Şehir Hastanesi",
       "beds": 1000,
       "maternity": "Var",
+      "status": "Açılış Hazırlığı",
+      "progress": "%90+",
+      "first_announced_date": "2026",
+      "latest_target_date": "Ocak 2027",
+      "actual_open_date": "Henüz açılmadı",
+      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor",
       "year": 2027,
-      "status": "Ocak 2027 Hasta Kabulü Hedefli",
-      "importance": "Yüksek",
       "verify": "Resmî Plan / Hedef",
-      "detail": "Marmara'da yüksek talep gören Sakarya'da yeni dev kampüs; açılış öncesi/sonrası alımlarda kadro açabilir."
+      "source_url": "https://sygm.saglik.gov.tr/",
+      "last_verified": "2026-11-29",
+      "timeline": [
+        {"date": "2026-11", "event": "Ocak 2027 itibarıyla hasta kabulüne başlanması planlandı."}
+      ]
     },
     {
       "name": "Rize Recep Tayyip Erdoğan Şehir Hastanesi",
       "pid": 53,
       "city": "Rize",
+      "district": "Merkez",
       "type": "Şehir Hastanesi",
       "beds": 800,
       "maternity": "Var",
+      "status": "İnşaat Devam Ediyor",
+      "progress": "Yapım aşamasında",
+      "first_announced_date": "2026",
+      "latest_target_date": "2027",
+      "actual_open_date": "Henüz açılmadı",
+      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor",
       "year": 2027,
-      "status": "İnşaat Devam Ediyor (2027 Hedefli)",
-      "importance": "Orta–Yüksek",
       "verify": "Resmî Plan / Hedef",
-      "detail": "Doğu Karadeniz'in en güvenli illerinden Rize'de 2027 hedefli şehir hastanesi yatırımı."
+      "source_url": "https://sygm.saglik.gov.tr/",
+      "last_verified": "2026-11-29",
+      "timeline": [
+        {"date": "2026-11", "event": "2027 yatırım programında açılış hedefli projeler arasında yer aldı."}
+      ]
     },
     {
       "name": "İstanbul Sancaktepe Şehir Hastanesi",
       "pid": 34,
       "city": "İstanbul",
+      "district": "Sancaktepe",
       "type": "Şehir Hastanesi",
       "beds": 4000,
       "maternity": "Var",
+      "status": "İnşaat Devam Ediyor",
+      "progress": "Yapım aşamasında",
+      "first_announced_date": "2026",
+      "latest_target_date": "2027",
+      "actual_open_date": "Henüz açılmadı",
+      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor",
       "year": 2027,
-      "status": "İnşaat Devam Ediyor (2027 Hedefli)",
-      "importance": "Çok Yüksek (Genel Sıralamayı Çeker)",
       "verify": "Resmî Plan / Hedef",
-      "detail": "İstanbul istemeseniz bile 4.000 yataklı bu tesis açıldığında yüksek puanlı adayların bir kısmını çekerek diğer illerdeki taban puanların gevşemesine katkı sağlayabilir."
+      "source_url": "https://sygm.saglik.gov.tr/",
+      "last_verified": "2026-11-29",
+      "timeline": [
+        {"date": "2026-11", "event": "4.000 yatak kapasiteli proje 2027 açılış hedefiyle yatırım takviminde yer aldı."}
+      ]
     }
   ]
 }
