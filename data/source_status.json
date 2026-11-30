@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T10:43:16Z",
+  "updated_at": "2026-11-30T23:47:12Z",
   "sources": [
     {
       "id": "osym",
@@ -9,7 +9,7 @@
       "scanned": 111,
       "accepted": 0,
       "rejected": 111,
-      "checked_at": "2026-11-30T10:43:16Z",
+      "checked_at": "2026-11-30T23:47:12Z",
       "error": null
     },
     {
@@ -20,7 +20,7 @@
       "scanned": 173,
       "accepted": 0,
       "rejected": 173,
-      "checked_at": "2026-11-30T10:43:16Z",
+      "checked_at": "2026-11-30T23:47:12Z",
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "scanned": 1059,
       "accepted": 0,
       "rejected": 1059,
-      "checked_at": "2026-11-30T10:43:16Z",
+      "checked_at": "2026-11-30T23:47:12Z",
       "error": null
     },
     {
@@ -42,7 +42,7 @@
       "scanned": 98,
       "accepted": 0,
       "rejected": 98,
-      "checked_at": "2026-11-30T10:43:16Z",
+      "checked_at": "2026-11-30T23:47:12Z",
       "error": null
     },
     {
@@ -53,7 +53,7 @@
       "scanned": 600,
       "accepted": 0,
       "rejected": 600,
-      "checked_at": "2026-11-30T10:43:16Z",
+      "checked_at": "2026-11-30T23:47:12Z",
       "error": null
     },
     {
@@ -64,7 +64,7 @@
       "scanned": 0,
       "accepted": 0,
       "rejected": 0,
-      "checked_at": "2026-11-30T10:43:16Z",
+      "checked_at": "2026-11-30T23:47:12Z",
       "error": "<urlopen error timed out>"
     },
     {
@@ -75,7 +75,7 @@
       "scanned": 101,
       "accepted": 0,
       "rejected": 101,
-      "checked_at": "2026-11-30T10:43:16Z",
+      "checked_at": "2026-11-30T23:47:12Z",
       "error": null
     },
     {
@@ -83,10 +83,10 @@
       "name": "T.C. Resmî Gazete",
       "url": "https://www.resmigazete.gov.tr/",
       "ok": true,
-      "scanned": 28,
+      "scanned": 26,
       "accepted": 0,
-      "rejected": 28,
-      "checked_at": "2026-11-30T10:43:16Z",
+      "rejected": 26,
+      "checked_at": "2026-11-30T23:47:12Z",
       "error": null
     },
     {
@@ -97,7 +97,7 @@
       "scanned": 79,
       "accepted": 0,
       "rejected": 79,
-      "checked_at": "2026-11-30T10:43:16Z",
+      "checked_at": "2026-11-30T23:47:12Z",
       "error": null
     }
   ]
