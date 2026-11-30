@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-29T19:54:28Z",
+  "updated_at": "2026-11-30T01:40:28Z",
   "verified_count": 24,
-  "rejected_total": 2321,
-  "rejected_last_run": 2321,
+  "rejected_total": 4571,
+  "rejected_last_run": 2250,
   "rejection_breakdown": {
-    "Ebe İstihdamıyla İlgisiz": 1612,
-    "Kısa / Menü Linki": 440,
-    "İşçi / Hekim / Tayin / DHY": 261,
+    "Ebe İstihdamıyla İlgisiz": 1585,
+    "Kısa / Menü Linki": 389,
+    "İşçi / Hekim / Tayin / DHY": 253,
     "Resmî Olmayan Alan Adı": 7,
-    "Mükerrer Olay": 1
+    "Mükerrer Olay": 16
   },
   "live_items": [
     {

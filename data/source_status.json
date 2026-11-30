@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T19:54:28Z",
+  "updated_at": "2026-11-30T01:40:28Z",
   "sources": [
     {
       "id": "osym",
@@ -9,7 +9,7 @@
       "scanned": 111,
       "accepted": 0,
       "rejected": 111,
-      "checked_at": "2026-11-29T19:54:28Z",
+      "checked_at": "2026-11-30T01:40:28Z",
       "error": null
     },
     {
@@ -20,7 +20,7 @@
       "scanned": 173,
       "accepted": 0,
       "rejected": 173,
-      "checked_at": "2026-11-29T19:54:28Z",
+      "checked_at": "2026-11-30T01:40:28Z",
       "error": null
     },
     {
@@ -29,9 +29,9 @@
       "url": "https://www.saglik.gov.tr/",
       "ok": true,
       "scanned": 1059,
-      "accepted": 2,
-      "rejected": 1057,
-      "checked_at": "2026-11-29T19:54:28Z",
+      "accepted": 0,
+      "rejected": 1059,
+      "checked_at": "2026-11-30T01:40:28Z",
       "error": null
     },
     {
@@ -40,9 +40,9 @@
       "url": "https://sygm.saglik.gov.tr/",
       "ok": true,
       "scanned": 99,
-      "accepted": 6,
-      "rejected": 93,
-      "checked_at": "2026-11-29T19:54:28Z",
+      "accepted": 0,
+      "rejected": 99,
+      "checked_at": "2026-11-30T01:40:28Z",
       "error": null
     },
     {
@@ -51,21 +51,21 @@
       "url": "https://khgm.saglik.gov.tr/",
       "ok": true,
       "scanned": 600,
-      "accepted": 7,
-      "rejected": 593,
-      "checked_at": "2026-11-29T19:54:28Z",
+      "accepted": 0,
+      "rejected": 600,
+      "checked_at": "2026-11-30T01:40:28Z",
       "error": null
     },
     {
       "id": "hsgm",
       "name": "HSGM — Halk Sağlığı GM",
       "url": "https://hsgm.saglik.gov.tr/",
-      "ok": true,
-      "scanned": 97,
+      "ok": false,
+      "scanned": 0,
       "accepted": 0,
-      "rejected": 97,
-      "checked_at": "2026-11-29T19:54:28Z",
-      "error": null
+      "rejected": 0,
+      "checked_at": "2026-11-30T01:40:28Z",
+      "error": "<urlopen error timed out>"
     },
     {
       "id": "shgm",
@@ -75,7 +75,7 @@
       "scanned": 101,
       "accepted": 0,
       "rejected": 101,
-      "checked_at": "2026-11-29T19:54:28Z",
+      "checked_at": "2026-11-30T01:40:28Z",
       "error": null
     },
     {
@@ -83,10 +83,10 @@
       "name": "T.C. Resmî Gazete",
       "url": "https://www.resmigazete.gov.tr/",
       "ok": true,
-      "scanned": 17,
+      "scanned": 28,
       "accepted": 0,
-      "rejected": 17,
-      "checked_at": "2026-11-29T19:54:28Z",
+      "rejected": 28,
+      "checked_at": "2026-11-30T01:40:28Z",
       "error": null
     },
     {
@@ -97,7 +97,7 @@
       "scanned": 79,
       "accepted": 0,
       "rejected": 79,
-      "checked_at": "2026-11-29T19:54:28Z",
+      "checked_at": "2026-11-30T01:40:28Z",
       "error": null
     }
   ]
