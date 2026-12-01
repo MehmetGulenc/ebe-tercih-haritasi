@@ -265,6 +265,9 @@
     .atanalim-note a, .atanalim-summary a { color: var(--brand); }
     .atanalim-summary { padding: 9px 10px; border: 1px solid #ded7f1; border-radius: 10px; background: #f8f5ff; font-size: .8rem; }
     .atanalim-summary h4 { color: #523877; font-size: .82rem; margin-bottom: 3px; }
+    .atanalim-summary > summary { cursor: pointer; }
+    .atanalim-summary > summary span { display: block; margin: 2px 0 0 1em; color: var(--muted); }
+    .atanalim-summary .period-strip { margin: 7px 0; }
     .atanalim-summary p + p { margin-top: 5px; }
     .branch-overview { padding: 10px 14px; margin-bottom: 12px; }
     .branch-overview > summary, .atanalim-personal > summary { cursor: pointer; color: var(--brand); font-size: .9rem; font-weight: 750; }
@@ -590,6 +593,10 @@
 
     const cityById = new Map(META.map(c => [c.id, c]));
     const ATANALIM_HEATMAP_URL = "https://atanalim.com/heatmap";
+    const ATANALIM_HISTORY_FILE = "data/atanalim_ebe_history.json";
+    const ATANALIM_HISTORY_URL = "https://raw.githubusercontent.com/MehmetGulenc/ebe-tercih-haritasi/main/" + ATANALIM_HISTORY_FILE;
+    const ATANALIM_ARCHIVE = "https://atanalim.com/saglik-bakanligi-atama-puanlari";
+    const ATANALIM_PERIODS = [...PERIODS, "2021/10", "2020/14"];
     const ATANALIM_PERMISSION = "Atanalım verileri, Atanalım’ın izniyle kullanılmaktadır.";
     const DENSITY_LEVELS = [
       [40, "#a58bdb", "40 kat ve üzeri"],
@@ -599,6 +606,7 @@
     ];
     const DENSITY_NO_DATA = "#e2e8f0";
     let atanalimHeatmap = null;
+    let atanalimHistory = null;
     let userScore = 78.52611, userRank = 3183, studentPct = 15, nonApplyPct = 12;
     let groupFilter = "ALL"; // "ALL", "1" (1.Basamak), "2" (Hastane)
     let colorMode = "fit", scenarioKey = "base", selectedPeriod = "2025/5", hideSE = true;
@@ -746,6 +754,43 @@
         <p><strong>${text}</strong></p>
         ${compact ? "" : `<p>Temsili kılavuz simülasyonu. Atanma olasılığını göstermez.</p><p class="atanalim-note">${densityAttribution()}</p>`}
       </div>`;
+    }
+
+    function atanalimArchiveUrl(period, city) {
+      const filters = new URLSearchParams({ period: `KPSS-${period}`, education_level: "lisans", title: "EBE" });
+      if (city) filters.set("city", city);
+      return `${ATANALIM_ARCHIVE}?${filters}`;
+    }
+
+    function renderAtanalimHistory(city) {
+      if (!atanalimHistory) return "";
+      const cityKey = city.name.toLocaleUpperCase("tr-TR");
+      const describe = (range) => {
+        if (range === undefined) return "İl kaydı yok";
+        if (range === null) return "Tahmin yayımlanmamış";
+        const [year, low, high] = range;
+        const number = value => value.toLocaleString("tr-TR");
+        const ranks = low === high ? number(low) : `${number(low)}–${number(high)}`;
+        return `${year} KPSS · ${ranks}`;
+      };
+      const current = selectedPeriod === "ALL"
+        ? "8 atama dönemi"
+        : `KPSS-${selectedPeriod} · ${describe(atanalimHistory[selectedPeriod].cities[cityKey])}`;
+      const rows = ATANALIM_PERIODS.map(period => {
+        const range = atanalimHistory[period].cities[cityKey];
+        const url = atanalimArchiveUrl(period, range === undefined ? null : cityKey);
+        return `<tr><td><a href="${escText(url)}" target="_blank" rel="noopener noreferrer">KPSS-${period}</a></td><td>${describe(range)}</td></tr>`;
+      }).join("");
+      const open = document.getElementById("atanalim-city-history")?.open ? "open" : "";
+      return `<details class="atanalim-summary" id="atanalim-city-history" ${open}>
+        <summary><strong>Atanalım · Tahmini EBE kapanış sırası</strong><span>${current}</span></summary>
+        <p class="atanalim-note">İl geneline ait geçmiş tahminler. Her aralık, yanında belirtilen KPSS yılına aittir.</p>
+        <div class="period-strip"><table>
+          <thead><tr><th scope="col">Atama dönemi</th><th scope="col">Tahmini kapanış sırası</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table></div>
+        <p class="atanalim-note">${ATANALIM_PERMISSION}</p>
+      </details>`;
     }
 
     function getFillColor(city) {
@@ -973,6 +1018,7 @@
           </div>
 
           ${renderDensityCard(c.id)}
+          ${renderAtanalimHistory(c)}
           <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:5px;">
               <span class="g-label">${c.name} · Geçmiş ÖSYM kayıtları (${instRows.length})</span>
@@ -1633,6 +1679,39 @@
       panel.hidden = false;
     }
 
+    function validAtanalimHistory(data) {
+      if (data?.schema_version !== 1 || data.branch !== "EBE") return false;
+      const cityNames = new Set(META.map(city => city.name.toLocaleUpperCase("tr-TR")));
+      return ATANALIM_PERIODS.every(period => {
+        const entry = data.periods?.[period];
+        if (entry?.source_url !== atanalimArchiveUrl(period) || !entry.cities) return false;
+        const rows = Object.entries(entry.cities);
+        return rows.length > 0 && rows.every(([city, range]) => {
+          if (!cityNames.has(city)) return false;
+          if (range === null) return true;
+          return Array.isArray(range) && range.length === 3 && range.every(Number.isSafeInteger) &&
+            range[0] >= 2000 && range[0] <= Number(period.slice(0, 4)) && range[1] > 0 && range[2] >= range[1];
+        });
+      });
+    }
+
+    async function loadAtanalimHistory() {
+      const paths = location.hostname === "mehmetgulenc.github.io"
+        ? [ATANALIM_HISTORY_URL, ATANALIM_HISTORY_FILE]
+        : [ATANALIM_HISTORY_FILE];
+      for (const path of paths) {
+        try {
+          const data = await loadJson(path);
+          if (!validAtanalimHistory(data)) continue;
+          atanalimHistory = data.periods;
+          renderDetail();
+          return;
+        } catch {
+          // The bundled copy can serve the same archive if the live file is unavailable.
+        }
+      }
+    }
+
     async function loadAtanalimHeatmap() {
       try {
         const data = await loadJson("./data/atanalim_ebe_heatmap.json");
@@ -1990,7 +2069,7 @@
     }
 
     document.getElementById("jump-radar").onclick = () => showTab("radar", true);
-    buildMap(); updateMap(); renderDetail(); renderChoices(); renderBottom(); renderSummaryModal(); loadRadarData(); loadAtanalimHeatmap();
+    buildMap(); updateMap(); renderDetail(); renderChoices(); renderBottom(); renderSummaryModal(); loadRadarData(); loadAtanalimHeatmap(); loadAtanalimHistory();
 
     // ═══ EbeRadar Danışman ═══
     const EBE_AI_URL = "https://ebe-ai.mehmetgulenc915.workers.dev"; // Deployment URL of the Worker on the Workers Free plan.
@@ -2134,7 +2213,7 @@
           el("dl", { class: "branch-stats" }, stats.map(([name, value]) =>
             el("div", {}, el("dt", { text: name }), el("dd", { text: value }))
           )),
-          el("p", { class: "atanalim-note", text: `${date} · Atanalım katılımcıları arasındaki sıra. ÖSYM, resmî branş sırasını AİS’te gösterir.` }),
+          el("p", { class: "atanalim-note", text: `${date} tarihli kayıt · Atanalım katılımcıları arasındaki sıra. Güncel sıra Atanalım’da, resmî branş sırası ÖSYM AİS’te.` }),
           el("div", { class: "branch-links" }, osym, dashboard),
           el("p", { text: `Temsili simülasyon sonucu: ${snapshot.placed_choice}. tercih.` }),
           list,
