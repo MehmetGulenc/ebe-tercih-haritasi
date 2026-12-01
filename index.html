@@ -266,6 +266,23 @@
     .atanalim-summary { padding: 9px 10px; border: 1px solid #ded7f1; border-radius: 10px; background: #f8f5ff; font-size: .8rem; }
     .atanalim-summary h4 { color: #523877; font-size: .82rem; margin-bottom: 3px; }
     .atanalim-summary p + p { margin-top: 5px; }
+    .branch-overview { padding: 10px 14px; margin-bottom: 12px; }
+    .branch-overview > summary, .atanalim-personal > summary { cursor: pointer; color: var(--brand); font-size: .9rem; font-weight: 750; }
+    .branch-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; margin: 9px 0; }
+    .branch-stats div { padding: 7px 9px; background: var(--surface-2); border-radius: 8px; }
+    .branch-stats dt { font-size: .75rem; color: var(--muted); }
+    .branch-stats dd { font-weight: 750; margin: 0; }
+    .branch-links { display: flex; flex-wrap: wrap; gap: 8px 13px; font-size: .78rem; }
+    .branch-links a, .atanalim-personal a { color: var(--brand); }
+    .atanalim-personal { padding: 11px 14px; border-top: 1px solid var(--border); }
+    .atanalim-personal .branch-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .atanalim-personal p, .atanalim-personal label { font-size: .79rem; }
+    .atanalim-personal form { margin-top: 8px; }
+    .atanalim-personal form > div { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 5px; }
+    .atanalim-personal input { width: min(100%, 180px); }
+    .atanalim-personal ol { padding-left: 1.15rem; margin: 7px 0; }
+    .atanalim-personal li { font-size: .79rem; overflow-wrap: anywhere; margin-bottom: 5px; }
+    .decision-rail:has(.atanalim-personal[open]) { position: static; }
     .map-wrap { flex: 1; display: grid; align-content: center; min-height: 242px; padding: 6px; }
     .legend { min-height: 45px; gap: 8px; }
     .detail-panel { max-height: 440px; }
@@ -365,7 +382,7 @@
         <summary>KPSS <strong id="hdr-score">78,52611</strong> <span aria-hidden="true">⌄</span></summary>
         <div class="profile-panel">
           <label>KPSS puanı <input type="number" id="score-input" class="num-input" value="78.52611" step="0.00001" min="60" max="95" /></label>
-          <label>Sıra <input type="number" id="rank-input" class="num-input" value="3183" step="1" min="1" max="50000" /></label>
+          <label>Planlama sırası <input type="number" id="rank-input" class="num-input" value="3183" step="1" min="1" max="50000" /></label>
           <small id="hdr-rank">3.183. Sıra</small>
         </div>
       </details>
@@ -384,6 +401,17 @@
     </section>
     <div class="workspace-grid">
       <section class="discovery" aria-label="İlleri keşfet">
+        <details class="branch-overview card" id="atanalim-branch-overview" hidden>
+          <summary>Atanalım EBE branş özeti</summary>
+          <dl class="branch-stats" id="atanalim-branch-stats"></dl>
+          <p class="atanalim-note" id="atanalim-branch-note"></p>
+          <div class="branch-links">
+            <a href="https://atanalim.com/dashboard" target="_blank" rel="noopener noreferrer">Atanalım branş paneli</a>
+            <a href="https://atanalim.com/saglik-bakanligi-atama-puanlari/rehber/lisans-ebe-6cd6c4f19ab57218" target="_blank" rel="noopener noreferrer">Atanalım ebe geçmiş puanları</a>
+            <a href="https://www.osym.gov.tr/2026-kpss-lisans-sinavi-brans-bazinda-siralamalar" target="_blank" rel="noopener noreferrer">ÖSYM’nin 2026 branş sırası duyurusu</a>
+            <a href="https://yhgm.saglik.gov.tr/TR-10084/duyurular.html" target="_blank" rel="noopener noreferrer">Sağlık Bakanlığı duyuruları</a>
+          </div>
+        </details>
         <div class="explore-controls">
           <div class="group" aria-label="Kurum türü">
             <button class="btn active" data-grp="ALL">Tümü</button>
@@ -451,6 +479,17 @@
         </div>
         <div class="choice-live" id="choice-live" aria-live="polite"></div>
         <div id="choice-list"></div>
+        <details class="atanalim-personal" id="atanalim-personal">
+          <summary>Atanalım sıram ve tercihlerim</summary>
+          <div id="atanalim-personal-content" aria-live="polite"></div>
+          <form id="atanalim-profile-form" hidden>
+            <label for="atanalim-profile-code">EbeRadar erişim kodu</label>
+            <div>
+              <input class="input-text" id="atanalim-profile-code" type="password" autocomplete="off" required maxlength="200">
+              <button type="submit" class="btn">Aç</button>
+            </div>
+          </form>
+        </details>
         <div id="advisor-mount"></div>
       </aside>
       <section class="results card" id="records" aria-label="Kurumlar, karşılaştırma ve resmî gelişmeler">
@@ -1574,6 +1613,26 @@
       const txt = await res.text();
       try { return JSON.parse(txt); } catch (e) { throw new Error("Geçersiz JSON"); }
     }
+    function renderAtanalimBranch(summary) {
+      const indicators = [
+        ["Atanalım’daki aday", summary?.candidates],
+        ["Temsili kurum", summary?.institutions],
+        ["Temsili kontenjan", summary?.slots],
+        ["Simülasyonda yerleşen", summary?.placed],
+        ["Simülasyonda yerleşmeyen", summary?.unplaced],
+        ["Kalan temsili kontenjan", summary?.remaining_slots],
+      ];
+      if (indicators.some(([, value]) => !Number.isInteger(value) || value < 0)) return;
+      const panel = document.getElementById("atanalim-branch-overview");
+      panel.querySelector("summary").textContent = `Atanalım EBE branş özeti · ${summary.candidates.toLocaleString("tr-TR")} aday`;
+      document.getElementById("atanalim-branch-stats").replaceChildren(...indicators.map(([label, count]) =>
+        el("div", {}, el("dt", { text: label }), el("dd", { text: count.toLocaleString("tr-TR") }))
+      ));
+      document.getElementById("atanalim-branch-note").textContent =
+        `Atanalım katılımcıları ve temsili kılavuz simülasyonu · ${fmtDate(atanalimHeatmap.date)}. ${ATANALIM_PERMISSION}`;
+      panel.hidden = false;
+    }
+
     async function loadAtanalimHeatmap() {
       try {
         const data = await loadJson("./data/atanalim_ebe_heatmap.json");
@@ -1589,6 +1648,7 @@
         }
         if (rows.size !== cityById.size) return;
         atanalimHeatmap = { date: data.snapshot_date, rows };
+        renderAtanalimBranch(data.branch_summary);
         document.querySelector('[data-mode="density"]').hidden = false;
         renderDetail();
         if (activeTab === "compare") renderBottom();
@@ -2042,6 +2102,92 @@
       };
       let history = LS.get("ebeai.history", []);
       let busy = false;
+      let profileLoading = false;
+
+      const personalPanel = document.getElementById("atanalim-personal");
+      const personalContent = document.getElementById("atanalim-personal-content");
+      const personalForm = document.getElementById("atanalim-profile-form");
+      const personalCode = document.getElementById("atanalim-profile-code");
+
+      function renderPersonalSnapshot(snapshot) {
+        const stats = [
+          ["Atanalım EBE branş sıran", `${snapshot.rank.toLocaleString("tr-TR")} / ${snapshot.cohort.toLocaleString("tr-TR")}`],
+          ["Daha yüksek puanlı, simülasyonda yerleşmeyen", snapshot.higher_unplaced.toLocaleString("tr-TR")],
+        ];
+        const list = el("ol", {});
+        const scoreFormat = new Intl.NumberFormat("tr-TR", { minimumFractionDigits: 5, maximumFractionDigits: 5 });
+        for (const choice of snapshot.preferences) {
+          const target = norm(choice.institution);
+          const matches = OSYM_ROWS.filter(row => row.mn != null && norm(row.k) === target)
+            .sort((a, b) => PERIODS.indexOf(a.p) - PERIODS.indexOf(b.p));
+          const official = matches[0];
+          list.append(el("li", {}, el("strong", { text: choice.institution }),
+            el("div", { class: "atanalim-note", text: `Atanalım simülasyonu: ${scoreFormat.format(choice.cutoff)} taban · ${choice.assessment} · ${choice.slots} temsili kontenjan` }),
+            official ? el("div", { class: "atanalim-note", text: `ÖSYM ${official.p} geçmiş yerleştirme tabanı: ${scoreFormat.format(official.mn)}` }) : null));
+        }
+        const date = fmtDate(snapshot.snapshot_date);
+        const osym = el("a", { target: "_blank", rel: "noopener noreferrer" }, "Resmî ÖSYM branş sıramı aç");
+        osym.href = "https://ais.osym.gov.tr/";
+        const dashboard = el("a", { target: "_blank", rel: "noopener noreferrer" }, "Atanalım’da güncel sıram");
+        dashboard.href = "https://atanalim.com/dashboard";
+        personalContent.replaceChildren(
+          el("dl", { class: "branch-stats" }, stats.map(([name, value]) =>
+            el("div", {}, el("dt", { text: name }), el("dd", { text: value }))
+          )),
+          el("p", { class: "atanalim-note", text: `${date} · Atanalım katılımcıları arasındaki sıra. ÖSYM, resmî branş sırasını AİS’te gösterir.` }),
+          el("div", { class: "branch-links" }, osym, dashboard),
+          el("p", { text: `Temsili simülasyon sonucu: ${snapshot.placed_choice}. tercih.` }),
+          list,
+          el("p", { class: "atanalim-note", text: ATANALIM_PERMISSION }),
+        );
+      }
+
+      async function loadPersonalSnapshot(code) {
+        if (profileLoading || !personalPanel.open) return;
+        if (!code) {
+          personalContent.textContent = "Kişisel Atanalım sırası ve tercih listesi erişim koduyla açılır.";
+          personalForm.hidden = false;
+          return;
+        }
+        profileLoading = true;
+        personalForm.hidden = true;
+        personalContent.textContent = "Kişisel Atanalım özeti yükleniyor…";
+        try {
+          const response = await fetch(new URL("/atanalim-profile", EBE_AI_URL), {
+            method: "POST", headers: { "X-Access-Code": code }, cache: "no-store",
+          });
+          if (!personalPanel.open) return;
+          if (response.status === 401) {
+            LS.del("ebeai.code");
+            personalContent.textContent = "Erişim kodu hatalı. Tekrar dene.";
+            personalForm.hidden = false;
+            personalCode.focus();
+            return;
+          }
+          if (!response.ok) throw new Error("Atanalım özeti alınamadı.");
+          const snapshot = await response.json();
+          if (!personalPanel.open) return;
+          renderPersonalSnapshot(snapshot);
+          LS.set("ebeai.code", code);
+          personalCode.value = "";
+        } catch {
+          if (personalPanel.open) {
+            personalContent.textContent = "Atanalım özeti alınamadı. Bölümü kapatıp yeniden açabilirsin.";
+          }
+        } finally {
+          profileLoading = false;
+        }
+      }
+
+      personalPanel.addEventListener("toggle", () => {
+        if (personalPanel.open) void loadPersonalSnapshot(LS.get("ebeai.code", ""));
+        else personalContent.replaceChildren();
+      });
+      personalForm.addEventListener("submit", event => {
+        event.preventDefault();
+        const code = personalCode.value.trim();
+        if (code) void loadPersonalSnapshot(code);
+      });
 
       const style = document.createElement("style");
       style.textContent = `
@@ -2231,6 +2377,14 @@
       async function send() {
         const q = input.value.trim();
         if (!q || busy) return;
+        if (/brans siram|ebeler arasinda kacinc|atanalim.*siram|kacinci siradayim|\bsiram kac/.test(norm(q))) {
+          input.value = "";
+          input.style.height = "auto";
+          personalPanel.open = true;
+          personalPanel.querySelector("summary").focus();
+          personalPanel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          return;
+        }
         if (Date.now() < retryModelAfter) {
           const answer = siteAnswer(q);
           const result = bubble("assistant", answer?.text || "Ortak yapay zekâ kotası geçici olarak dolu. Tercih sırası veya il adı yazarsan site kayıtlarından karşılaştırabilirim.");

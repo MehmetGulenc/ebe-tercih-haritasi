@@ -161,6 +161,34 @@ async function answer(body, env, send) {
   await send("done", {});
 }
 
+function personalAtanalimSnapshot(env, cors) {
+  try {
+    const data = JSON.parse(env.ATANALIM_PROFILE_JSON || "null");
+    if (!data || data.branch !== "EBE" || !/^\d{4}-\d{2}-\d{2}$/.test(data.snapshot_date)) {
+      return json(503, { error: "Kişisel Atanalım kaydı bulunamadı." }, cors);
+    }
+    const { rank, cohort, higher_unplaced, placed_choice } = data;
+    if (![rank, cohort, higher_unplaced, placed_choice].every(Number.isInteger) ||
+        rank < 1 || cohort < rank || higher_unplaced < 0 || higher_unplaced > cohort || placed_choice < 1 ||
+        !Array.isArray(data.preferences) || data.preferences.length < placed_choice || data.preferences.length > 30) {
+      return json(503, { error: "Kişisel Atanalım kaydı kullanılamıyor." }, cors);
+    }
+    const preferences = data.preferences.map(choice => ({
+      institution: short(choice?.institution, 250),
+      cutoff: choice?.cutoff,
+      assessment: short(choice?.assessment, 60),
+      slots: choice?.slots,
+    }));
+    if (preferences.some(choice => !choice.institution || !choice.assessment ||
+        !Number.isFinite(choice.cutoff) || !Number.isInteger(choice.slots) || choice.slots < 0)) {
+      return json(503, { error: "Kişisel Atanalım kaydı kullanılamıyor." }, cors);
+    }
+    return json(200, { snapshot_date: data.snapshot_date, rank, cohort, higher_unplaced, placed_choice, preferences }, cors);
+  } catch {
+    return json(503, { error: "Kişisel Atanalım kaydı kullanılamıyor." }, cors);
+  }
+}
+
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin");
@@ -175,10 +203,14 @@ export default {
     if (origin && !allowedOrigins.includes(origin)) return json(403, { error: "Bu siteye erişim izni yok." }, cors);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
     if (request.method !== "POST") return json(405, { error: "Yalnızca POST kabul edilir." }, cors);
-    if (!env.ACCESS_CODE || !env.AI) return json(503, { error: "Ücretsiz danışman henüz bağlı değil." }, cors);
+    if (!env.ACCESS_CODE) return json(503, { error: "EbeRadar erişimi henüz bağlı değil." }, cors);
     if (!(await accessCodeMatches(request.headers.get("X-Access-Code"), env.ACCESS_CODE))) {
       return json(401, { error: "Erişim kodu geçersiz." }, cors);
     }
+    const path = new URL(request.url).pathname;
+    if (path === "/atanalim-profile") return personalAtanalimSnapshot(env, cors);
+    if (path !== "/") return json(404, { error: "Bu bölüm bulunamadı." }, cors);
+    if (!env.AI) return json(503, { error: "Ücretsiz danışman henüz bağlı değil." }, cors);
     if (Number(request.headers.get("Content-Length")) > MAX_REQUEST_BYTES) {
       return json(413, { error: "Mesaj çok uzun." }, cors);
     }
