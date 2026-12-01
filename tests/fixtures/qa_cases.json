@@ -1,0 +1,72 @@
+[
+  {
+    "id": "repealed_2003",
+    "title": "Ebelik Yönetmeliği",
+    "date": "2003-07-10",
+    "text": "10 Temmuz 2003 tarihli Ebelik Yönetmeliği, 11 Şubat 2015 tarihli yönetmeliğin 7 nci maddesi ile yürürlükten kaldırılmıştır.",
+    "expected": "reject"
+  },
+  {
+    "id": "bursa_2019",
+    "title": "Bursa Şehir Hastanesi hizmete başladı",
+    "date": "2019-07-16",
+    "text": "Bursa Şehir Hastanesi 16 Temmuz 2019 tarihinde hasta kabulüne başladı.",
+    "expected": "archive"
+  },
+  {
+    "id": "gebeschool",
+    "title": "Gebe Okulu Başvuru Formu",
+    "date": "2026-11-25",
+    "text": "Gebe Okulu eğitimine katılmak isteyen gebeler başvuru formunu doldurabilir.",
+    "expected": "reject"
+  },
+  {
+    "id": "old_guide",
+    "title": "KPSS-2025/5 Tercih Kılavuzu",
+    "date": "2025-09-29",
+    "text": "Tercihler 29 Eylül-6 Ekim 2025 tarihleri arasında alınacaktır. Lisans tablosunda ebe pozisyonları bulunmaktadır.",
+    "expected": "archive"
+  },
+  {
+    "id": "new_quota",
+    "title": "KPSS-2026/9 Sağlık Bakanlığı tercih kılavuzu",
+    "date": "2026-11-29",
+    "text": "Tercihler 30 Kasım-7 Aralık 2026 tarihlerinde alınacaktır. Lisans tablosu: EBE 40 pozisyon, nitelik kodu 4603.",
+    "expected": "P0"
+  },
+  {
+    "id": "general_hiring",
+    "title": "Sağlık Bakanlığı personel alımı açıklaması",
+    "date": "2026-11-29",
+    "text": "Sağlık Bakanlığı 12000 sözleşmeli sağlık personeli alacaktır. Ebe kontenjanı henüz açıklanmamıştır.",
+    "expected": "P1"
+  },
+  {
+    "id": "hospital_plan",
+    "title": "Denizova Devlet Hastanesi 2027 yılı yatırım planı",
+    "date": "2026-11-29",
+    "text": "Denizova Devlet Hastanesinin 2027 yılında tamamlanması planlanmaktadır. Ebe kontenjanı açıklanmamıştır.",
+    "expected": "P1"
+  },
+  {
+    "id": "target_revision",
+    "title": "Denizova Devlet Hastanesi hedef tarihi güncellendi",
+    "date": "2026-11-29",
+    "text": "Daha önce 2026 olarak açıklanan Denizova Devlet Hastanesi tamamlanma hedefi 2027 olarak güncellendi.",
+    "expected": "P1"
+  },
+  {
+    "id": "undated",
+    "title": "Ebelik mesleği uygulamalarına ilişkin bilgilendirme",
+    "date": null,
+    "text": "Ebelik mesleği uygulamalarına ilişkin bilgilendirme.",
+    "expected": "archive"
+  },
+  {
+    "id": "duplicate",
+    "title": "KPSS-2026/9 Sağlık Bakanlığı tercih kılavuzu",
+    "date": "2026-11-29",
+    "text": "Tercihler 30 Kasım-7 Aralık 2026 tarihlerinde alınacaktır. Lisans tablosu: EBE 40 pozisyon, nitelik kodu 4603.",
+    "expected": "duplicate"
+  }
+]

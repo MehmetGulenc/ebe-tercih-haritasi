@@ -1,0 +1,104 @@
+{
+  "updated_at": "2026-11-29T19:54:28Z",
+  "sources": [
+    {
+      "id": "osym",
+      "name": "ÖSYM (Resmî)",
+      "url": "https://www.osym.gov.tr/",
+      "ok": true,
+      "scanned": 111,
+      "accepted": 0,
+      "rejected": 111,
+      "checked_at": "2026-11-29T19:54:28Z",
+      "error": null
+    },
+    {
+      "id": "yhgm",
+      "name": "YHGM — Yönetim Hizmetleri GM",
+      "url": "https://yhgm.saglik.gov.tr/",
+      "ok": true,
+      "scanned": 173,
+      "accepted": 0,
+      "rejected": 173,
+      "checked_at": "2026-11-29T19:54:28Z",
+      "error": null
+    },
+    {
+      "id": "saglik",
+      "name": "T.C. Sağlık Bakanlığı",
+      "url": "https://www.saglik.gov.tr/",
+      "ok": true,
+      "scanned": 1059,
+      "accepted": 2,
+      "rejected": 1057,
+      "checked_at": "2026-11-29T19:54:28Z",
+      "error": null
+    },
+    {
+      "id": "sygm",
+      "name": "SYGM — Sağlık Yatırımları GM",
+      "url": "https://sygm.saglik.gov.tr/",
+      "ok": true,
+      "scanned": 99,
+      "accepted": 6,
+      "rejected": 93,
+      "checked_at": "2026-11-29T19:54:28Z",
+      "error": null
+    },
+    {
+      "id": "khgm",
+      "name": "KHGM — Kamu Hastaneleri GM",
+      "url": "https://khgm.saglik.gov.tr/",
+      "ok": true,
+      "scanned": 600,
+      "accepted": 7,
+      "rejected": 593,
+      "checked_at": "2026-11-29T19:54:28Z",
+      "error": null
+    },
+    {
+      "id": "hsgm",
+      "name": "HSGM — Halk Sağlığı GM",
+      "url": "https://hsgm.saglik.gov.tr/",
+      "ok": true,
+      "scanned": 97,
+      "accepted": 0,
+      "rejected": 97,
+      "checked_at": "2026-11-29T19:54:28Z",
+      "error": null
+    },
+    {
+      "id": "shgm",
+      "name": "SHGM — Sağlık Hizmetleri GM",
+      "url": "https://shgm.saglik.gov.tr/",
+      "ok": true,
+      "scanned": 101,
+      "accepted": 0,
+      "rejected": 101,
+      "checked_at": "2026-11-29T19:54:28Z",
+      "error": null
+    },
+    {
+      "id": "resmigazete",
+      "name": "T.C. Resmî Gazete",
+      "url": "https://www.resmigazete.gov.tr/",
+      "ok": true,
+      "scanned": 17,
+      "accepted": 0,
+      "rejected": 17,
+      "checked_at": "2026-11-29T19:54:28Z",
+      "error": null
+    },
+    {
+      "id": "sbb",
+      "name": "Strateji ve Bütçe Başkanlığı",
+      "url": "https://www.sbb.gov.tr/",
+      "ok": true,
+      "scanned": 79,
+      "accepted": 0,
+      "rejected": 79,
+      "checked_at": "2026-11-29T19:54:28Z",
+      "error": null
+    }
+  ]
+}

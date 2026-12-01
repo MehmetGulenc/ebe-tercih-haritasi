@@ -1,0 +1,122 @@
+[
+  {
+    "_case": "gercek_kayitli_2027_projesi_yeniden_tarama_bildirimsiz",
+    "hospital_text": "Diyarbakır Şehir Hastanesi",
+    "hospital": {
+      "name": "Diyarbakır Şehir Hastanesi",
+      "city": "Diyarbakır",
+      "type": "Şehir Hastanesi"
+    },
+    "claim": "target_date",
+    "value": "2027",
+    "kind": "plan",
+    "event_date": "2026-08-08",
+    "source_kind": "official_news",
+    "evidence": {
+      "url": "https://www.saglik.gov.tr/TR-119477/bakan-memisoglu-tekirdagda-cosb-kapakli-devlet-hastanesinin-acilisinda-konustu.html",
+      "publisher": "T.C. Sağlık Bakanlığı",
+      "doc_title": "Bakan Memişoğlu Tekirdağ’da ÇOSB Kapaklı Devlet Hastanesinin Açılışında Konuştu",
+      "doc_date": "2026-08-11",
+      "locator": "Haber gövdesi, 8. paragraf (“Sağlık Bakanı Memişoğlu, Türkiye genelinde yapımı devam eden şehir has…”)",
+      "quote": "Rize, Diyarbakır ve Mardin Şehir Hastanelerinin de 2027 yılından itibaren vatandaşlara hizmet vermeye başlayacağını belirten Sağlık Bakanı Memişoğlu",
+      "doc_type": "html",
+      "retrieved_at": "2026-11-29"
+    }
+  },
+  {
+    "_case": "gercek_eski_insaat_haberi_gerilemez",
+    "hospital_text": "Samsun Şehir Hastanemiz İçin Geri Sayım Süreci Başladı",
+    "kind": "progress",
+    "event_date": "2025-03-20",
+    "evidence": {
+      "url": "https://samsunism.saglik.gov.tr/TR-342487/samsun-sehir-hastanemiz-icin-geri-sayim-sureci-basladi-28-subat-2025-tarihinde-firma-tarafindan-saglik-bakanligimiza-gecici-kabul-basvurusu-yapildi.html",
+      "publisher": "Samsun İl Sağlık Müdürlüğü",
+      "doc_title": "Samsun Şehir Hastanemiz İçin Geri Sayım Süreci Başladı. 28 Şubat 2025 Tarihinde Firma Tarafından Sağlık Bakanlığımıza Geçici Kabul Başvurusu Yapıldı.",
+      "doc_date": "2025-03-20",
+      "locator": "Haber gövdesi, 4. paragraf (“Toplantı sonucunda artık Samsunlulara, Şehir Hastanemizin açılış sürec…”)",
+      "quote": "firma tarafından Sağlık Bakanlığımıza 28 Şubat 2025 tarihinde geçici kabul başvurusu yapıldığını",
+      "doc_type": "html",
+      "retrieved_at": "2026-11-29"
+    }
+  },
+  {
+    "_case": "gercek_farkli_proje_eslesmez",
+    "hospital_text": "Denizli Devlet Hastanesi Hizmete Açıldı",
+    "kind": "service_start",
+    "event_date": "2026-11-06",
+    "evidence": {
+      "url": "https://sygm.saglik.gov.tr/TR-126959/denizli-devlet-hastanesi-hizmete-acildi.html",
+      "publisher": "Sağlık Bakanlığı Sağlık Yatırımları Genel Müdürlüğü",
+      "doc_title": "Denizli Devlet Hastanesi Hizmete Açıldı",
+      "doc_date": "2026-11-06",
+      "locator": "Haber gövdesi, 1. paragraf",
+      "quote": "Denizli Devlet Hastanesi, Sağlık Bakanımız Prof. Dr. Kemal Memişoğlu’nun teşrifleriyle düzenlenen törenle hizmete açıldı.",
+      "doc_type": "html"
+    }
+  },
+  {
+    "_case": "gercek_ayni_hedef_ikinci_url",
+    "hospital_text": "Sakarya Şehir Hastanesi",
+    "claim": "target_date",
+    "value": "2027-01",
+    "evidence": {
+      "url": "https://www.saglik.gov.tr/TR-119477/bakan-memisoglu-tekirdagda-cosb-kapakli-devlet-hastanesinin-acilisinda-konustu.html",
+      "publisher": "T.C. Sağlık Bakanlığı",
+      "doc_title": "Bakan Memişoğlu Tekirdağ’da ÇOSB Kapaklı Devlet Hastanesinin Açılışında Konuştu",
+      "doc_date": "2026-08-11",
+      "locator": "Haber gövdesi, 8. paragraf (“Sağlık Bakanı Memişoğlu, Türkiye genelinde yapımı devam eden şehir has…”)",
+      "quote": "Samsun Şehir Hastanesinde hasta kabulüne başlandığını, Ordu Şehir Hastanesinde ise birkaç hafta içinde hasta kabulüne başlanacağını söyledi. Trabzon Şehir Hastanesinde Kasım ayı itibarıyla, Sakarya Şehir Hastanesinde ise Ocak 2027 itibarıyla hasta hizmetlerine başlanmasının planlandığını ifade eden Bakan Memişoğlu, Şanlıurfa Şehir Hastanesinin de Ekim 2026 itibarıyla hizmete sunulacağını söyledi.",
+      "doc_type": "html",
+      "retrieved_at": "2026-11-29"
+    }
+  },
+  {
+    "_case": "gercek_acilis_belgesinden_kontenjan_reddi",
+    "hospital_text": "Şanlıurfa Şehir Hastanesi",
+    "claim": "midwife_quota",
+    "value": 2000,
+    "source_kind": "official_news",
+    "evidence": {
+      "url": "https://saglik.gov.tr/TR-121293/saglik-bakani-memisoglu-sanliurfa-sehir-hastanesi-acilis-torenine-katildi.html",
+      "publisher": "T.C. Sağlık Bakanlığı",
+      "doc_title": "Sağlık Bakanı Memişoğlu Şanlıurfa Şehir Hastanesi Açılış̧ Töreni’ne Katıldı",
+      "doc_date": "2026-10-05",
+      "locator": "Haber gövdesi, 2. paragraf (“Sağlık Bakanı Memişoğlu, törende yaptığı konuşmada 2.000 yataklı Şanlı…”)",
+      "quote": "2.000 yataklı Şanlıurfa Şehir Hastanesinin ülkemizin 28’inci şehir hastanesi olduğunu",
+      "doc_type": "html",
+      "retrieved_at": "2026-11-29"
+    }
+  },
+  {
+    "_case": "ana_sayfa_reddi",
+    "hospital_text": "Trabzon Şehir Hastanesi",
+    "claim": "beds",
+    "value": 950,
+    "evidence": {
+      "url": "https://sygm.saglik.gov.tr/",
+      "publisher": "SYGM",
+      "doc_title": "Ana sayfa",
+      "doc_date": "2026-11-29",
+      "locator": "ana sayfa",
+      "quote": "950 yatak",
+      "doc_type": "html"
+    }
+  },
+  {
+    "_case": "sentetik_trabzon_hedef_kaymasi",
+    "synthetic": true,
+    "hospital_text": "Trabzon Şehir Hastanesi",
+    "claim": "target_date",
+    "value": "2027-01",
+    "kind": "target_revision",
+    "evidence": {
+      "url": "https://trabzonism.saglik.gov.tr/TR-999999/sentetik-erteleme.html",
+      "publisher": "SENTETİK TEST",
+      "doc_title": "Sentetik",
+      "doc_date": "2026-11-29",
+      "locator": "sentetik",
+      "quote": "Hasta kabulü Ocak 2027'ye ertelendi.",
+      "doc_type": "html"
+    }
+  }
+]

@@ -1,0 +1,216 @@
+{
+  "checked_at": "2026-11-29T20:27:15.290249+00:00",
+  "scope": "Listed URLs only; no pagination, year filters, or exhaustive archive traversal.",
+  "results": {
+    "osym_home": {
+      "url": "https://www.osym.gov.tr/",
+      "http_error": null,
+      "parse_error": null,
+      "status": 200,
+      "final_url": "https://www.osym.gov.tr/",
+      "content_type": "text/html",
+      "bytes": 791688,
+      "links": 123,
+      "dates_visible": 482,
+      "first_dates": [
+        "29.11.2026",
+        "27.11.2026",
+        "27.11.2026",
+        "26.11.2026"
+      ],
+      "last_dates": [
+        "27.01.2027",
+        "27.01.2027",
+        "31.01.2027",
+        "24.02.2027"
+      ],
+      "positive_link_count": 0
+    },
+    "osym_kpss": {
+      "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
+      "http_error": null,
+      "parse_error": null,
+      "status": 200,
+      "final_url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
+      "content_type": "text/html",
+      "bytes": 192660,
+      "links": 102,
+      "dates_visible": 46,
+      "first_dates": [
+        "27 \r\n                             Kasım 2026",
+        "25 \r\n                             Kasım 2026",
+        "25 \r\n                             Kasım 2026",
+        "19 \r\n                             Kasım 2026"
+      ],
+      "last_dates": [
+        "30 \r\n                             Haziran 2026",
+        "29 \r\n                             Haziran 2026",
+        "7 \r\n                             Ocak 2026",
+        "7 \r\n                             Ocak 2026"
+      ],
+      "positive_link_count": 0
+    },
+    "osym_announcements": {
+      "url": "https://www.osym.gov.tr/Duyurular/Index",
+      "http_error": null,
+      "parse_error": null,
+      "status": 200,
+      "final_url": "https://www.osym.gov.tr/Duyurular/Index",
+      "content_type": "text/html",
+      "bytes": 787472,
+      "links": 551,
+      "dates_visible": 499,
+      "first_dates": [
+        "29 \r\n                             Kasım 2026",
+        "29 \r\n                             Kasım 2026",
+        "27 \r\n                             Kasım 2026",
+        "27 \r\n                             Kasım 2026"
+      ],
+      "last_dates": [
+        "5 \r\n                             Ocak 2026",
+        "5 \r\n                             Ocak 2026",
+        "5 \r\n                             Ocak 2026",
+        "1 \r\n                             Ocak 2026"
+      ],
+      "positive_link_count": 0
+    },
+    "yhgm_home": {
+      "url": "https://yhgm.saglik.gov.tr/",
+      "http_error": null,
+      "parse_error": null,
+      "status": 200,
+      "final_url": "https://yhgm.saglik.gov.tr/",
+      "content_type": "text/html",
+      "bytes": 133311,
+      "links": 179,
+      "dates_visible": 22,
+      "first_dates": [
+        "30.11.2026",
+        "23.11.2026",
+        "20.11.2026",
+        "04.12.2026"
+      ],
+      "last_dates": [
+        "14.10.2026",
+        "29.07.2026",
+        "09.06.2026",
+        "01.04.2026"
+      ],
+      "positive_link_count": 0
+    },
+    "yhgm_announcements": {
+      "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html",
+      "http_error": null,
+      "parse_error": null,
+      "status": 200,
+      "final_url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html",
+      "content_type": "text/html",
+      "bytes": 99498,
+      "links": 146,
+      "dates_visible": 2,
+      "first_dates": [
+        "09 Nisan 2021",
+        "11.10.2026"
+      ],
+      "last_dates": [
+        "09 Nisan 2021",
+        "11.10.2026"
+      ],
+      "positive_link_count": 0
+    },
+    "osym_positive": {
+      "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "http_error": null,
+      "parse_error": null,
+      "status": 200,
+      "final_url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "content_type": "text/html",
+      "bytes": 124449,
+      "links": 59,
+      "dates_visible": 4,
+      "first_dates": [
+        "29 Eylül 2025",
+        "06 Ekim 2025",
+        "29 Eylül 2025",
+        "06 Ekim 2025"
+      ],
+      "last_dates": [
+        "29 Eylül 2025",
+        "06 Ekim 2025",
+        "29 Eylül 2025",
+        "06 Ekim 2025"
+      ],
+      "positive_link_count": 2
+    },
+    "osym_guide": {
+      "url": "https://osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+      "http_error": null,
+      "parse_error": null,
+      "status": 200,
+      "final_url": "https://osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+      "content_type": "text/html",
+      "bytes": 123997,
+      "links": 62,
+      "dates_visible": 0,
+      "first_dates": [],
+      "last_dates": [],
+      "positive_link_count": 1
+    },
+    "osym_table3": {
+      "url": "https://dokuman.osym.gov.tr/pdfdokuman/2025/KPSS/TERCIH5/tablo3_sbpd29092025.pdf",
+      "http_error": null,
+      "parse_error": "expected PDF; server returned non-PDF content",
+      "status": 200,
+      "final_url": "https://dokuman.osym.gov.tr/pdfdokuman/2025/KPSS/TERCIH5/tablo3_sbpd29092025.pdf",
+      "content_type": "text/html",
+      "bytes": 2713,
+      "links": 1,
+      "dates_visible": 0,
+      "first_dates": [],
+      "last_dates": [],
+      "positive_link_count": 0
+    },
+    "yhgm_positive": {
+      "url": "https://yhgm.saglik.gov.tr/TR-114017/kpss-20255-saglik-bakanligi-sozlesmeli-personel-alimi-hakkinda-duyuru.html",
+      "http_error": null,
+      "parse_error": null,
+      "status": 200,
+      "final_url": "https://yhgm.saglik.gov.tr/TR-114017/kpss-20255-saglik-bakanligi-sozlesmeli-personel-alimi-hakkinda-duyuru.html",
+      "content_type": "text/html",
+      "bytes": 87118,
+      "links": 130,
+      "dates_visible": 1,
+      "first_dates": [
+        "20 Kasım 2025"
+      ],
+      "last_dates": [
+        "20 Kasım 2025"
+      ],
+      "positive_link_count": 5
+    },
+    "yhgm_pdf": {
+      "url": "https://dosyamerkez.saglik.gov.tr/Eklenti/52406/0/ekkpss2025-5ilkduyurupdf.pdf",
+      "http_error": null,
+      "parse_error": null,
+      "status": 200,
+      "final_url": "https://dosyamerkez.saglik.gov.tr/Eklenti/52406/0/ekkpss2025-5ilkduyurupdf.pdf",
+      "content_type": "application/pdf",
+      "bytes": 260649,
+      "pages": 6,
+      "first_page_ebe_4603": false,
+      "first_page_2025_5": true
+    },
+    "yhgm_negative_2026": {
+      "url": "https://dosyamerkez.saglik.gov.tr/Eklenti/56731/0/2026-yili-3-donem---ilk-defa-ve-yeniden-atanma-kurasi-ilan-metnipdf.pdf",
+      "http_error": null,
+      "parse_error": null,
+      "status": 200,
+      "final_url": "https://dosyamerkez.saglik.gov.tr/Eklenti/56731/0/2026-yili-3-donem---ilk-defa-ve-yeniden-atanma-kurasi-ilan-metnipdf.pdf",
+      "content_type": "application/pdf",
+      "bytes": 206034,
+      "pages": 5,
+      "first_page_ebe_4603": false,
+      "first_page_2025_5": false
+    }
+  }
+}

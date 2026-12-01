@@ -1,104 +1,567 @@
 {
-  "updated_at": "2026-12-01T12:35:06Z",
+  "schema_version": 2,
+  "updated_at": "2026-11-30T00:22:00Z",
+  "discover": true,
+  "scan_ok": true,
+  "critical_failure": false,
   "sources": [
     {
-      "id": "osym",
-      "name": "ÖSYM (Resmî)",
-      "url": "https://www.osym.gov.tr/",
-      "ok": true,
-      "scanned": 110,
-      "accepted": 0,
-      "rejected": 110,
-      "checked_at": "2026-12-01T12:35:06Z",
-      "error": null
+      "id": "osym_kpss",
+      "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
+      "publisher": "ÖSYM",
+      "scope": "KPSS duyuruları (son dönem)",
+      "critical": true,
+      "discovery": {
+        "ok": true,
+        "links": 46,
+        "candidates": 46,
+        "filtered": 0,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 32
+      },
+      "detail": {
+        "attempted": 0,
+        "ok": 0,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 0,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 0,
+        "P3": 14,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 14
+      },
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "errors": [],
+      "state": "ok"
     },
     {
-      "id": "yhgm",
-      "name": "YHGM — Yönetim Hizmetleri GM",
-      "url": "https://yhgm.saglik.gov.tr/",
-      "ok": true,
-      "scanned": 173,
-      "accepted": 0,
-      "rejected": 173,
-      "checked_at": "2026-12-01T12:35:06Z",
-      "error": null
+      "id": "osym_kpss_duyurular",
+      "url": "https://www.osym.gov.tr/SinavGrubu/Menu/335",
+      "publisher": "ÖSYM",
+      "scope": "KPSS duyuru arşivi",
+      "critical": true,
+      "discovery": {
+        "ok": true,
+        "links": 783,
+        "candidates": 752,
+        "filtered": 31,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 89
+      },
+      "detail": {
+        "attempted": 20,
+        "ok": 20,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 2,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 20,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 7,
+        "P3": 40,
+        "duplicate": 12,
+        "new": 25,
+        "changed": 11
+      },
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "errors": [],
+      "state": "ok"
+    },
+    {
+      "id": "osym_kilavuzlar",
+      "url": "https://www.osym.gov.tr/SinavGrubu/Menu/338",
+      "publisher": "ÖSYM",
+      "scope": "KPSS tercih kılavuzları arşivi",
+      "critical": true,
+      "discovery": {
+        "ok": true,
+        "links": 235,
+        "candidates": 218,
+        "filtered": 17,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 31
+      },
+      "detail": {
+        "attempted": 20,
+        "ok": 20,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 3,
+        "ok": 3,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 101,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 23,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 6,
+        "P3": 19,
+        "duplicate": 0,
+        "new": 25,
+        "changed": 0
+      },
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "errors": [],
+      "state": "ok"
+    },
+    {
+      "id": "osym_sayisal",
+      "url": "https://www.osym.gov.tr/SinavGrubu/Menu/341",
+      "publisher": "ÖSYM",
+      "scope": "KPSS yerleştirme sayısal bilgileri",
+      "critical": false,
+      "discovery": {
+        "ok": true,
+        "links": 231,
+        "candidates": 230,
+        "filtered": 1,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 26
+      },
+      "detail": {
+        "attempted": 20,
+        "ok": 20,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 63,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 20,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 20,
+        "P3": 2,
+        "duplicate": 0,
+        "new": 20,
+        "changed": 2
+      },
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "errors": [],
+      "state": "ok"
+    },
+    {
+      "id": "osym_duyurular",
+      "url": "https://www.osym.gov.tr/Duyurular/Index",
+      "publisher": "ÖSYM",
+      "scope": "ÖSYM genel duyurular",
+      "critical": true,
+      "discovery": {
+        "ok": true,
+        "links": 499,
+        "candidates": 156,
+        "filtered": 343,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 131
+      },
+      "detail": {
+        "attempted": 1,
+        "ok": 1,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 1,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 0,
+        "P3": 25,
+        "duplicate": 14,
+        "new": 0,
+        "changed": 11
+      },
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "errors": [],
+      "state": "ok"
+    },
+    {
+      "id": "yhgm_duyurular",
+      "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html",
+      "publisher": "Sağlık Bakanlığı YHGM",
+      "scope": "YHGM duyurular (1-6. sayfa)",
+      "critical": true,
+      "discovery": {
+        "ok": true,
+        "links": 90,
+        "candidates": 78,
+        "filtered": 12,
+        "error": null,
+        "pages_ok": 6,
+        "known_skipped": 71
+      },
+      "detail": {
+        "attempted": 7,
+        "ok": 7,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 5,
+        "ok": 5,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 10,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 12,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 1,
+        "P3": 6,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 7
+      },
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "errors": [],
+      "state": "ok"
+    },
+    {
+      "id": "saglik_is_ilanlari",
+      "url": "https://www.saglik.gov.tr/is-ilanlari/",
+      "publisher": "T.C. Sağlık Bakanlığı",
+      "scope": "Bakanlık iş ilanları",
+      "critical": false,
+      "discovery": {
+        "ok": true,
+        "links": 1018,
+        "candidates": 567,
+        "filtered": 451,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 57
+      },
+      "detail": {
+        "attempted": 20,
+        "ok": 20,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 20,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 15,
+        "P3": 5,
+        "duplicate": 3,
+        "new": 0,
+        "changed": 17
+      },
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "saglik",
-      "name": "T.C. Sağlık Bakanlığı",
       "url": "https://www.saglik.gov.tr/",
-      "ok": true,
-      "scanned": 1059,
-      "accepted": 0,
-      "rejected": 1059,
-      "checked_at": "2026-12-01T12:35:06Z",
-      "error": null
+      "publisher": "T.C. Sağlık Bakanlığı",
+      "scope": "Bakanlık ana sayfa bağlantıları (yalnız keşif)",
+      "critical": false,
+      "discovery": {
+        "ok": true,
+        "links": 1018,
+        "candidates": 567,
+        "filtered": 451,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 60
+      },
+      "detail": {
+        "attempted": 20,
+        "ok": 20,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 20,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 15,
+        "P3": 7,
+        "duplicate": 19,
+        "new": 3,
+        "changed": 0
+      },
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "sygm",
-      "name": "SYGM — Sağlık Yatırımları GM",
       "url": "https://sygm.saglik.gov.tr/",
-      "ok": true,
-      "scanned": 98,
-      "accepted": 0,
-      "rejected": 98,
-      "checked_at": "2026-12-01T12:35:06Z",
-      "error": null
+      "publisher": "Sağlık Bakanlığı SYGM",
+      "scope": "Sağlık yatırımları (yalnız keşif)",
+      "critical": false,
+      "discovery": {
+        "ok": true,
+        "links": 56,
+        "candidates": 37,
+        "filtered": 19,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 31
+      },
+      "detail": {
+        "attempted": 6,
+        "ok": 6,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 6,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 2,
+        "P2": 3,
+        "P3": 1,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 6
+      },
+      "zero_reason": null,
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "khgm",
-      "name": "KHGM — Kamu Hastaneleri GM",
       "url": "https://khgm.saglik.gov.tr/",
-      "ok": true,
-      "scanned": 600,
-      "accepted": 0,
-      "rejected": 600,
-      "checked_at": "2026-12-01T12:35:06Z",
-      "error": null
+      "publisher": "Sağlık Bakanlığı KHGM",
+      "scope": "Kamu hastaneleri (yalnız keşif)",
+      "critical": false,
+      "discovery": {
+        "ok": true,
+        "links": 573,
+        "candidates": 190,
+        "filtered": 383,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 24
+      },
+      "detail": {
+        "attempted": 20,
+        "ok": 20,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 1,
+        "ok": 1,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 21,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 20,
+        "P3": 27,
+        "duplicate": 1,
+        "new": 38,
+        "changed": 8
+      },
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "errors": [],
+      "state": "ok"
     },
     {
-      "id": "hsgm",
-      "name": "HSGM — Halk Sağlığı GM",
-      "url": "https://hsgm.saglik.gov.tr/",
-      "ok": false,
-      "scanned": 0,
-      "accepted": 0,
-      "rejected": 0,
-      "checked_at": "2026-12-01T12:35:06Z",
-      "error": "<urlopen error timed out>"
+      "id": "resmigazete_refs",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2015/02/20150211-11.htm",
+      "publisher": "T.C. Resmî Gazete",
+      "scope": "Kaldırma/değişiklik referansları",
+      "critical": false,
+      "discovery": {
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": null
+      },
+      "detail": {
+        "attempted": 0,
+        "ok": 0,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 0,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
+      },
+      "zero_reason": null,
+      "errors": [],
+      "state": null
     },
     {
-      "id": "shgm",
-      "name": "SHGM — Sağlık Hizmetleri GM",
-      "url": "https://shgm.saglik.gov.tr/",
-      "ok": true,
-      "scanned": 101,
-      "accepted": 0,
-      "rejected": 101,
-      "checked_at": "2026-12-01T12:35:06Z",
-      "error": null
-    },
+      "id": "legacy_migration",
+      "url": "data/legacy_backup",
+      "publisher": null,
+      "scope": "Eski akış/arşiv göçü",
+      "critical": false,
+      "discovery": {
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": null
+      },
+      "detail": {
+        "attempted": 0,
+        "ok": 0,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 0,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
+      },
+      "zero_reason": null,
+      "errors": [],
+      "state": null
+    }
+  ],
+  "hospital_changes": [
     {
-      "id": "resmigazete",
-      "name": "T.C. Resmî Gazete",
-      "url": "https://www.resmigazete.gov.tr/",
-      "ok": true,
-      "scanned": 26,
-      "accepted": 0,
-      "rejected": 26,
-      "checked_at": "2026-12-01T12:35:06Z",
-      "error": null
-    },
-    {
-      "id": "sbb",
-      "name": "Strateji ve Bütçe Başkanlığı",
-      "url": "https://www.sbb.gov.tr/",
-      "ok": true,
-      "scanned": 79,
-      "accepted": 0,
-      "rejected": 79,
-      "checked_at": "2026-12-01T12:35:06Z",
-      "error": null
+      "change_id": "d417983270e1191d",
+      "type": "rejected",
+      "priority": null,
+      "notify_eligible": false,
+      "hospital_id": null,
+      "reason": "unmatched_project"
     }
   ]
 }

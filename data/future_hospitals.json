@@ -1,217 +1,2304 @@
 {
+  "schema_version": 2,
   "updated_at": "2026-11-29",
-  "note": "TBMM Plan ve Bütçe Komisyonu sunumları ile Sağlık Bakanlığı resmî yatırım programlarından derlenmiştir. Bir hastanenin açılması kesin yeni ebe kontenjanı anlamına gelmez; ebe kontenjanı resmî kılavuzda açıklanmadıkça 'Bilinmiyor' olarak gösterilir.",
-  "summary": "2027 yılında 5'i şehir hastanesi olmak üzere toplam 46 yeni hastanenin hizmete alınması hedeflenmektedir.",
+  "note": "Her dolu iddia, doğrudan resmî (.gov.tr) belge URL'si, belge tarihi, konum ve birebir alıntıyla desteklenir; belgesiz alanlar null'dır. Bir hastanenin açılması yeni ebe kontenjanı anlamına gelmez; ebe kontenjanı yalnız ÖSYM/YHGM yerleştirme kılavuzunda açıklanırsa gösterilir.",
+  "summary": "2027 yılında 5'i şehir hastanesi olmak üzere 46 hastanenin hizmete açılması planlanmaktadır (Sağlık Bakanlığı, 16.11.2026). Belge 5 şehir hastanesinin adını vermemektedir.",
+  "summary_evidence": [
+    {
+      "url": "https://sygm.saglik.gov.tr/TR-127111/saglik-bakanliginin-2027-yili-butcesi-tbmm-plan-ve-butce-komisyonunda-kabul-edildi.html",
+      "publisher": "Sağlık Bakanlığı Sağlık Yatırımları Genel Müdürlüğü",
+      "doc_title": "Sağlık Bakanlığının 2027 Yılı Bütçesi TBMM Plan ve Bütçe Komisyonunda Kabul Edildi",
+      "doc_date": "2026-11-16",
+      "locator": "Haber gövdesi, 3. paragraf (“2027 yılında 5'i şehir hastanesi olmak üzere 46 hastanenin daha hizmet…”)",
+      "quote": "2027 yılında 5'i şehir hastanesi olmak üzere 46 hastanenin daha hizmete açılmasının planlandığını ifade eden Bakan Memişoğlu",
+      "doc_type": "html",
+      "retrieved_at": "2026-11-29",
+      "doc_date_kind": "news_publication_date"
+    }
+  ],
+  "methodology": {
+    "status_rule": "Statü yalnız fiilî olaylardan (plan<inşaat<açılış hazırlığı<kısmi hizmet<hizmette) türetilir; tören statü üretmez; tarihi eski haber statüyü geriletmez.",
+    "significant_target_revision": "Yıl değişimi; ≥90 gün kayma; ≤12 ay içindeki ay/gün hassasiyetli hedefin başka aya taşınması; açık erteleme/geri çekme ifadesi. Yeni belge mevcut hedef kanıtından daha yeni tarihli olmalı.",
+    "midwife_quota": "Yalnız ÖSYM/YHGM yerleştirme kılavuzu tablosu.",
+    "homepage_rule": "Kurum ana sayfası kanıt sayılmaz."
+  },
+  "candidate_projects_moved": "Diyarbakır ve Mardin 2027 hedefleri birincil belgeyle ana kayda alındı (kayıt tohumlama; bildirim üretmez).",
   "hospitals": [
     {
+      "id": "samsun-sehir",
       "name": "Samsun Şehir Hastanesi",
+      "aliases": [
+        "Samsun Şehir"
+      ],
       "pid": 55,
       "city": "Samsun",
       "district": "Canik",
+      "district_verified": false,
       "type": "Şehir Hastanesi",
-      "beds": 1500,
-      "maternity": "Var (Kadın Doğum & Çocuk Hastanesi Kampüsü)",
-      "status": "Tamamlandı / Hizmete Alınma Süreci",
-      "progress": "%95+ (Tamamlanma aşaması)",
-      "first_announced_date": "2025",
-      "latest_target_date": "2026",
-      "actual_open_date": "Kademeli geçiş sürüyor",
-      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
-      "announced_midwife_quota": "Bilinmiyor (Kılavuz bekleniyor)",
-      "year": 2026,
-      "verify": "Resmî Plan / Açıklama",
-      "source_url": "https://sygm.saglik.gov.tr/",
-      "last_verified": "2026-11-29",
+      "claims": {
+        "beds": {
+          "value": 1458,
+          "evidence": [
+            {
+              "url": "https://www.iletisim.gov.tr/turkce/haberler/detay/cumhurbaskanierdogan-samsun-sehir-hastanesinin-acilisinda-konustu",
+              "publisher": "T.C. Cumhurbaşkanlığı İletişim Başkanlığı",
+              "doc_title": "Cumhurbaşkanı Erdoğan, Samsun Şehir Hastanesinin açılışında konuştu",
+              "doc_date": "2026-09-13",
+              "locator": "Haber gövdesi, 7. paragraf (“Şöyle bir bakın, burası Samsun Şehir Hastanesi. Laf ola beri gele yok.…”)",
+              "quote": "1458 yatak kapasitesi, 230 yoğun bakım yatağı",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "note": "Kesin sayı açılış töreni belgesinden. Daha yeni genel konuşmadaki 1.500 yuvarlak/yaklaşık ifade olarak ayrı tutuldu.",
+          "approximate_mentions": [
+            {
+              "value": 1500,
+              "approximate": true,
+              "evidence": {
+                "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+                "publisher": "T.C. Sağlık Bakanlığı",
+                "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+                "doc_date": "2026-11-07",
+                "locator": "Haber gövdesi, 5. paragraf (“Sağlık Bakanı Memişoğlu, Cumhurbaşkanı Recep Tayyip Erdoğan’ın liderli…”)",
+                "quote": "1.500 yataklı Samsun, 1.300 yataklı Aydın ve 2.000 yataklı Şanlıurfa Şehir Hastanelerimizi tamamlayarak milletimizin hizmetine sunduk.",
+                "doc_type": "html",
+                "retrieved_at": "2026-11-29",
+                "doc_date_kind": "news_publication_date"
+              }
+            }
+          ]
+        },
+        "maternity": {
+          "value": "Var — Kadın Doğum ve Çocuk Hastalıkları klinikleri ve acil servisleri hizmette",
+          "evidence": [
+            {
+              "url": "https://samsunism.saglik.gov.tr/TR-376932/samsun-sehir-hastanemizin-kadin-dogum-ve-cocuk-hastaliklari-klinik--acil-servisleri-hizmete-girdi-ilk-bebeklerimiz-dunyaya-gozlerini-acti.html",
+              "publisher": "Samsun İl Sağlık Müdürlüğü",
+              "doc_title": "Samsun Şehir Hastanemizin Kadın Doğum Ve Çocuk Hastalıkları Klinik / Acil Servisleri Hizmete Girdi. İlk Bebeklerimiz Dünyaya Gözlerini Açtı",
+              "doc_date": "2026-03-02",
+              "locator": "Haber gövdesi, 1. paragraf (“Samsun Şehir Hastanesi Kadın Doğum ve Çocuk Hastalıkları kliniklerimiz…”)",
+              "quote": "Samsun Şehir Hastanesi Kadın Doğum ve Çocuk Hastalıkları kliniklerimiz ve acil servislerimiz hizmete girdi.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ]
+        },
+        "progress": {
+          "value": null,
+          "evidence": [],
+          "note": "Hizmette; fiziki ilerleme yüzdesi gerekmez."
+        },
+        "target_date": {
+          "value": "2025-11",
+          "evidence": [
+            {
+              "url": "https://www.saglik.gov.tr/TR-110947/saglik-bakani-prof-dr-kemal-memisoglunun-samsun-ziyareti.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Prof. Dr. Kemal Memişoğlu’nun Samsun Ziyareti",
+              "doc_date": "2025-09-17",
+              "locator": "Haber gövdesi, 8. paragraf (““Samsun da, biliyorsunuz, esasında Cumhurbaşkanımız Sayın Recep Tayyip…”)",
+              "quote": "Bu sene sonu itibarıyla en geç Kasım ayında Samsunlu vatandaşlarımıza şehir hastanemizdeki",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "qualifier": "service_start_target",
+          "note": "Hizmete girişten önceki son resmî hedef ('en geç Kasım ayında'); gerçekleşme 2026'ya kaydı."
+        },
+        "actual_service_start": {
+          "value": "2026-01-24",
+          "evidence": [
+            {
+              "url": "https://www.saglik.gov.tr/TR-116380/saglik-bakani-memisoglu-aydin-sehir-hastanesi-acilis-toreninde-konustu.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Memişoğlu Aydın Şehir Hastanesi Açılış Töreni’nde Konuştu",
+              "doc_date": "2026-01-27",
+              "locator": "Haber gövdesi, 3. paragraf (“Şehir hastanelerinin sağlıkta dönüşümün en önemli yapı taşlarından bir…”)",
+              "quote": "Samsun Şehir Hastanemiz hasta kabulüne başladı.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "corroboration": [
+            {
+              "url": "https://www.iletisim.gov.tr/turkce/haberler/detay/cumhurbaskanierdogan-samsun-sehir-hastanesinin-acilisinda-konustu",
+              "publisher": "T.C. Cumhurbaşkanlığı İletişim Başkanlığı",
+              "doc_title": "Cumhurbaşkanı Erdoğan, Samsun Şehir Hastanesinin açılışında konuştu",
+              "doc_date": "2026-09-13",
+              "locator": "Haber gövdesi, 7. paragraf (“Şöyle bir bakın, burası Samsun Şehir Hastanesi. Laf ola beri gele yok.…”)",
+              "quote": "Şehir hastanemizin bugünden itibaren hizmete girmesiyle",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "precision": "not_later_than",
+          "note": "Kademeli hasta kabulü en geç 24.01.2026'da başlamıştı (ilk gün belgelenmedi). Tam hizmete geçiş günü belgelenmedi; resmî açılış töreni 13.09.2026 ayrı bir olaydır."
+        },
+        "staff_need": {
+          "value": null,
+          "evidence": [],
+          "note": "Proje özelinde resmî personel ihtiyacı sayısı yayımlanmadı."
+        },
+        "midwife_quota": {
+          "value": null,
+          "evidence": [],
+          "note": "Ebe kontenjanı yalnız ÖSYM/YHGM yerleştirme kılavuzu tablosundan alınır; açılış/yatırım belgesinden çıkarılmaz."
+        }
+      },
       "timeline": [
-        {"date": "2025", "event": "İnşaat ve tıbbi donanım süreçleri hızlandırıldı."},
-        {"date": "2026", "event": "1.500 yataklı tesisin tamamlanarak hizmete alınma süreci duyuruldu."}
-      ]
+        {
+          "id": "samsun-sehir:opening_prep:2025-02-28",
+          "date": "2025-02-28",
+          "date_precision": "day",
+          "kind": "opening_prep",
+          "text": "Yüklenici firma geçici kabul başvurusu yaptı.",
+          "evidence": {
+            "url": "https://samsunism.saglik.gov.tr/TR-342487/samsun-sehir-hastanemiz-icin-geri-sayim-sureci-basladi-28-subat-2025-tarihinde-firma-tarafindan-saglik-bakanligimiza-gecici-kabul-basvurusu-yapildi.html",
+            "publisher": "Samsun İl Sağlık Müdürlüğü",
+            "doc_title": "Samsun Şehir Hastanemiz İçin Geri Sayım Süreci Başladı. 28 Şubat 2025 Tarihinde Firma Tarafından Sağlık Bakanlığımıza Geçici Kabul Başvurusu Yapıldı.",
+            "doc_date": "2025-03-20",
+            "locator": "Haber gövdesi, 4. paragraf (“Toplantı sonucunda artık Samsunlulara, Şehir Hastanemizin açılış sürec…”)",
+            "quote": "firma tarafından Sağlık Bakanlığımıza 28 Şubat 2025 tarihinde geçici kabul başvurusu yapıldığını",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Yüklenici firma geçici kabul başvurusu yaptı."
+        },
+        {
+          "id": "samsun-sehir:plan:2025-09-13",
+          "date": "2025-09-13",
+          "date_precision": "day",
+          "kind": "plan",
+          "text": "Bakan: en geç Kasım 2025'te hizmete girecek.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-110947/saglik-bakani-prof-dr-kemal-memisoglunun-samsun-ziyareti.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Prof. Dr. Kemal Memişoğlu’nun Samsun Ziyareti",
+            "doc_date": "2025-09-17",
+            "locator": "Haber gövdesi, 8. paragraf (““Samsun da, biliyorsunuz, esasında Cumhurbaşkanımız Sayın Recep Tayyip…”)",
+            "quote": "Bu sene sonu itibarıyla en geç Kasım ayında Samsunlu vatandaşlarımıza şehir hastanemizdeki",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: en geç Kasım 2025'te hizmete girecek."
+        },
+        {
+          "id": "samsun-sehir:partial_service:2026-01-24",
+          "date": "2026-01-24",
+          "date_precision": "day",
+          "kind": "partial_service",
+          "text": "Bakan, hasta kabulüne başlandığını açıkladı (en geç bu tarih).",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-116380/saglik-bakani-memisoglu-aydin-sehir-hastanesi-acilis-toreninde-konustu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Aydın Şehir Hastanesi Açılış Töreni’nde Konuştu",
+            "doc_date": "2026-01-27",
+            "locator": "Haber gövdesi, 3. paragraf (“Şehir hastanelerinin sağlıkta dönüşümün en önemli yapı taşlarından bir…”)",
+            "quote": "Samsun Şehir Hastanemiz hasta kabulüne başladı.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "also_reported_by": [
+            {
+              "url": "https://www.saglik.gov.tr/TR-119477/bakan-memisoglu-tekirdagda-cosb-kapakli-devlet-hastanesinin-acilisinda-konustu.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Bakan Memişoğlu Tekirdağ’da ÇOSB Kapaklı Devlet Hastanesinin Açılışında Konuştu",
+              "doc_date": "2026-08-11",
+              "locator": "Haber gövdesi, 8. paragraf (“Sağlık Bakanı Memişoğlu, Türkiye genelinde yapımı devam eden şehir has…”)",
+              "quote": "Samsun Şehir Hastanesinde hasta kabulüne başlandığını, Ordu Şehir Hastanesinde ise birkaç hafta içinde hasta kabulüne başlanacağını söyledi. Trabzon Şehir Hastanesinde Kasım ayı itibarıyla, Sakarya Şehir Hastanesinde ise Ocak 2027 itibarıyla hasta hizmetlerine başlanmasının planlandığını ifade eden Bakan Memişoğlu, Şanlıurfa Şehir Hastanesinin de Ekim 2026 itibarıyla hizmete sunulacağını söyledi.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "event": "Bakan, hasta kabulüne başlandığını açıkladı (en geç bu tarih)."
+        },
+        {
+          "id": "samsun-sehir:partial_service:2026-03-02",
+          "date": "2026-03-02",
+          "date_precision": "day",
+          "kind": "partial_service",
+          "text": "Kadın Doğum ve Çocuk Hastalıkları klinikleri ve acil servisleri taşındı, hizmete girdi.",
+          "evidence": {
+            "url": "https://samsunism.saglik.gov.tr/TR-376932/samsun-sehir-hastanemizin-kadin-dogum-ve-cocuk-hastaliklari-klinik--acil-servisleri-hizmete-girdi-ilk-bebeklerimiz-dunyaya-gozlerini-acti.html",
+            "publisher": "Samsun İl Sağlık Müdürlüğü",
+            "doc_title": "Samsun Şehir Hastanemizin Kadın Doğum Ve Çocuk Hastalıkları Klinik / Acil Servisleri Hizmete Girdi. İlk Bebeklerimiz Dünyaya Gözlerini Açtı",
+            "doc_date": "2026-03-02",
+            "locator": "Haber gövdesi, 1. paragraf (“Samsun Şehir Hastanesi Kadın Doğum ve Çocuk Hastalıkları kliniklerimiz…”)",
+            "quote": "Samsun Şehir Hastanesi Kadın Doğum ve Çocuk Hastalıkları kliniklerimiz ve acil servislerimiz hizmete girdi.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Kadın Doğum ve Çocuk Hastalıkları klinikleri ve acil servisleri taşındı, hizmete girdi."
+        },
+        {
+          "id": "samsun-sehir:ceremony:2026-09-13",
+          "date": "2026-09-13",
+          "date_precision": "day",
+          "kind": "ceremony",
+          "text": "Cumhurbaşkanı katılımıyla resmî açılış töreni.",
+          "evidence": {
+            "url": "https://www.iletisim.gov.tr/turkce/haberler/detay/cumhurbaskanierdogan-samsun-sehir-hastanesinin-acilisinda-konustu",
+            "publisher": "T.C. Cumhurbaşkanlığı İletişim Başkanlığı",
+            "doc_title": "Cumhurbaşkanı Erdoğan, Samsun Şehir Hastanesinin açılışında konuştu",
+            "doc_date": "2026-09-13",
+            "locator": "Haber gövdesi, 1. paragraf (“Cumhurbaşkanı Recep Tayyip Erdoğan, Samsun Şehir Hastanesi Açılış Töre…”)",
+            "quote": "Cumhurbaşkanı Recep Tayyip Erdoğan, Samsun Şehir Hastanesi Açılış Töreni'nde konuştu.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Cumhurbaşkanı katılımıyla resmî açılış töreni."
+        },
+        {
+          "id": "samsun-sehir:service_start:2026",
+          "date": "2026",
+          "date_precision": "year",
+          "kind": "service_start",
+          "text": "Bakan: tamamlanarak hizmete sunuldu. Tam hizmete geçiş günü birincil belgede yok; 13.09.2026 tören konuşmasındaki 'bugünden itibaren' ifadesi ayrıca saklandı, fiilî başlangıç kanıtı sayılmadı.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+            "doc_date": "2026-11-07",
+            "locator": "Haber gövdesi, 5. paragraf (“Sağlık Bakanı Memişoğlu, Cumhurbaşkanı Recep Tayyip Erdoğan’ın liderli…”)",
+            "quote": "1.500 yataklı Samsun, 1.300 yataklı Aydın ve 2.000 yataklı Şanlıurfa Şehir Hastanelerimizi tamamlayarak milletimizin hizmetine sunduk.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: tamamlanarak hizmete sunuldu. Tam hizmete geçiş günü birincil belgede yok; 13.09.2026 tören konuşmasındaki 'bugünden itibaren' ifadesi ayrıca saklandı, fiilî başlangıç kanıtı sayılmadı."
+        }
+      ],
+      "audit": [
+        {
+          "checked_at": "2026-11-29",
+          "target": "samsunism / saglik.gov.tr / iletisim.gov.tr",
+          "result": "Yatak 1458 (eski 900 proje değeri yerine açılış belgesi). Eski kayıttaki 1500 yatak ve '%95+' belgesizdi, kaldırıldı."
+        },
+        {
+          "checked_at": "2026-11-29",
+          "target": "ilk hasta kabul günü",
+          "result": "Birincil belgede gün bulunamadı; 'en geç 24.01.2026' olarak işaretlendi."
+        }
+      ],
+      "status": "in_service",
+      "status_basis": "samsun-sehir:service_start:2026",
+      "status_label": "Hizmette",
+      "beds": 1458,
+      "first_announced_date": "13 Eylül 2025",
+      "maternity": "Var — Kadın Doğum ve Çocuk Hastalıkları klinikleri ve acil servisleri hizmette",
+      "progress": "%100 (hizmette)",
+      "latest_target_date": "Kasım 2025",
+      "actual_open_date": "En geç 24 Ocak 2026 (belgeye göre bu tarihte başlamıştı)",
+      "announced_staff_need": "Resmî belgede açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor (yerleştirme kılavuzunda açıklanmadı)",
+      "year": 2026,
+      "verify": "Resmî ve Kesinleşmiş",
+      "source_url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+      "last_verified": "2026-11-29"
     },
     {
+      "id": "aydin-sehir",
       "name": "Aydın Şehir Hastanesi",
+      "aliases": [
+        "Aydın Şehir"
+      ],
       "pid": 9,
       "city": "Aydın",
       "district": "Efeler",
+      "district_verified": false,
       "type": "Şehir Hastanesi",
-      "beds": 1300,
-      "maternity": "Var (Kadın Doğum & Çocuk)",
-      "status": "Tamamlandı / Hizmete Alınma Süreci",
-      "progress": "%95+ (Tamamlanma aşaması)",
-      "first_announced_date": "2025",
-      "latest_target_date": "2026",
-      "actual_open_date": "Açılış süreci devam ediyor",
-      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
-      "announced_midwife_quota": "Bilinmiyor (Kılavuz bekleniyor)",
-      "year": 2026,
-      "verify": "Resmî Plan / Açıklama",
-      "source_url": "https://sygm.saglik.gov.tr/",
-      "last_verified": "2026-11-29",
+      "claims": {
+        "beds": {
+          "value": 1300,
+          "evidence": [
+            {
+              "url": "https://sygm.saglik.gov.tr/TR-116399/aydin-sehir-hastanesi-hizmete-acildi-egenin-yeni-saglik-ussu.html",
+              "publisher": "Sağlık Bakanlığı Sağlık Yatırımları Genel Müdürlüğü",
+              "doc_title": "Aydın Şehir Hastanesi Hizmete Açıldı: Ege'nin Yeni Sağlık Üssü",
+              "doc_date": "2026-01-24",
+              "locator": "Haber gövdesi, 4. paragraf (“Aydın ve çevre illere hizmet verecek olan dev sağlık kompleksi, toplam…”)",
+              "quote": "Aydın ve çevre illere hizmet verecek olan dev sağlık kompleksi, toplamda 1.300 yatak kapasitesine sahip.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            },
+            {
+              "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+              "doc_date": "2026-11-07",
+              "locator": "Haber gövdesi, 5. paragraf (“Sağlık Bakanı Memişoğlu, Cumhurbaşkanı Recep Tayyip Erdoğan’ın liderli…”)",
+              "quote": "1.500 yataklı Samsun, 1.300 yataklı Aydın ve 2.000 yataklı Şanlıurfa Şehir Hastanelerimizi tamamlayarak milletimizin hizmetine sunduk.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ]
+        },
+        "maternity": {
+          "value": "Var — Kadın Doğum ve Çocuk Hastalıkları poliklinikleri ve acil servisi Aydın Şehir yerleşkesinde",
+          "evidence": [
+            {
+              "url": "https://aydinkdch.saglik.gov.tr/TR-1431346/hastanemiz-aydin-sehir-hastanesi-yerleskesinde-vatandaslarimiza-hizmet-vermeye-baslamistir.html",
+              "publisher": "Aydın Kadın Doğum ve Çocuk Hastalıkları Hastanesi",
+              "doc_title": "Hastanemiz Aydın Şehir Hastanesi yerleşkesinde vatandaşlarımıza hizmet vermeye başlamıştır.",
+              "doc_date": "2026-01-15",
+              "locator": "Haber gövdesi, 1. paragraf (“İl Sağlık Müdürümüz Dr. Eser Şenkul, 12 Ocak Pazartesi günü (Bugün) it…”)",
+              "quote": "12 Ocak Pazartesi günü (Bugün) itibarıyla Aydın Şehir Hastanemizde hizmet sunumuna başlayan Kadın Doğum ve Çocuk Hastalıkları poliklinikleri ve acil servis alanlarında incelemelerde bulundu.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ]
+        },
+        "progress": {
+          "value": null,
+          "evidence": [],
+          "note": "Hizmette."
+        },
+        "target_date": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgede bulunamadı."
+        },
+        "actual_service_start": {
+          "value": "2026-01-12",
+          "evidence": [
+            {
+              "url": "https://aydinkdch.saglik.gov.tr/TR-1431346/hastanemiz-aydin-sehir-hastanesi-yerleskesinde-vatandaslarimiza-hizmet-vermeye-baslamistir.html",
+              "publisher": "Aydın Kadın Doğum ve Çocuk Hastalıkları Hastanesi",
+              "doc_title": "Hastanemiz Aydın Şehir Hastanesi yerleşkesinde vatandaşlarımıza hizmet vermeye başlamıştır.",
+              "doc_date": "2026-01-15",
+              "locator": "Haber gövdesi, 1. paragraf (“İl Sağlık Müdürümüz Dr. Eser Şenkul, 12 Ocak Pazartesi günü (Bugün) it…”)",
+              "quote": "12 Ocak Pazartesi günü (Bugün) itibarıyla Aydın Şehir Hastanemizde hizmet sunumuna başlayan Kadın Doğum ve Çocuk Hastalıkları poliklinikleri ve acil servis alanlarında incelemelerde bulundu.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "corroboration": [
+            {
+              "url": "https://sygm.saglik.gov.tr/TR-116399/aydin-sehir-hastanesi-hizmete-acildi-egenin-yeni-saglik-ussu.html",
+              "publisher": "Sağlık Bakanlığı Sağlık Yatırımları Genel Müdürlüğü",
+              "doc_title": "Aydın Şehir Hastanesi Hizmete Açıldı: Ege'nin Yeni Sağlık Üssü",
+              "doc_date": "2026-01-24",
+              "locator": "Haber gövdesi, 3. paragraf (“Sağlıklı Türkiye Yüzyılı vizyonunun en önemli yapı taşlarından biri ol…”)",
+              "quote": "Cumhurbaşkanı Recep Tayyip Erdoğan ve Sağlık Bakanı Prof. Dr. Kemal Memişoğlu’nun katıldığı törenle hizmete açıldı.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "precision": "day",
+          "qualifier": "first_partial_service",
+          "note": "İlk belgelenen fiilî hizmet: Kadın Doğum ve Çocuk poliklinikleri ve acil 12.01.2026. Açılış töreni 24.01.2026, ek poliklinikler 13.04.2026 ayrı olaylardır."
+        },
+        "staff_need": {
+          "value": null,
+          "evidence": [],
+          "note": "Proje özelinde resmî personel ihtiyacı sayısı yayımlanmadı."
+        },
+        "midwife_quota": {
+          "value": null,
+          "evidence": [],
+          "note": "Ebe kontenjanı yalnız ÖSYM/YHGM yerleştirme kılavuzu tablosundan alınır; açılış/yatırım belgesinden çıkarılmaz."
+        }
+      },
       "timeline": [
-        {"date": "2025", "event": "Fiziki gerçekleşme tamamlanma aşamasına geldi."},
-        {"date": "2026", "event": "1.300 yataklı tesisin 2026 açılış takviminde yer aldığı teyit edildi."}
-      ]
+        {
+          "id": "aydin-sehir:partial_service:2026-01-12",
+          "date": "2026-01-12",
+          "date_precision": "day",
+          "kind": "partial_service",
+          "text": "Kadın Doğum ve Çocuk Hastalıkları poliklinikleri ve acil servisi şehir hastanesinde hizmete başladı.",
+          "evidence": {
+            "url": "https://aydinkdch.saglik.gov.tr/TR-1431346/hastanemiz-aydin-sehir-hastanesi-yerleskesinde-vatandaslarimiza-hizmet-vermeye-baslamistir.html",
+            "publisher": "Aydın Kadın Doğum ve Çocuk Hastalıkları Hastanesi",
+            "doc_title": "Hastanemiz Aydın Şehir Hastanesi yerleşkesinde vatandaşlarımıza hizmet vermeye başlamıştır.",
+            "doc_date": "2026-01-15",
+            "locator": "Haber gövdesi, 1. paragraf (“İl Sağlık Müdürümüz Dr. Eser Şenkul, 12 Ocak Pazartesi günü (Bugün) it…”)",
+            "quote": "12 Ocak Pazartesi günü (Bugün) itibarıyla Aydın Şehir Hastanemizde hizmet sunumuna başlayan Kadın Doğum ve Çocuk Hastalıkları poliklinikleri ve acil servis alanlarında incelemelerde bulundu.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Kadın Doğum ve Çocuk Hastalıkları poliklinikleri ve acil servisi şehir hastanesinde hizmete başladı."
+        },
+        {
+          "id": "aydin-sehir:ceremony:2026-01-24",
+          "date": "2026-01-24",
+          "date_precision": "day",
+          "kind": "ceremony",
+          "text": "Cumhurbaşkanı katılımıyla açılış töreni.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-116380/saglik-bakani-memisoglu-aydin-sehir-hastanesi-acilis-toreninde-konustu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Aydın Şehir Hastanesi Açılış Töreni’nde Konuştu",
+            "doc_date": "2026-01-27",
+            "locator": "Haber gövdesi, 1. paragraf (“Sağlık Bakanı Prof. Dr. Kemal Memişoğlu, 24 Ocak 2026 Cumartesi günü, …”)",
+            "quote": "Sağlık Bakanı Prof. Dr. Kemal Memişoğlu, 24 Ocak 2026 Cumartesi günü, Cumhurbaşkanı Recep Tayyip Erdoğan’ın teşrifleriyle gerçekleştirilen, Aydın’da 11 yeni sağlık tesisinin toplu açılış töreni ile Aydın Şehir Hastanesinin açılış törenine katıldı.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Cumhurbaşkanı katılımıyla açılış töreni."
+        },
+        {
+          "id": "aydin-sehir:service_start:2026-01-24",
+          "date": "2026-01-24",
+          "date_precision": "day",
+          "kind": "service_start",
+          "text": "SYGM: törenle hizmete açıldı.",
+          "evidence": {
+            "url": "https://sygm.saglik.gov.tr/TR-116399/aydin-sehir-hastanesi-hizmete-acildi-egenin-yeni-saglik-ussu.html",
+            "publisher": "Sağlık Bakanlığı Sağlık Yatırımları Genel Müdürlüğü",
+            "doc_title": "Aydın Şehir Hastanesi Hizmete Açıldı: Ege'nin Yeni Sağlık Üssü",
+            "doc_date": "2026-01-24",
+            "locator": "Haber gövdesi, 3. paragraf (“Sağlıklı Türkiye Yüzyılı vizyonunun en önemli yapı taşlarından biri ol…”)",
+            "quote": "Cumhurbaşkanı Recep Tayyip Erdoğan ve Sağlık Bakanı Prof. Dr. Kemal Memişoğlu’nun katıldığı törenle hizmete açıldı.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "SYGM: törenle hizmete açıldı."
+        },
+        {
+          "id": "aydin-sehir:service_expansion:2026-04-13",
+          "date": "2026-04-13",
+          "date_precision": "day",
+          "kind": "service_expansion",
+          "text": "Göğüs, Psikiyatri, Dahiliye, Romatoloji, Dermatoloji, Enfeksiyon poliklinikleri hizmete başladı.",
+          "evidence": {
+            "url": "https://aydinism.saglik.gov.tr/TR-381156/aydin-sehir-hastanesinde-yeni-acilan-poliklinikler-hizmete-basladi.html",
+            "publisher": "Aydın İl Sağlık Müdürlüğü",
+            "doc_title": "Aydın Şehir Hastanesi’nde Yeni Açılan Poliklinikler Hizmete Başladı",
+            "doc_date": "2026-04-13",
+            "locator": "Haber gövdesi, 2. paragraf (“Ziyaret kapsamında, 13.04.2026 tarihi itibarıyla hizmet vermeye başlay…”)",
+            "quote": "13.04.2026 tarihi itibarıyla hizmet vermeye başlayan Göğüs Hastalıkları, Psikiyatri, Dahiliye, Romatoloji, Cildiye (Dermatoloji) ve Enfeksiyon Hastalıkları polikliniklerini",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Göğüs, Psikiyatri, Dahiliye, Romatoloji, Dermatoloji, Enfeksiyon poliklinikleri hizmete başladı."
+        }
+      ],
+      "audit": [
+        {
+          "checked_at": "2026-11-29",
+          "target": "sygm / saglik.gov.tr / aydinism",
+          "result": "Eski kayıttaki 'açılış süreci devam ediyor' yanlıştı. İlk kısmi hizmet 12.01.2026 (KDÇ), tören ve hizmete açılış 24.01.2026, ek poliklinikler 13.04.2026."
+        }
+      ],
+      "status": "in_service",
+      "status_basis": "aydin-sehir:service_start:2026-01-24",
+      "status_label": "Hizmette",
+      "beds": 1300,
+      "first_announced_date": null,
+      "maternity": "Var — Kadın Doğum ve Çocuk Hastalıkları poliklinikleri ve acil servisi Aydın Şehir yerleşkesinde",
+      "progress": "%100 (hizmette)",
+      "latest_target_date": "Resmî hedef belgesi bulunamadı",
+      "actual_open_date": "12 Ocak 2026",
+      "announced_staff_need": "Resmî belgede açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor (yerleştirme kılavuzunda açıklanmadı)",
+      "year": 2026,
+      "verify": "Resmî ve Kesinleşmiş",
+      "source_url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+      "last_verified": "2026-11-29"
     },
     {
+      "id": "trabzon-sehir",
       "name": "Trabzon Şehir Hastanesi",
+      "aliases": [
+        "Trabzon Şehir"
+      ],
       "pid": 61,
       "city": "Trabzon",
       "district": "Ortahisar (Akyazı)",
+      "district_verified": false,
       "type": "Şehir Hastanesi",
-      "beds": 950,
-      "maternity": "Var (Kadın Doğum & Çocuk Poliklinikleri Kasım 2026'da Açıldı)",
-      "status": "Kademeli Hasta Kabulü Başladı",
-      "progress": "%100 (Kademeli taşınma)",
-      "first_announced_date": "2025",
-      "latest_target_date": "Kasım 2026 (Tam kapasite: 2027 başı)",
-      "actual_open_date": "2026-11 (Kademeli)",
-      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
-      "announced_midwife_quota": "Bilinmiyor (Kılavuz bekleniyor)",
-      "year": 2026,
-      "verify": "Resmî ve Kesinleşmiş",
-      "source_url": "https://sygm.saglik.gov.tr/",
-      "last_verified": "2026-11-29",
+      "claims": {
+        "beds": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgede bulunamadı."
+        },
+        "maternity": {
+          "value": null,
+          "evidence": [],
+          "note": "Bu projeye özgü kadın doğum birimi resmî belgede bulunamadı."
+        },
+        "progress": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgede bulunamadı."
+        },
+        "target_date": {
+          "value": "2026-11-30",
+          "evidence": [
+            {
+              "url": "https://trabzonism.saglik.gov.tr/TR-398976/trabzon-sehir-hastanesi.html",
+              "publisher": "Trabzon İl Sağlık Müdürlüğü",
+              "doc_title": "Trabzon Şehir Hastanesi",
+              "doc_date": "2026-11-27",
+              "locator": "Haber gövdesi, 1. paragraf (“İl Sağlık Müdürümüz Dr. Mehmet Topsakal; Trabzon Valisi Sayın Tahir Şa…”)",
+              "quote": "30 Kasım 2026 tarihinde hasta kabulüne başlaması planlanan Trabzon Şehir Hastanemizde incelemelerde bulundu.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "precision": "day",
+          "qualifier": "patient_admission_target",
+          "note": "İl Sağlık Müdürlüğü 27.11.2026: 30 Kasım 2026'da hasta kabulüne başlaması planlanıyor.",
+          "history": [
+            {
+              "value": "2026-11",
+              "evidence": {
+                "url": "https://www.saglik.gov.tr/TR-119263/saglik-bakani-memisoglu-trabzon-sehir-hastanesinde-incelemelerde-bulundu.html",
+                "publisher": "T.C. Sağlık Bakanlığı",
+                "doc_title": "Sağlık Bakanı Memişoğlu Trabzon Şehir Hastanesinde İncelemelerde Bulundu",
+                "doc_date": "2026-07-30",
+                "locator": "Haber gövdesi, 3. paragraf (“Sağlık Bakanı Memişoğlu, Trabzon’un sağlık alanında bölgenin lider ill…”)",
+                "quote": "Hedefimiz Kasım ayının sonu itibarıyla bu hastaneye ilk hastamızı almak.",
+                "doc_type": "html",
+                "retrieved_at": "2026-11-29",
+                "doc_date_kind": "news_publication_date"
+              },
+              "note": "'Kasım ayının sonu itibarıyla ilk hasta'"
+            }
+          ]
+        },
+        "actual_service_start": {
+          "value": null,
+          "evidence": [],
+          "note": "29.11.2026 itibarıyla fiilî hasta kabulü belgelenmedi."
+        },
+        "staff_need": {
+          "value": null,
+          "evidence": [],
+          "note": "Proje özelinde resmî personel ihtiyacı sayısı yayımlanmadı."
+        },
+        "midwife_quota": {
+          "value": null,
+          "evidence": [],
+          "note": "Ebe kontenjanı yalnız ÖSYM/YHGM yerleştirme kılavuzu tablosundan alınır; açılış/yatırım belgesinden çıkarılmaz."
+        }
+      },
       "timeline": [
-        {"date": "2025", "event": "900+ yatak kapasiteli proje 2026 açılışına planlandı."},
-        {"date": "2026-11", "event": "Kadın doğum ve çocuk poliklinikleriyle kademeli hasta kabulüne başladı."}
-      ]
+        {
+          "id": "trabzon-sehir:plan:2026-07-24",
+          "date": "2026-07-24",
+          "date_precision": "day",
+          "kind": "plan",
+          "text": "Bakan: hastane fiilen bitti, hedef Kasım sonunda ilk hasta.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-119263/saglik-bakani-memisoglu-trabzon-sehir-hastanesinde-incelemelerde-bulundu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Trabzon Şehir Hastanesinde İncelemelerde Bulundu",
+            "doc_date": "2026-07-30",
+            "locator": "Haber gövdesi, 3. paragraf (“Sağlık Bakanı Memişoğlu, Trabzon’un sağlık alanında bölgenin lider ill…”)",
+            "quote": "Hedefimiz Kasım ayının sonu itibarıyla bu hastaneye ilk hastamızı almak.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: hastane fiilen bitti, hedef Kasım sonunda ilk hasta."
+        },
+        {
+          "id": "trabzon-sehir:opening_prep:2026-07-25",
+          "date": "2026-07-25",
+          "date_precision": "day",
+          "kind": "opening_prep",
+          "text": "Bakan: geçici kabul aşamasına geçildi.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-119264/saglik-bakani-memisoglu-rize-sehir-hastanesinde-incelemelerde-bulundu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Rize Şehir Hastanesinde İncelemelerde Bulundu",
+            "doc_date": "2026-07-30",
+            "locator": "Haber gövdesi, 9. paragraf (“Sağlık Bakanı Memişoğlu, şehir hastanelerinin en üst düzey sağlık hizm…”)",
+            "quote": "Ordu, Şanlıurfa ve Trabzon Şehir Hastanelerinde ise geçici kabul aşamasına geçildiğini",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: geçici kabul aşamasına geçildi."
+        },
+        {
+          "id": "trabzon-sehir:plan:2026-11-06",
+          "date": "2026-11-06",
+          "date_precision": "day",
+          "kind": "plan",
+          "text": "Bakan: bu yıl içinde hasta kabulüne başlanacak.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+            "doc_date": "2026-11-07",
+            "locator": "Haber gövdesi, 5. paragraf (“Sağlık Bakanı Memişoğlu, Cumhurbaşkanı Recep Tayyip Erdoğan’ın liderli…”)",
+            "quote": "Trabzon Şehir Hastanemizde de bu yıl içinde hasta kabulüne başlayacağız.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: bu yıl içinde hasta kabulüne başlanacak."
+        },
+        {
+          "id": "trabzon-sehir:opening_prep:2026-11-18",
+          "date": "2026-11-18",
+          "date_precision": "day",
+          "kind": "opening_prep",
+          "text": "SYGM: hizmete başlaması için gün sayıyor.",
+          "evidence": {
+            "url": "https://sygm.saglik.gov.tr/TR-127185/trabzon-sehir-hastanesinde-sona-yaklasiliyor.html",
+            "publisher": "Sağlık Bakanlığı Sağlık Yatırımları Genel Müdürlüğü",
+            "doc_title": "Trabzon Şehir Hastanesinde Sona Yaklaşılıyor",
+            "doc_date": "2026-11-18",
+            "locator": "Haber gövdesi, 3. paragraf (“Hizmete başlaması için gün sayan Trabzon Şehir Hastanesindeki çalışmal…”)",
+            "quote": "Hizmete başlaması için gün sayan Trabzon Şehir Hastanesindeki çalışmaları yerinde değerlendiren",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "SYGM: hizmete başlaması için gün sayıyor."
+        },
+        {
+          "id": "trabzon-sehir:plan:2026-11-27",
+          "date": "2026-11-27",
+          "date_precision": "day",
+          "kind": "plan",
+          "text": "İl Sağlık Müdürlüğü: 30 Kasım 2026'da hasta kabulü planlanıyor.",
+          "evidence": {
+            "url": "https://trabzonism.saglik.gov.tr/TR-398976/trabzon-sehir-hastanesi.html",
+            "publisher": "Trabzon İl Sağlık Müdürlüğü",
+            "doc_title": "Trabzon Şehir Hastanesi",
+            "doc_date": "2026-11-27",
+            "locator": "Haber gövdesi, 1. paragraf (“İl Sağlık Müdürümüz Dr. Mehmet Topsakal; Trabzon Valisi Sayın Tahir Şa…”)",
+            "quote": "30 Kasım 2026 tarihinde hasta kabulüne başlaması planlanan Trabzon Şehir Hastanemizde incelemelerde bulundu.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "İl Sağlık Müdürlüğü: 30 Kasım 2026'da hasta kabulü planlanıyor."
+        }
+      ],
+      "audit": [
+        {
+          "checked_at": "2026-11-29",
+          "target": "saglik.gov.tr / sygm / trabzonism",
+          "result": "Eski kayıttaki 'Kasım 2026'da kademeli hasta kabulü başladı' ve 'kadın doğum poliklinikleri açıldı' iddiaları belgesizdi, kaldırıldı. 950 yatak belgelenemedi → null."
+        }
+      ],
+      "status": "opening_prep",
+      "status_basis": "trabzon-sehir:opening_prep:2026-07-25",
+      "status_label": "Açılış Hazırlığı (Geçici Kabul / Taşınma Öncesi)",
+      "beds": "Belgelenmedi —",
+      "first_announced_date": "24 Temmuz 2026",
+      "maternity": "Resmî belgede bulunamadı",
+      "progress": "Resmî belgede bulunamadı",
+      "latest_target_date": "30 Kasım 2026",
+      "actual_open_date": "Henüz fiilî hasta kabulü belgelenmedi",
+      "announced_staff_need": "Resmî belgede açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor (yerleştirme kılavuzunda açıklanmadı)",
+      "year": 2026,
+      "verify": "Resmî Plan / Hedef",
+      "source_url": "https://trabzonism.saglik.gov.tr/TR-398976/trabzon-sehir-hastanesi.html",
+      "last_verified": "2026-11-29"
     },
     {
+      "id": "ordu-sehir",
       "name": "Ordu Şehir Hastanesi",
+      "aliases": [
+        "Ordu Şehir"
+      ],
       "pid": 52,
       "city": "Ordu",
       "district": "Altınordu",
+      "district_verified": false,
       "type": "Şehir Hastanesi",
+      "claims": {
+        "beds": {
+          "value": 1200,
+          "evidence": [
+            {
+              "url": "https://ordusehir.saglik.gov.tr/TR-1587789/hastanemiz.html",
+              "publisher": "Ordu Şehir Hastanesi",
+              "doc_title": "Hastanemiz",
+              "doc_date": "2026-11-18",
+              "locator": "Haber gövdesi, 2. paragraf (“Toplam 1.200 yatak kapasitesine sahip hastanemiz; 263 polikliniği, 40 …”)",
+              "quote": "Toplam 1.200 yatak kapasitesine sahip hastanemiz; 263 polikliniği, 40 ameliyathanesi ve 279 yoğun bakım yatağıyla",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "unlabeled_page_date",
+              "doc_date_note": "Kurumsal sayfada etiketsiz görünen tarih; ilk yayın mı son değişiklik mi olduğu sayfadan ayırt edilemiyor. Fiilî olay tarihi olarak kullanılmadı."
+            },
+            {
+              "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+              "doc_date": "2026-11-07",
+              "locator": "Haber gövdesi, 5. paragraf (“Sağlık Bakanı Memişoğlu, Cumhurbaşkanı Recep Tayyip Erdoğan’ın liderli…”)",
+              "quote": "1.200 yataklı Ordu Şehir Hastanemizi de hizmete aldık, inşallah yakında açılışını gerçekleştireceğiz.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ]
+        },
+        "maternity": {
+          "value": "Var — kadın doğum poliklinikleri (C1 Blok -1. kat), gebe okulu",
+          "evidence": [
+            {
+              "url": "https://ordusehir.saglik.gov.tr/TR-1587812/gebe-okulu.html",
+              "publisher": "Ordu Şehir Hastanesi",
+              "doc_title": "Gebe Okulu",
+              "doc_date": "2026-11-24",
+              "locator": "Haber gövdesi, 1. paragraf (“Gebe okulumuz ordu şehir hastanesi C 1 BLOK -1 KAT kadın doğum polikli…”)",
+              "quote": "Gebe okulumuz ordu şehir hastanesi C 1 BLOK -1 KAT kadın doğum polikliniklerinin bulunduğu katta yer almaktadır.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "unlabeled_page_date",
+              "doc_date_note": "Kurumsal sayfada etiketsiz görünen tarih; ilk yayın mı son değişiklik mi olduğu sayfadan ayırt edilemiyor. Fiilî olay tarihi olarak kullanılmadı."
+            }
+          ]
+        },
+        "progress": {
+          "value": null,
+          "evidence": [],
+          "note": "Hizmette."
+        },
+        "target_date": {
+          "value": "2026-H1",
+          "evidence": [
+            {
+              "url": "https://www.saglik.gov.tr/TR-116380/saglik-bakani-memisoglu-aydin-sehir-hastanesi-acilis-toreninde-konustu.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Memişoğlu Aydın Şehir Hastanesi Açılış Töreni’nde Konuştu",
+              "doc_date": "2026-01-27",
+              "locator": "Haber gövdesi, 3. paragraf (“Şehir hastanelerinin sağlıkta dönüşümün en önemli yapı taşlarından bir…”)",
+              "quote": "Yapımı tamamlanma aşamasında olan Ordu Şehir Hastanemiz ise inşallah bu yılın ilk yarısında milletimizin hizmetine açılacak.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "qualifier": "service_start_target",
+          "note": "Son açık hedef 'bu yılın ilk yarısı' (27.01.2026). 11.08.2026'da 'birkaç hafta içinde' denildi; hizmete giriş 2026'da gerçekleşti.",
+          "history": [
+            {
+              "value": "2026",
+              "evidence": {
+                "url": "https://www.saglik.gov.tr/TR-109988/saglik-bakani-prof-dr-kemal-memisoglunun-ordu-ziyareti.html",
+                "publisher": "T.C. Sağlık Bakanlığı",
+                "doc_title": "Sağlık Bakanı Prof. Dr. Kemal Memişoğlu’nun Ordu Ziyareti",
+                "doc_date": "2025-07-07",
+                "locator": "Haber gövdesi, 5. paragraf (“Ordu’muza 2026 Yılından İtibaren Şehir Hastanesiyle Hizmet Edeceğiz…”)",
+                "quote": "Ordu’muza 2026 Yılından İtibaren Şehir Hastanesiyle Hizmet Edeceğiz",
+                "doc_type": "html",
+                "retrieved_at": "2026-11-29",
+                "doc_date_kind": "news_publication_date"
+              }
+            }
+          ]
+        },
+        "actual_service_start": {
+          "value": "2026-11-06",
+          "evidence": [
+            {
+              "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+              "doc_date": "2026-11-07",
+              "locator": "Haber gövdesi, 5. paragraf (“Sağlık Bakanı Memişoğlu, Cumhurbaşkanı Recep Tayyip Erdoğan’ın liderli…”)",
+              "quote": "1.200 yataklı Ordu Şehir Hastanemizi de hizmete aldık, inşallah yakında açılışını gerçekleştireceğiz.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "corroboration": [
+            {
+              "url": "https://ordusehir.saglik.gov.tr/TR-1587789/hastanemiz.html",
+              "publisher": "Ordu Şehir Hastanesi",
+              "doc_title": "Hastanemiz",
+              "doc_date": "2026-11-18",
+              "locator": "Haber gövdesi, 1. paragraf (“2026 yılında hizmete açılan Ordu Şehir Hastanesi, Ordu il merkezinde 2…”)",
+              "quote": "2026 yılında hizmete açılan Ordu Şehir Hastanesi",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "unlabeled_page_date",
+              "doc_date_note": "Kurumsal sayfada etiketsiz görünen tarih; ilk yayın mı son değişiklik mi olduğu sayfadan ayırt edilemiyor. Fiilî olay tarihi olarak kullanılmadı."
+            }
+          ],
+          "precision": "not_later_than",
+          "note": "Kesin hizmete başlama günü belgelenmedi. Bakan 06.11.2026'da 'hizmete aldık' dedi (üst sınır); hastane sayfası '2026 yılında hizmete açılan' diyor. Resmî açılış töreni henüz yapılmadı ('yakında açılışını gerçekleştireceğiz')."
+        },
+        "staff_need": {
+          "value": null,
+          "evidence": [],
+          "note": "Proje özelinde resmî personel ihtiyacı sayısı yayımlanmadı."
+        },
+        "midwife_quota": {
+          "value": null,
+          "evidence": [],
+          "note": "Ebe kontenjanı yalnız ÖSYM/YHGM yerleştirme kılavuzu tablosundan alınır; açılış/yatırım belgesinden çıkarılmaz."
+        }
+      },
+      "timeline": [
+        {
+          "id": "ordu-sehir:progress:2023-08-29",
+          "date": "2023-08-29",
+          "date_precision": "day",
+          "kind": "progress",
+          "text": "Ordu Şehir Hastanesinin Kaba İnşaatı Tamamlandı",
+          "evidence": {
+            "url": "https://sygm.saglik.gov.tr/TR-99231/ordu-sehir-hastanesinin-kaba-insaati-tamamlandi.html",
+            "publisher": "Sağlık Bakanlığı SYGM",
+            "doc_title": "Ordu Şehir Hastanesinin Kaba İnşaatı Tamamlandı",
+            "doc_date": "2023-08-29",
+            "locator": "HTML içerik ¶1",
+            "quote": "Ordu Şehir Hastanesinin Kaba İnşaatı Tamamlandı",
+            "doc_type": "html"
+          },
+          "event": "Ordu Şehir Hastanesinin Kaba İnşaatı Tamamlandı"
+        },
+        {
+          "id": "ordu-sehir:plan:2025-07-04",
+          "date": "2025-07-04",
+          "date_precision": "day",
+          "kind": "plan",
+          "text": "Bakan: 2026'dan itibaren şehir hastanesiyle hizmet.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-109988/saglik-bakani-prof-dr-kemal-memisoglunun-ordu-ziyareti.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Prof. Dr. Kemal Memişoğlu’nun Ordu Ziyareti",
+            "doc_date": "2025-07-07",
+            "locator": "Haber gövdesi, 5. paragraf (“Ordu’muza 2026 Yılından İtibaren Şehir Hastanesiyle Hizmet Edeceğiz…”)",
+            "quote": "Ordu’muza 2026 Yılından İtibaren Şehir Hastanesiyle Hizmet Edeceğiz",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: 2026'dan itibaren şehir hastanesiyle hizmet."
+        },
+        {
+          "id": "ordu-sehir:target_revision:2026-01-24",
+          "date": "2026-01-24",
+          "date_precision": "day",
+          "kind": "target_revision",
+          "text": "Bakan: bu yılın ilk yarısında hizmete açılacak.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-116380/saglik-bakani-memisoglu-aydin-sehir-hastanesi-acilis-toreninde-konustu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Aydın Şehir Hastanesi Açılış Töreni’nde Konuştu",
+            "doc_date": "2026-01-27",
+            "locator": "Haber gövdesi, 3. paragraf (“Şehir hastanelerinin sağlıkta dönüşümün en önemli yapı taşlarından bir…”)",
+            "quote": "Yapımı tamamlanma aşamasında olan Ordu Şehir Hastanemiz ise inşallah bu yılın ilk yarısında milletimizin hizmetine açılacak.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: bu yılın ilk yarısında hizmete açılacak."
+        },
+        {
+          "id": "ordu-sehir:progress:2026-04-01",
+          "date": "2026-04-01",
+          "date_precision": "day",
+          "kind": "progress",
+          "text": "İl Sağlık Müdürü: yapımda son aşama.",
+          "evidence": {
+            "url": "https://orduism.saglik.gov.tr/TR-379810/ordu-sehir-hastanesinde-inceleme.html",
+            "publisher": "Ordu İl Sağlık Müdürlüğü",
+            "doc_title": "Ordu Şehir Hastanesinde İnceleme",
+            "doc_date": "2026-04-01",
+            "locator": "Haber gövdesi, 1. paragraf (“Ordu İl Sağlık Müdürü Uzm. Dr. Emrah Çelenk, beraberinde sağlık yöneti…”)",
+            "quote": "yapımında son aşamaya gelinen Ordu Şehir Hastanesinde incelemelerde bulundu.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "İl Sağlık Müdürü: yapımda son aşama."
+        },
+        {
+          "id": "ordu-sehir:opening_prep:2026-07-25",
+          "date": "2026-07-25",
+          "date_precision": "day",
+          "kind": "opening_prep",
+          "text": "Bakan: geçici kabul aşamasına geçildi.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-119264/saglik-bakani-memisoglu-rize-sehir-hastanesinde-incelemelerde-bulundu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Rize Şehir Hastanesinde İncelemelerde Bulundu",
+            "doc_date": "2026-07-30",
+            "locator": "Haber gövdesi, 9. paragraf (“Sağlık Bakanı Memişoğlu, şehir hastanelerinin en üst düzey sağlık hizm…”)",
+            "quote": "Ordu, Şanlıurfa ve Trabzon Şehir Hastanelerinde ise geçici kabul aşamasına geçildiğini",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: geçici kabul aşamasına geçildi."
+        },
+        {
+          "id": "ordu-sehir:plan:2026-08-08",
+          "date": "2026-08-08",
+          "date_precision": "day",
+          "kind": "plan",
+          "text": "Bakan: birkaç hafta içinde hasta kabulüne başlanacak.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-119477/bakan-memisoglu-tekirdagda-cosb-kapakli-devlet-hastanesinin-acilisinda-konustu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Bakan Memişoğlu Tekirdağ’da ÇOSB Kapaklı Devlet Hastanesinin Açılışında Konuştu",
+            "doc_date": "2026-08-11",
+            "locator": "Haber gövdesi, 8. paragraf (“Sağlık Bakanı Memişoğlu, Türkiye genelinde yapımı devam eden şehir has…”)",
+            "quote": "Samsun Şehir Hastanesinde hasta kabulüne başlandığını, Ordu Şehir Hastanesinde ise birkaç hafta içinde hasta kabulüne başlanacağını söyledi. Trabzon Şehir Hastanesinde Kasım ayı itibarıyla, Sakarya Şehir Hastanesinde ise Ocak 2027 itibarıyla hasta hizmetlerine başlanmasının planlandığını ifade eden Bakan Memişoğlu, Şanlıurfa Şehir Hastanesinin de Ekim 2026 itibarıyla hizmete sunulacağını söyledi.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: birkaç hafta içinde hasta kabulüne başlanacak."
+        },
+        {
+          "id": "ordu-sehir:plan:2026-11-06",
+          "date": "2026-11-06",
+          "date_precision": "day",
+          "kind": "plan",
+          "text": "Bakan: hizmete alındı; resmî açılış töreni 'yakında' (tarih yok).",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+            "doc_date": "2026-11-07",
+            "locator": "Haber gövdesi, 5. paragraf (“Sağlık Bakanı Memişoğlu, Cumhurbaşkanı Recep Tayyip Erdoğan’ın liderli…”)",
+            "quote": "1.200 yataklı Ordu Şehir Hastanemizi de hizmete aldık, inşallah yakında açılışını gerçekleştireceğiz.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: hizmete alındı; resmî açılış töreni 'yakında' (tarih yok)."
+        },
+        {
+          "id": "ordu-sehir:service_expansion:2026-11-11",
+          "date": "2026-11-11",
+          "date_precision": "day",
+          "kind": "service_expansion",
+          "text": "Kemoterapi Ünitesi sayfası aktif hizmet bildiriyor.",
+          "evidence": {
+            "url": "https://ordusehir.saglik.gov.tr/TR-1627667/kemoterapi-unitesi.html",
+            "publisher": "Ordu Şehir Hastanesi",
+            "doc_title": "Kemoterapi Ünitesi",
+            "doc_date": "2026-11-11",
+            "locator": "Haber gövdesi, 4. paragraf (“Modern donanımı ve güçlü hizmet altyapısıyla Kemoterapi Merkezi, Ordu …”)",
+            "quote": "Modern donanımı ve güçlü hizmet altyapısıyla Kemoterapi Merkezi, Ordu ve çevre illerdeki hastalar için önemli bir sağlık hizmeti kapasitesi sunmaktadır.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "unlabeled_page_date",
+            "doc_date_note": "Kurumsal sayfada etiketsiz görünen tarih; ilk yayın mı son değişiklik mi olduğu sayfadan ayırt edilemiyor. Fiilî olay tarihi olarak kullanılmadı."
+          },
+          "event": "Kemoterapi Ünitesi sayfası aktif hizmet bildiriyor."
+        },
+        {
+          "id": "ordu-sehir:service_start:2026",
+          "date": "2026",
+          "date_precision": "year",
+          "kind": "service_start",
+          "text": "Hastane sayfası: 2026 yılında hizmete açıldı (gün belgelenmedi).",
+          "evidence": {
+            "url": "https://ordusehir.saglik.gov.tr/TR-1587789/hastanemiz.html",
+            "publisher": "Ordu Şehir Hastanesi",
+            "doc_title": "Hastanemiz",
+            "doc_date": "2026-11-18",
+            "locator": "Haber gövdesi, 1. paragraf (“2026 yılında hizmete açılan Ordu Şehir Hastanesi, Ordu il merkezinde 2…”)",
+            "quote": "2026 yılında hizmete açılan Ordu Şehir Hastanesi",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "unlabeled_page_date",
+            "doc_date_note": "Kurumsal sayfada etiketsiz görünen tarih; ilk yayın mı son değişiklik mi olduğu sayfadan ayırt edilemiyor. Fiilî olay tarihi olarak kullanılmadı."
+          },
+          "also_reported_by": [
+            {
+              "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+              "doc_date": "2026-11-07",
+              "locator": "Haber gövdesi, 5. paragraf (“Sağlık Bakanı Memişoğlu, Cumhurbaşkanı Recep Tayyip Erdoğan’ın liderli…”)",
+              "quote": "1.200 yataklı Ordu Şehir Hastanemizi de hizmete aldık, inşallah yakında açılışını gerçekleştireceğiz.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "event": "Hastane sayfası: 2026 yılında hizmete açıldı (gün belgelenmedi)."
+        }
+      ],
+      "audit": [
+        {
+          "checked_at": "2026-11-29",
+          "target": "ordusehir / saglik.gov.tr / orduism",
+          "result": "Fiilî gün bulunamadı → yıl hassasiyeti."
+        },
+        {
+          "checked_at": "2026-11-30",
+          "target": "https://sygm.saglik.gov.tr/TR-99231/ordu-sehir-hastanesinin-kaba-insaati-tamamlandi.html",
+          "doc_date": "2023-08-29",
+          "change_id": "c8d0a66373db2aed",
+          "result": "routine_progress: progress (older_or_equal_status_event)"
+        }
+      ],
+      "conflicts": [
+        {
+          "note": "13.09.2026 Samsun töreni konuşması Ordu'yu 'yapımı devam eden 13 şehir hastanesi' arasında sayıyor. Hastanenin 18.11.2026 tarihli kendi sayfası 2026'da hizmete açıldığını bildirdiği için statü geriletilmedi.",
+          "evidence": {
+            "url": "https://www.iletisim.gov.tr/turkce/haberler/detay/cumhurbaskanierdogan-samsun-sehir-hastanesinin-acilisinda-konustu",
+            "publisher": "T.C. Cumhurbaşkanlığı İletişim Başkanlığı",
+            "doc_title": "Cumhurbaşkanı Erdoğan, Samsun Şehir Hastanesinin açılışında konuştu",
+            "doc_date": "2026-09-13",
+            "locator": "Haber gövdesi, 21. paragraf (“Bunda şehir hastanelerimizin hizmete girmesinin önemli katkısı var. Bu…”)",
+            "quote": "Rize'den Diyarbakır'a, Trabzon'dan Şanlıurfa'ya, Sakarya'dan Ordu'ya yapımı devam eden 13 şehir hastanemizi de inşallah tamamlayacağız.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          }
+        }
+      ],
+      "status": "in_service",
+      "status_basis": "ordu-sehir:service_start:2026",
+      "status_label": "Hizmette",
       "beds": 1200,
-      "maternity": "Var",
-      "status": "Hizmete Alındı",
-      "progress": "%100",
-      "first_announced_date": "2025",
-      "latest_target_date": "2026",
-      "actual_open_date": "2026",
-      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
-      "announced_midwife_quota": "Bilinmiyor (Kılavuz bekleniyor)",
+      "first_announced_date": "4 Temmuz 2025",
+      "maternity": "Var — kadın doğum poliklinikleri (C1 Blok -1. kat), gebe okulu",
+      "progress": "%100 (hizmette)",
+      "latest_target_date": "2026 ilk yarısı",
+      "actual_open_date": "En geç 6 Kasım 2026 (belgeye göre bu tarihte başlamıştı)",
+      "announced_staff_need": "Resmî belgede açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor (yerleştirme kılavuzunda açıklanmadı)",
       "year": 2026,
       "verify": "Resmî ve Kesinleşmiş",
-      "source_url": "https://sygm.saglik.gov.tr/",
-      "last_verified": "2026-11-29",
-      "timeline": [
-        {"date": "2026", "event": "1.200 yataklı tesis hizmete alındı."}
-      ]
+      "source_url": "https://ordusehir.saglik.gov.tr/TR-1587812/gebe-okulu.html",
+      "last_verified": "2026-11-30"
     },
     {
+      "id": "sanliurfa-sehir",
       "name": "Şanlıurfa Şehir Hastanesi",
+      "aliases": [
+        "Şanlıurfa Şehir",
+        "Urfa Şehir"
+      ],
       "pid": 63,
       "city": "Şanlıurfa",
       "district": "Eyyübiye",
+      "district_verified": false,
       "type": "Şehir Hastanesi",
-      "beds": 2000,
-      "maternity": "Var (Yüksek Doğum Hızı Bölgesi)",
-      "status": "Tamamlandı / Hizmete Alınma Süreci",
-      "progress": "%95+",
-      "first_announced_date": "2025",
-      "latest_target_date": "2026",
-      "actual_open_date": "Açılış süreci devam ediyor",
-      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
-      "announced_midwife_quota": "Bilinmiyor (Kılavuz bekleniyor)",
-      "year": 2026,
-      "verify": "Resmî Plan / Açıklama",
-      "source_url": "https://sygm.saglik.gov.tr/",
-      "last_verified": "2026-11-29",
+      "claims": {
+        "beds": {
+          "value": 2000,
+          "evidence": [
+            {
+              "url": "https://saglik.gov.tr/TR-121293/saglik-bakani-memisoglu-sanliurfa-sehir-hastanesi-acilis-torenine-katildi.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Memişoğlu Şanlıurfa Şehir Hastanesi Açılış̧ Töreni’ne Katıldı",
+              "doc_date": "2026-10-05",
+              "locator": "Haber gövdesi, 2. paragraf (“Sağlık Bakanı Memişoğlu, törende yaptığı konuşmada 2.000 yataklı Şanlı…”)",
+              "quote": "2.000 yataklı Şanlıurfa Şehir Hastanesinin ülkemizin 28’inci şehir hastanesi olduğunu",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            },
+            {
+              "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+              "doc_date": "2026-11-07",
+              "locator": "Haber gövdesi, 5. paragraf (“Sağlık Bakanı Memişoğlu, Cumhurbaşkanı Recep Tayyip Erdoğan’ın liderli…”)",
+              "quote": "1.500 yataklı Samsun, 1.300 yataklı Aydın ve 2.000 yataklı Şanlıurfa Şehir Hastanelerimizi tamamlayarak milletimizin hizmetine sunduk.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ]
+        },
+        "maternity": {
+          "value": null,
+          "evidence": [],
+          "note": "Bu projeye özgü kadın doğum birimi resmî belgede bulunamadı."
+        },
+        "progress": {
+          "value": null,
+          "evidence": [],
+          "note": "Hizmette."
+        },
+        "target_date": {
+          "value": "2026-10",
+          "evidence": [
+            {
+              "url": "https://www.saglik.gov.tr/TR-119477/bakan-memisoglu-tekirdagda-cosb-kapakli-devlet-hastanesinin-acilisinda-konustu.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Bakan Memişoğlu Tekirdağ’da ÇOSB Kapaklı Devlet Hastanesinin Açılışında Konuştu",
+              "doc_date": "2026-08-11",
+              "locator": "Haber gövdesi, 8. paragraf (“Sağlık Bakanı Memişoğlu, Türkiye genelinde yapımı devam eden şehir has…”)",
+              "quote": "Samsun Şehir Hastanesinde hasta kabulüne başlandığını, Ordu Şehir Hastanesinde ise birkaç hafta içinde hasta kabulüne başlanacağını söyledi. Trabzon Şehir Hastanesinde Kasım ayı itibarıyla, Sakarya Şehir Hastanesinde ise Ocak 2027 itibarıyla hasta hizmetlerine başlanmasının planlandığını ifade eden Bakan Memişoğlu, Şanlıurfa Şehir Hastanesinin de Ekim 2026 itibarıyla hizmete sunulacağını söyledi.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "qualifier": "service_start_target",
+          "note": "Gerçekleşmeden önceki son resmî hedef."
+        },
+        "actual_service_start": {
+          "value": "2026-10-03",
+          "evidence": [
+            {
+              "url": "https://www.iletisim.gov.tr/turkce/haberler/detay/cumhurbaskani-erdogan-sanliurfa-sehir-hastanesinin-acilisinda-konustu",
+              "publisher": "T.C. Cumhurbaşkanlığı İletişim Başkanlığı",
+              "doc_title": "Cumhurbaşkanı Erdoğan, Şanlıurfa Şehir Hastanesinin açılışında konuştu",
+              "doc_date": "2026-10-03",
+              "locator": "Haber gövdesi, 8. paragraf (“Şanlıurfa'ya, layık olduğu eseri bu şekilde inşa ederiz. İşte sağlıkta…”)",
+              "quote": "İşte sağlıkta bir üst lige çıkacak Şanlıurfa Şehir Hastanemizi bugün sizlerin hizmetine veriyoruz.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "precision": "day"
+        },
+        "staff_need": {
+          "value": null,
+          "evidence": [],
+          "note": "Proje özelinde resmî personel ihtiyacı sayısı yayımlanmadı."
+        },
+        "midwife_quota": {
+          "value": null,
+          "evidence": [],
+          "note": "Ebe kontenjanı yalnız ÖSYM/YHGM yerleştirme kılavuzu tablosundan alınır; açılış/yatırım belgesinden çıkarılmaz."
+        }
+      },
       "timeline": [
-        {"date": "2026", "event": "2.000 yataklı tesisin tamamlanma ve hizmete alınma süreci bildirildi."}
-      ]
+        {
+          "id": "sanliurfa-sehir:opening_prep:2026-07-25",
+          "date": "2026-07-25",
+          "date_precision": "day",
+          "kind": "opening_prep",
+          "text": "Bakan: geçici kabul aşamasına geçildi.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-119264/saglik-bakani-memisoglu-rize-sehir-hastanesinde-incelemelerde-bulundu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Rize Şehir Hastanesinde İncelemelerde Bulundu",
+            "doc_date": "2026-07-30",
+            "locator": "Haber gövdesi, 9. paragraf (“Sağlık Bakanı Memişoğlu, şehir hastanelerinin en üst düzey sağlık hizm…”)",
+            "quote": "Ordu, Şanlıurfa ve Trabzon Şehir Hastanelerinde ise geçici kabul aşamasına geçildiğini",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: geçici kabul aşamasına geçildi."
+        },
+        {
+          "id": "sanliurfa-sehir:plan:2026-08-08",
+          "date": "2026-08-08",
+          "date_precision": "day",
+          "kind": "plan",
+          "text": "Bakan: Ekim 2026 itibarıyla hizmete sunulacak.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-119477/bakan-memisoglu-tekirdagda-cosb-kapakli-devlet-hastanesinin-acilisinda-konustu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Bakan Memişoğlu Tekirdağ’da ÇOSB Kapaklı Devlet Hastanesinin Açılışında Konuştu",
+            "doc_date": "2026-08-11",
+            "locator": "Haber gövdesi, 8. paragraf (“Sağlık Bakanı Memişoğlu, Türkiye genelinde yapımı devam eden şehir has…”)",
+            "quote": "Samsun Şehir Hastanesinde hasta kabulüne başlandığını, Ordu Şehir Hastanesinde ise birkaç hafta içinde hasta kabulüne başlanacağını söyledi. Trabzon Şehir Hastanesinde Kasım ayı itibarıyla, Sakarya Şehir Hastanesinde ise Ocak 2027 itibarıyla hasta hizmetlerine başlanmasının planlandığını ifade eden Bakan Memişoğlu, Şanlıurfa Şehir Hastanesinin de Ekim 2026 itibarıyla hizmete sunulacağını söyledi.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: Ekim 2026 itibarıyla hizmete sunulacak."
+        },
+        {
+          "id": "sanliurfa-sehir:ceremony:2026-10-03",
+          "date": "2026-10-03",
+          "date_precision": "day",
+          "kind": "ceremony",
+          "text": "Açılış töreni.",
+          "evidence": {
+            "url": "https://saglik.gov.tr/TR-121293/saglik-bakani-memisoglu-sanliurfa-sehir-hastanesi-acilis-torenine-katildi.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Şanlıurfa Şehir Hastanesi Açılış̧ Töreni’ne Katıldı",
+            "doc_date": "2026-10-05",
+            "locator": "Haber gövdesi, 1. paragraf (“Sağlık Bakanı Prof. Dr. Kemal Memişoğlu, 3 Ekim 2026 Cumartesi günü, Ş…”)",
+            "quote": "Sağlık Bakanı Prof. Dr. Kemal Memişoğlu, 3 Ekim 2026 Cumartesi günü, Şanlıurfa Şehir Hastanesi Açılış̧ Töreni’ne katıldı.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Açılış töreni."
+        },
+        {
+          "id": "sanliurfa-sehir:service_start:2026-10-03",
+          "date": "2026-10-03",
+          "date_precision": "day",
+          "kind": "service_start",
+          "text": "Cumhurbaşkanı: 'bugün sizlerin hizmetine veriyoruz'.",
+          "evidence": {
+            "url": "https://www.iletisim.gov.tr/turkce/haberler/detay/cumhurbaskani-erdogan-sanliurfa-sehir-hastanesinin-acilisinda-konustu",
+            "publisher": "T.C. Cumhurbaşkanlığı İletişim Başkanlığı",
+            "doc_title": "Cumhurbaşkanı Erdoğan, Şanlıurfa Şehir Hastanesinin açılışında konuştu",
+            "doc_date": "2026-10-03",
+            "locator": "Haber gövdesi, 8. paragraf (“Şanlıurfa'ya, layık olduğu eseri bu şekilde inşa ederiz. İşte sağlıkta…”)",
+            "quote": "İşte sağlıkta bir üst lige çıkacak Şanlıurfa Şehir Hastanemizi bugün sizlerin hizmetine veriyoruz.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Cumhurbaşkanı: 'bugün sizlerin hizmetine veriyoruz'."
+        }
+      ],
+      "audit": [
+        {
+          "checked_at": "2026-11-29",
+          "target": "saglik.gov.tr / iletisim.gov.tr",
+          "result": "Eski kayıttaki 'açılış süreci devam ediyor' yanlıştı; 03.10.2026'da hizmete girdi."
+        }
+      ],
+      "status": "in_service",
+      "status_basis": "sanliurfa-sehir:service_start:2026-10-03",
+      "status_label": "Hizmette",
+      "beds": 2000,
+      "first_announced_date": "8 Ağustos 2026",
+      "maternity": "Resmî belgede bulunamadı",
+      "progress": "%100 (hizmette)",
+      "latest_target_date": "Ekim 2026",
+      "actual_open_date": "3 Ekim 2026",
+      "announced_staff_need": "Resmî belgede açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor (yerleştirme kılavuzunda açıklanmadı)",
+      "year": 2026,
+      "verify": "Resmî ve Kesinleşmiş",
+      "source_url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+      "last_verified": "2026-11-29"
     },
     {
+      "id": "denizli-sehir",
       "name": "Denizli Şehir Hastanesi",
+      "aliases": [
+        "Denizli Şehir"
+      ],
       "pid": 20,
       "city": "Denizli",
       "district": "Merkezefendi",
+      "district_verified": false,
       "type": "Şehir Hastanesi",
+      "claims": {
+        "beds": {
+          "value": 1000,
+          "evidence": [
+            {
+              "url": "https://denizliism.saglik.gov.tr/TR-375226/denizli-valimiz-sayin-yavuz-selim-kosger-denizli-acil-durum-hastanesi-ve-denizli-sehir-hastanesi-alaninda-incelemelerde-bulundu.html",
+              "publisher": "Denizli İl Sağlık Müdürlüğü",
+              "doc_title": "Denizli Valimiz Sayın Yavuz Selim Köşger, Denizli Acil Durum Hastanesi ve Denizli Şehir Hastanesi alanında incelemelerde bulundu",
+              "doc_date": "2026-02-11",
+              "locator": "Haber gövdesi, 1. paragraf (“Denizli Valimiz Sayın Yavuz Selim Köşger, yapımı tamamlanma aşamasına …”)",
+              "quote": "inşaatı devam eden 1000 yataklı Denizli Şehir Hastanesi şantiye alanında incelemelerde bulundu.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            },
+            {
+              "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+              "doc_date": "2026-11-07",
+              "locator": "Haber gövdesi, 7. paragraf (“Denizli’nin sağlık altyapısını daha da güçlendirecek 1.000 yataklı Den…”)",
+              "quote": "1.000 yataklı Denizli Şehir Hastanesinin inşaatının hızla devam ettiğini ifade eden Bakan Memişoğlu, hastanenin 2027 yılında tamamlanması için çalışmaların sürdüğünü söyledi.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ]
+        },
+        "maternity": {
+          "value": null,
+          "evidence": [],
+          "note": "Bu projeye özgü kadın doğum birimi resmî belgede bulunamadı."
+        },
+        "progress": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgede bulunamadı."
+        },
+        "target_date": {
+          "value": "2027",
+          "evidence": [
+            {
+              "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+              "doc_date": "2026-11-07",
+              "locator": "Haber gövdesi, 7. paragraf (“Denizli’nin sağlık altyapısını daha da güçlendirecek 1.000 yataklı Den…”)",
+              "quote": "1.000 yataklı Denizli Şehir Hastanesinin inşaatının hızla devam ettiğini ifade eden Bakan Memişoğlu, hastanenin 2027 yılında tamamlanması için çalışmaların sürdüğünü söyledi.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            },
+            {
+              "url": "https://denizliism.saglik.gov.tr/TR-343813/il-saglik-mudurumuz-denizli-sehir-hastanesi-insaat-alaninda-incelemelerde-bulundu.html",
+              "publisher": "Denizli İl Sağlık Müdürlüğü",
+              "doc_title": "İl Sağlık Müdürümüz Denizli Şehir Hastanesi İnşaat Alanında İncelemelerde Bulundu",
+              "doc_date": "2025-04-08",
+              "locator": "Haber gövdesi, 3. paragraf (“500 yatak kapasiteli, 106 poliklinik, 14 ameliyathane, 7 işlem odası, …”)",
+              "quote": "2052 araç kapasiteli otopark alanı ve 1 helikopter alanı ile yapımı 2027 de bitecek olan hastanemizin inşaatı da devam ediyor.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "qualifier": "construction_completion_target",
+          "note": "Belge inşaatın 2027'de biteceğini söylüyor; hizmete giriş tarihi açıklanmadı."
+        },
+        "actual_service_start": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgede bulunamadı."
+        },
+        "staff_need": {
+          "value": null,
+          "evidence": [],
+          "note": "Proje özelinde resmî personel ihtiyacı sayısı yayımlanmadı."
+        },
+        "midwife_quota": {
+          "value": null,
+          "evidence": [],
+          "note": "Ebe kontenjanı yalnız ÖSYM/YHGM yerleştirme kılavuzu tablosundan alınır; açılış/yatırım belgesinden çıkarılmaz."
+        }
+      },
+      "timeline": [
+        {
+          "id": "denizli-sehir:plan:2025-04-08",
+          "date": "2025-04-08",
+          "date_precision": "day",
+          "kind": "plan",
+          "text": "İl Sağlık Müdürlüğü: yapımı 2027'de bitecek.",
+          "evidence": {
+            "url": "https://denizliism.saglik.gov.tr/TR-343813/il-saglik-mudurumuz-denizli-sehir-hastanesi-insaat-alaninda-incelemelerde-bulundu.html",
+            "publisher": "Denizli İl Sağlık Müdürlüğü",
+            "doc_title": "İl Sağlık Müdürümüz Denizli Şehir Hastanesi İnşaat Alanında İncelemelerde Bulundu",
+            "doc_date": "2025-04-08",
+            "locator": "Haber gövdesi, 3. paragraf (“500 yatak kapasiteli, 106 poliklinik, 14 ameliyathane, 7 işlem odası, …”)",
+            "quote": "2052 araç kapasiteli otopark alanı ve 1 helikopter alanı ile yapımı 2027 de bitecek olan hastanemizin inşaatı da devam ediyor.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "İl Sağlık Müdürlüğü: yapımı 2027'de bitecek."
+        },
+        {
+          "id": "denizli-sehir:progress:2026-01-24",
+          "date": "2026-01-24",
+          "date_precision": "day",
+          "kind": "progress",
+          "text": "Bakan: Denizli şehir hastanesi inşaatı devam ediyor.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-116380/saglik-bakani-memisoglu-aydin-sehir-hastanesi-acilis-toreninde-konustu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Aydın Şehir Hastanesi Açılış Töreni’nde Konuştu",
+            "doc_date": "2026-01-27",
+            "locator": "Haber gövdesi, 3. paragraf (“Şehir hastanelerinin sağlıkta dönüşümün en önemli yapı taşlarından bir…”)",
+            "quote": "Rize, Trabzon, Şanlıurfa, Mardin, Diyarbakır, Van, Denizli ve Kahramanmaraş şehir hastanelerimizin inşaat çalışmaları son hızla devam ediyor.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: Denizli şehir hastanesi inşaatı devam ediyor."
+        },
+        {
+          "id": "denizli-sehir:progress:2026-02-11",
+          "date": "2026-02-11",
+          "date_precision": "day",
+          "kind": "progress",
+          "text": "Vali şantiyede inceleme; inşaat devam ediyor.",
+          "evidence": {
+            "url": "https://denizliism.saglik.gov.tr/TR-375226/denizli-valimiz-sayin-yavuz-selim-kosger-denizli-acil-durum-hastanesi-ve-denizli-sehir-hastanesi-alaninda-incelemelerde-bulundu.html",
+            "publisher": "Denizli İl Sağlık Müdürlüğü",
+            "doc_title": "Denizli Valimiz Sayın Yavuz Selim Köşger, Denizli Acil Durum Hastanesi ve Denizli Şehir Hastanesi alanında incelemelerde bulundu",
+            "doc_date": "2026-02-11",
+            "locator": "Haber gövdesi, 1. paragraf (“Denizli Valimiz Sayın Yavuz Selim Köşger, yapımı tamamlanma aşamasına …”)",
+            "quote": "inşaatı devam eden 1000 yataklı Denizli Şehir Hastanesi şantiye alanında incelemelerde bulundu.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Vali şantiyede inceleme; inşaat devam ediyor."
+        },
+        {
+          "id": "denizli-sehir:progress:2026-11-06",
+          "date": "2026-11-06",
+          "date_precision": "day",
+          "kind": "progress",
+          "text": "Bakan: inşaat hızla devam ediyor, 2027'de tamamlanması hedefleniyor.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+            "doc_date": "2026-11-07",
+            "locator": "Haber gövdesi, 7. paragraf (“Denizli’nin sağlık altyapısını daha da güçlendirecek 1.000 yataklı Den…”)",
+            "quote": "1.000 yataklı Denizli Şehir Hastanesinin inşaatının hızla devam ettiğini ifade eden Bakan Memişoğlu, hastanenin 2027 yılında tamamlanması için çalışmaların sürdüğünü söyledi.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: inşaat hızla devam ediyor, 2027'de tamamlanması hedefleniyor."
+        }
+      ],
+      "audit": [
+        {
+          "checked_at": "2026-11-29",
+          "target": "denizliism / sygm",
+          "result": "Eski kayıttaki 'TBMM sunumunda 2027 hedefli 5 şehir hastanesi arasında' iddiası belgesizdi: 16.11.2026 metni 5 şehir hastanesinin adını vermiyor. 06.11.2026 'Denizli Devlet Hastanesi hizmete açıldı' haberi ayrı bir projedir, eşleştirilmedi."
+        }
+      ],
+      "status": "under_construction",
+      "status_basis": "denizli-sehir:progress:2026-01-24",
+      "status_label": "İnşaat Devam Ediyor",
       "beds": 1000,
-      "maternity": "Var",
-      "status": "İnşaat Devam Ediyor",
-      "progress": "Yapım aşamasında",
-      "first_announced_date": "2026",
+      "first_announced_date": "8 Nisan 2025",
+      "maternity": "Resmî belgede bulunamadı",
+      "progress": "Resmî belgede bulunamadı",
       "latest_target_date": "2027",
-      "actual_open_date": "Henüz açılmadı",
-      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
-      "announced_midwife_quota": "Bilinmiyor",
+      "actual_open_date": "Henüz fiilî hasta kabulü belgelenmedi",
+      "announced_staff_need": "Resmî belgede açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor (yerleştirme kılavuzunda açıklanmadı)",
       "year": 2027,
       "verify": "Resmî Plan / Hedef",
-      "source_url": "https://sygm.saglik.gov.tr/",
-      "last_verified": "2026-11-29",
-      "timeline": [
-        {"date": "2026-11", "event": "TBMM bütçe sunumunda 2027 açılış hedefli 5 şehir hastanesi arasında yer aldı."}
-      ]
+      "source_url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+      "last_verified": "2026-11-29"
     },
     {
+      "id": "sakarya-sehir",
       "name": "Sakarya Şehir Hastanesi",
+      "aliases": [
+        "Sakarya Şehir"
+      ],
       "pid": 54,
       "city": "Sakarya",
       "district": "Adapazarı",
+      "district_verified": false,
       "type": "Şehir Hastanesi",
+      "claims": {
+        "beds": {
+          "value": 1000,
+          "evidence": [
+            {
+              "url": "https://sygm.saglik.gov.tr/TR-106929/sakarya-sehir-hastanesi-yukseliyor.html",
+              "publisher": "Sağlık Bakanlığı Sağlık Yatırımları Genel Müdürlüğü",
+              "doc_title": "Sakarya Şehir Hastanesi Yükseliyor",
+              "doc_date": "2025-01-27",
+              "locator": "Haber gövdesi, 2. paragraf (“1.000 yatak kapasitesiyle…”)",
+              "quote": "1.000 yatak kapasitesiyle",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29"
+            }
+          ],
+          "note": "SYGM 27.01.2025 proje kapasitesi."
+        },
+        "maternity": {
+          "value": null,
+          "evidence": [],
+          "note": "Bu projeye özgü kadın doğum birimi resmî belgede bulunamadı."
+        },
+        "progress": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgede bulunamadı."
+        },
+        "target_date": {
+          "value": "2027-01",
+          "evidence": [
+            {
+              "url": "https://www.saglik.gov.tr/TR-119477/bakan-memisoglu-tekirdagda-cosb-kapakli-devlet-hastanesinin-acilisinda-konustu.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Bakan Memişoğlu Tekirdağ’da ÇOSB Kapaklı Devlet Hastanesinin Açılışında Konuştu",
+              "doc_date": "2026-08-11",
+              "locator": "Haber gövdesi, 8. paragraf (“Sağlık Bakanı Memişoğlu, Türkiye genelinde yapımı devam eden şehir has…”)",
+              "quote": "Samsun Şehir Hastanesinde hasta kabulüne başlandığını, Ordu Şehir Hastanesinde ise birkaç hafta içinde hasta kabulüne başlanacağını söyledi. Trabzon Şehir Hastanesinde Kasım ayı itibarıyla, Sakarya Şehir Hastanesinde ise Ocak 2027 itibarıyla hasta hizmetlerine başlanmasının planlandığını ifade eden Bakan Memişoğlu, Şanlıurfa Şehir Hastanesinin de Ekim 2026 itibarıyla hizmete sunulacağını söyledi.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "qualifier": "patient_admission_target"
+        },
+        "actual_service_start": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgede bulunamadı."
+        },
+        "staff_need": {
+          "value": null,
+          "evidence": [],
+          "note": "Proje özelinde resmî personel ihtiyacı sayısı yayımlanmadı."
+        },
+        "midwife_quota": {
+          "value": null,
+          "evidence": [],
+          "note": "Ebe kontenjanı yalnız ÖSYM/YHGM yerleştirme kılavuzu tablosundan alınır; açılış/yatırım belgesinden çıkarılmaz."
+        }
+      },
+      "timeline": [
+        {
+          "id": "sakarya-sehir:progress:2025-01-27",
+          "date": "2025-01-27",
+          "date_precision": "day",
+          "kind": "progress",
+          "text": "SYGM: inşaatta çalışmalar hızla devam ediyor.",
+          "evidence": {
+            "url": "https://sygm.saglik.gov.tr/TR-106929/sakarya-sehir-hastanesi-yukseliyor.html",
+            "publisher": "Sağlık Bakanlığı Sağlık Yatırımları Genel Müdürlüğü",
+            "doc_title": "Sakarya Şehir Hastanesi Yükseliyor",
+            "doc_date": "2025-01-27",
+            "locator": "Haber gövdesi, 3. paragraf (“hizmet verecek olan Sakarya Şehir Hastanesinin inşaatında çalışmalar h…”)",
+            "quote": "hizmet verecek olan Sakarya Şehir Hastanesinin inşaatında çalışmalar hızla devam ediyor.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "SYGM: inşaatta çalışmalar hızla devam ediyor."
+        },
+        {
+          "id": "sakarya-sehir:plan:2026-08-08",
+          "date": "2026-08-08",
+          "date_precision": "day",
+          "kind": "plan",
+          "text": "Bakan: Ocak 2027 itibarıyla hasta hizmetleri planlanıyor.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-119477/bakan-memisoglu-tekirdagda-cosb-kapakli-devlet-hastanesinin-acilisinda-konustu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Bakan Memişoğlu Tekirdağ’da ÇOSB Kapaklı Devlet Hastanesinin Açılışında Konuştu",
+            "doc_date": "2026-08-11",
+            "locator": "Haber gövdesi, 8. paragraf (“Sağlık Bakanı Memişoğlu, Türkiye genelinde yapımı devam eden şehir has…”)",
+            "quote": "Samsun Şehir Hastanesinde hasta kabulüne başlandığını, Ordu Şehir Hastanesinde ise birkaç hafta içinde hasta kabulüne başlanacağını söyledi. Trabzon Şehir Hastanesinde Kasım ayı itibarıyla, Sakarya Şehir Hastanesinde ise Ocak 2027 itibarıyla hasta hizmetlerine başlanmasının planlandığını ifade eden Bakan Memişoğlu, Şanlıurfa Şehir Hastanesinin de Ekim 2026 itibarıyla hizmete sunulacağını söyledi.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: Ocak 2027 itibarıyla hasta hizmetleri planlanıyor."
+        },
+        {
+          "id": "sakarya-sehir:plan:2026-11-06",
+          "date": "2026-11-06",
+          "date_precision": "day",
+          "kind": "plan",
+          "text": "Bakan: gelecek yıl (2027) tamamlanıp hizmete sunulacak.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+            "doc_date": "2026-11-07",
+            "locator": "Haber gövdesi, 6. paragraf (“Son bir yılda devlet hastaneleriyle birlikte toplam 9.500 yatak kapasi…”)",
+            "quote": "En büyüğü 4.000 yatak kapasiteli İstanbul Sancaktepe Şehir Hastanemizi, Rize Recep Tayyip Erdoğan Şehir Hastanemizi, Sakarya Şehir Hastanemizi de inşallah gelecek yıl tamamlayıp aziz milletimizin hizmetine sunacağız.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: gelecek yıl (2027) tamamlanıp hizmete sunulacak."
+        }
+      ],
+      "audit": [
+        {
+          "checked_at": "2026-11-29",
+          "target": "sygm / saglik.gov.tr",
+          "result": "Eski kayıttaki 'Açılış hazırlığı %90+' belgesizdi, kaldırıldı. 06.11.2026 açıklaması yıl hassasiyetinde (2027) Ocak 2027 hedefiyle çelişmiyor; revizyon sayılmadı."
+        }
+      ],
+      "status": "under_construction",
+      "status_basis": "sakarya-sehir:progress:2025-01-27",
+      "status_label": "İnşaat Devam Ediyor",
       "beds": 1000,
-      "maternity": "Var",
-      "status": "Açılış Hazırlığı",
-      "progress": "%90+",
-      "first_announced_date": "2026",
+      "first_announced_date": "8 Ağustos 2026",
+      "maternity": "Resmî belgede bulunamadı",
+      "progress": "Resmî belgede bulunamadı",
       "latest_target_date": "Ocak 2027",
-      "actual_open_date": "Henüz açılmadı",
-      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
-      "announced_midwife_quota": "Bilinmiyor",
+      "actual_open_date": "Henüz fiilî hasta kabulü belgelenmedi",
+      "announced_staff_need": "Resmî belgede açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor (yerleştirme kılavuzunda açıklanmadı)",
       "year": 2027,
       "verify": "Resmî Plan / Hedef",
-      "source_url": "https://sygm.saglik.gov.tr/",
-      "last_verified": "2026-11-29",
-      "timeline": [
-        {"date": "2026-11", "event": "Ocak 2027 itibarıyla hasta kabulüne başlanması planlandı."}
-      ]
+      "source_url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+      "last_verified": "2026-11-29"
     },
     {
+      "id": "rize-sehir",
       "name": "Rize Recep Tayyip Erdoğan Şehir Hastanesi",
+      "aliases": [
+        "Rize Şehir Hastanesi",
+        "Rize Şehir"
+      ],
       "pid": 53,
       "city": "Rize",
       "district": "Merkez",
+      "district_verified": false,
       "type": "Şehir Hastanesi",
-      "beds": 800,
-      "maternity": "Var",
-      "status": "İnşaat Devam Ediyor",
-      "progress": "Yapım aşamasında",
-      "first_announced_date": "2026",
+      "claims": {
+        "beds": {
+          "value": 1053,
+          "evidence": [
+            {
+              "url": "https://rizeism.saglik.gov.tr/TR-391250/rize-sehir-hastanesi-koordinasyon-kurulu-toplantisi-gerceklestirildi.html",
+              "publisher": "Rize İl Sağlık Müdürlüğü",
+              "doc_title": "Rize Şehir Hastanesi Koordinasyon Kurulu Toplantısı Gerçekleştirildi",
+              "doc_date": "2026-08-28",
+              "locator": "Haber gövdesi, 1. paragraf (“Rize İl Sağlık Müdürlüğünce, yapımı devam eden 1.053 yatak kapasiteli …”)",
+              "quote": "yapımı devam eden 1.053 yatak kapasiteli Rize Şehir Hastanesi ile ilgili çalışmaların değerlendirilmesi amacıyla",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            },
+            {
+              "url": "https://www.saglik.gov.tr/TR-119264/saglik-bakani-memisoglu-rize-sehir-hastanesinde-incelemelerde-bulundu.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Memişoğlu Rize Şehir Hastanesinde İncelemelerde Bulundu",
+              "doc_date": "2026-07-30",
+              "locator": "Haber gövdesi, 4. paragraf (“Rize Şehir Hastanesinin 1.053 yatak kapasitesi ve 993 sismik izolatörü…”)",
+              "quote": "Rize Şehir Hastanesinin 1.053 yatak kapasitesi ve 993 sismik izolatörüyle",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ]
+        },
+        "maternity": {
+          "value": null,
+          "evidence": [],
+          "note": "Bu projeye özgü kadın doğum birimi resmî belgede bulunamadı."
+        },
+        "progress": {
+          "value": 70,
+          "evidence": [
+            {
+              "url": "https://www.saglik.gov.tr/TR-119264/saglik-bakani-memisoglu-rize-sehir-hastanesinde-incelemelerde-bulundu.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Memişoğlu Rize Şehir Hastanesinde İncelemelerde Bulundu",
+              "doc_date": "2026-07-30",
+              "locator": "Haber gövdesi, 2. paragraf (“Sağlık Bakanı Memişoğlu, medya mensuplarına yaptığı açıklamada, Rize Ş…”)",
+              "quote": "Yüzde 70 seviyesine ulaşılan projede çalışmaların planlandığı şekilde ilerlediğini belirten Bakan Memişoğlu, “İnşallah sene sonu itibarıyla inşaat aşamasını bitirip geçici kabulle 2027’de Rize Şehir Hastanesini vatandaşlarımızın hizmetine açacağız.” dedi.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "note": "Fiziki gerçekleşme yüzdesi (25.07.2026 açıklaması)."
+        },
+        "target_date": {
+          "value": "2027",
+          "evidence": [
+            {
+              "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+              "doc_date": "2026-11-07",
+              "locator": "Haber gövdesi, 6. paragraf (“Son bir yılda devlet hastaneleriyle birlikte toplam 9.500 yatak kapasi…”)",
+              "quote": "En büyüğü 4.000 yatak kapasiteli İstanbul Sancaktepe Şehir Hastanemizi, Rize Recep Tayyip Erdoğan Şehir Hastanemizi, Sakarya Şehir Hastanemizi de inşallah gelecek yıl tamamlayıp aziz milletimizin hizmetine sunacağız.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            },
+            {
+              "url": "https://www.saglik.gov.tr/TR-119264/saglik-bakani-memisoglu-rize-sehir-hastanesinde-incelemelerde-bulundu.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Memişoğlu Rize Şehir Hastanesinde İncelemelerde Bulundu",
+              "doc_date": "2026-07-30",
+              "locator": "Haber gövdesi, 2. paragraf (“Sağlık Bakanı Memişoğlu, medya mensuplarına yaptığı açıklamada, Rize Ş…”)",
+              "quote": "Yüzde 70 seviyesine ulaşılan projede çalışmaların planlandığı şekilde ilerlediğini belirten Bakan Memişoğlu, “İnşallah sene sonu itibarıyla inşaat aşamasını bitirip geçici kabulle 2027’de Rize Şehir Hastanesini vatandaşlarımızın hizmetine açacağız.” dedi.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "qualifier": "service_start_target",
+          "note": "İnşaatın 2026 sonunda bitmesi, geçici kabulle 2027'de hizmete açılması hedefleniyor."
+        },
+        "actual_service_start": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgede bulunamadı."
+        },
+        "staff_need": {
+          "value": null,
+          "evidence": [],
+          "note": "Proje özelinde resmî personel ihtiyacı sayısı yayımlanmadı."
+        },
+        "midwife_quota": {
+          "value": null,
+          "evidence": [],
+          "note": "Ebe kontenjanı yalnız ÖSYM/YHGM yerleştirme kılavuzu tablosundan alınır; açılış/yatırım belgesinden çıkarılmaz."
+        }
+      },
+      "timeline": [
+        {
+          "id": "rize-sehir:progress:2026-01-24",
+          "date": "2026-01-24",
+          "date_precision": "day",
+          "kind": "progress",
+          "text": "Bakan: Rize şehir hastanesi inşaatı devam ediyor.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-116380/saglik-bakani-memisoglu-aydin-sehir-hastanesi-acilis-toreninde-konustu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Aydın Şehir Hastanesi Açılış Töreni’nde Konuştu",
+            "doc_date": "2026-01-27",
+            "locator": "Haber gövdesi, 3. paragraf (“Şehir hastanelerinin sağlıkta dönüşümün en önemli yapı taşlarından bir…”)",
+            "quote": "Rize, Trabzon, Şanlıurfa, Mardin, Diyarbakır, Van, Denizli ve Kahramanmaraş şehir hastanelerimizin inşaat çalışmaları son hızla devam ediyor.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: Rize şehir hastanesi inşaatı devam ediyor."
+        },
+        {
+          "id": "rize-sehir:progress:2026-07-25",
+          "date": "2026-07-25",
+          "date_precision": "day",
+          "kind": "progress",
+          "text": "Bakan: %70 seviyesine ulaşıldı; 2027'de hizmete açılacak.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-119264/saglik-bakani-memisoglu-rize-sehir-hastanesinde-incelemelerde-bulundu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Rize Şehir Hastanesinde İncelemelerde Bulundu",
+            "doc_date": "2026-07-30",
+            "locator": "Haber gövdesi, 2. paragraf (“Sağlık Bakanı Memişoğlu, medya mensuplarına yaptığı açıklamada, Rize Ş…”)",
+            "quote": "Yüzde 70 seviyesine ulaşılan projede çalışmaların planlandığı şekilde ilerlediğini belirten Bakan Memişoğlu, “İnşallah sene sonu itibarıyla inşaat aşamasını bitirip geçici kabulle 2027’de Rize Şehir Hastanesini vatandaşlarımızın hizmetine açacağız.” dedi.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "also_reported_by": [
+            {
+              "url": "https://www.saglik.gov.tr/TR-119477/bakan-memisoglu-tekirdagda-cosb-kapakli-devlet-hastanesinin-acilisinda-konustu.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Bakan Memişoğlu Tekirdağ’da ÇOSB Kapaklı Devlet Hastanesinin Açılışında Konuştu",
+              "doc_date": "2026-08-11",
+              "locator": "Haber gövdesi, 8. paragraf (“Sağlık Bakanı Memişoğlu, Türkiye genelinde yapımı devam eden şehir has…”)",
+              "quote": "Rize, Diyarbakır ve Mardin Şehir Hastanelerinin de 2027 yılından itibaren vatandaşlara hizmet vermeye başlayacağını belirten Sağlık Bakanı Memişoğlu",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "event": "Bakan: %70 seviyesine ulaşıldı; 2027'de hizmete açılacak."
+        },
+        {
+          "id": "rize-sehir:progress:2026-08-28",
+          "date": "2026-08-28",
+          "date_precision": "day",
+          "kind": "progress",
+          "text": "İl Sağlık Müdürlüğü koordinasyon kurulu; yapım devam ediyor.",
+          "evidence": {
+            "url": "https://rizeism.saglik.gov.tr/TR-391250/rize-sehir-hastanesi-koordinasyon-kurulu-toplantisi-gerceklestirildi.html",
+            "publisher": "Rize İl Sağlık Müdürlüğü",
+            "doc_title": "Rize Şehir Hastanesi Koordinasyon Kurulu Toplantısı Gerçekleştirildi",
+            "doc_date": "2026-08-28",
+            "locator": "Haber gövdesi, 1. paragraf (“Rize İl Sağlık Müdürlüğünce, yapımı devam eden 1.053 yatak kapasiteli …”)",
+            "quote": "yapımı devam eden 1.053 yatak kapasiteli Rize Şehir Hastanesi ile ilgili çalışmaların değerlendirilmesi amacıyla",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "İl Sağlık Müdürlüğü koordinasyon kurulu; yapım devam ediyor."
+        },
+        {
+          "id": "rize-sehir:plan:2026-11-06",
+          "date": "2026-11-06",
+          "date_precision": "day",
+          "kind": "plan",
+          "text": "Bakan: gelecek yıl (2027) tamamlanıp hizmete sunulacak.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+            "doc_date": "2026-11-07",
+            "locator": "Haber gövdesi, 6. paragraf (“Son bir yılda devlet hastaneleriyle birlikte toplam 9.500 yatak kapasi…”)",
+            "quote": "En büyüğü 4.000 yatak kapasiteli İstanbul Sancaktepe Şehir Hastanemizi, Rize Recep Tayyip Erdoğan Şehir Hastanemizi, Sakarya Şehir Hastanemizi de inşallah gelecek yıl tamamlayıp aziz milletimizin hizmetine sunacağız.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: gelecek yıl (2027) tamamlanıp hizmete sunulacak."
+        }
+      ],
+      "audit": [
+        {
+          "checked_at": "2026-11-29",
+          "target": "saglik.gov.tr",
+          "result": "Yatak 1.053 (eski 800 belgesizdi)."
+        }
+      ],
+      "status": "under_construction",
+      "status_basis": "rize-sehir:progress:2026-01-24",
+      "status_label": "İnşaat Devam Ediyor",
+      "beds": 1053,
+      "first_announced_date": "6 Kasım 2026",
+      "maternity": "Resmî belgede bulunamadı",
+      "progress": "%70",
       "latest_target_date": "2027",
-      "actual_open_date": "Henüz açılmadı",
-      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
-      "announced_midwife_quota": "Bilinmiyor",
+      "actual_open_date": "Henüz fiilî hasta kabulü belgelenmedi",
+      "announced_staff_need": "Resmî belgede açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor (yerleştirme kılavuzunda açıklanmadı)",
       "year": 2027,
       "verify": "Resmî Plan / Hedef",
-      "source_url": "https://sygm.saglik.gov.tr/",
-      "last_verified": "2026-11-29",
-      "timeline": [
-        {"date": "2026-11", "event": "2027 yatırım programında açılış hedefli projeler arasında yer aldı."}
-      ]
+      "source_url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+      "last_verified": "2026-11-29"
     },
     {
+      "id": "istanbul-sancaktepe-sehir",
       "name": "İstanbul Sancaktepe Şehir Hastanesi",
+      "aliases": [
+        "Sancaktepe Şehir",
+        "İstanbul Sancaktepe Şehir"
+      ],
       "pid": 34,
       "city": "İstanbul",
       "district": "Sancaktepe",
+      "district_verified": false,
       "type": "Şehir Hastanesi",
-      "beds": 4000,
-      "maternity": "Var",
-      "status": "İnşaat Devam Ediyor",
-      "progress": "Yapım aşamasında",
-      "first_announced_date": "2026",
+      "claims": {
+        "beds": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgelerde 4.000 (06.11.2026), 4.200 (24.01.2026) ve 4.050 (2025) geçiyor; faz/kesin kapasite ayrımı belgelenmediği ve üstün kanıt belirlenemediği için tek sayı kesinleştirilmedi. İlk etap yatak sayısı da belgelenmedi.",
+          "conflicts": [
+            {
+              "value": 4000,
+              "evidence": {
+                "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+                "publisher": "T.C. Sağlık Bakanlığı",
+                "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+                "doc_date": "2026-11-07",
+                "locator": "Haber gövdesi, 6. paragraf (“Son bir yılda devlet hastaneleriyle birlikte toplam 9.500 yatak kapasi…”)",
+                "quote": "En büyüğü 4.000 yatak kapasiteli İstanbul Sancaktepe Şehir Hastanemizi, Rize Recep Tayyip Erdoğan Şehir Hastanemizi, Sakarya Şehir Hastanemizi de inşallah gelecek yıl tamamlayıp aziz milletimizin hizmetine sunacağız.",
+                "doc_type": "html",
+                "retrieved_at": "2026-11-29",
+                "doc_date_kind": "news_publication_date"
+              }
+            },
+            {
+              "value": 4200,
+              "evidence": {
+                "url": "https://www.saglik.gov.tr/TR-116380/saglik-bakani-memisoglu-aydin-sehir-hastanesi-acilis-toreninde-konustu.html",
+                "publisher": "T.C. Sağlık Bakanlığı",
+                "doc_title": "Sağlık Bakanı Memişoğlu Aydın Şehir Hastanesi Açılış Töreni’nde Konuştu",
+                "doc_date": "2026-01-27",
+                "locator": "Haber gövdesi, 3. paragraf (“Şehir hastanelerinin sağlıkta dönüşümün en önemli yapı taşlarından bir…”)",
+                "quote": "4 bin 200 yatak kapasitesiyle yalnızca bir sağlık tesisi değil",
+                "doc_type": "html",
+                "retrieved_at": "2026-11-29",
+                "doc_date_kind": "news_publication_date"
+              }
+            },
+            {
+              "value": 4050,
+              "evidence": {
+                "url": "https://www.saglik.gov.tr/TR-110353/saglik-bakani-prof-dr-kemal-memisoglunun-istanbul-ziyareti.html",
+                "publisher": "T.C. Sağlık Bakanlığı",
+                "doc_title": "Sağlık Bakanı Prof. Dr. Kemal Memişoğlu’nun İstanbul Ziyareti",
+                "doc_date": "2025-08-18",
+                "locator": "Haber gövdesi, 5. paragraf (““Sağlıklı Türkiye Yüzyılı kapsamında şehirlerimizi dolaşıyoruz. Medeni…”)",
+                "quote": "4 bin 50 yataklı Sancaktepe Şehir Hastanemizin de inşaatına devam etmekteyiz. İnşallah 2027 senesinde ilk etabını milletimizin hizmetine sunacağız.",
+                "doc_type": "html",
+                "retrieved_at": "2026-11-29",
+                "doc_date_kind": "news_publication_date"
+              }
+            }
+          ]
+        },
+        "maternity": {
+          "value": null,
+          "evidence": [],
+          "note": "Bu projeye özgü kadın doğum birimi resmî belgede bulunamadı."
+        },
+        "progress": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgede bulunamadı."
+        },
+        "target_date": {
+          "value": "2027",
+          "evidence": [
+            {
+              "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+              "doc_date": "2026-11-07",
+              "locator": "Haber gövdesi, 6. paragraf (“Son bir yılda devlet hastaneleriyle birlikte toplam 9.500 yatak kapasi…”)",
+              "quote": "En büyüğü 4.000 yatak kapasiteli İstanbul Sancaktepe Şehir Hastanemizi, Rize Recep Tayyip Erdoğan Şehir Hastanemizi, Sakarya Şehir Hastanemizi de inşallah gelecek yıl tamamlayıp aziz milletimizin hizmetine sunacağız.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            },
+            {
+              "url": "https://www.saglik.gov.tr/TR-110353/saglik-bakani-prof-dr-kemal-memisoglunun-istanbul-ziyareti.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Sağlık Bakanı Prof. Dr. Kemal Memişoğlu’nun İstanbul Ziyareti",
+              "doc_date": "2025-08-18",
+              "locator": "Haber gövdesi, 5. paragraf (““Sağlıklı Türkiye Yüzyılı kapsamında şehirlerimizi dolaşıyoruz. Medeni…”)",
+              "quote": "4 bin 50 yataklı Sancaktepe Şehir Hastanemizin de inşaatına devam etmekteyiz. İnşallah 2027 senesinde ilk etabını milletimizin hizmetine sunacağız.",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "qualifier": "first_phase_service_target",
+          "note": "Yalnız ilk etap için. 27.01.2026'da 'en kısa zamanda' dendi; bu açık bir geri çekme değildir."
+        },
+        "actual_service_start": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgede bulunamadı."
+        },
+        "staff_need": {
+          "value": null,
+          "evidence": [],
+          "note": "Proje özelinde resmî personel ihtiyacı sayısı yayımlanmadı."
+        },
+        "midwife_quota": {
+          "value": null,
+          "evidence": [],
+          "note": "Ebe kontenjanı yalnız ÖSYM/YHGM yerleştirme kılavuzu tablosundan alınır; açılış/yatırım belgesinden çıkarılmaz."
+        }
+      },
+      "timeline": [
+        {
+          "id": "istanbul-sancaktepe-sehir:progress:2025-02-01",
+          "date": "2025-02-01",
+          "date_precision": "day",
+          "kind": "progress",
+          "text": "SYGM: inşaat çalışmaları hızla ilerliyor.",
+          "evidence": {
+            "url": "https://sygm.saglik.gov.tr/TR-107097/istanbul-sancaktepe-sehir-hastanesinde-calismalar-tum-hiziyla-suruyor.html",
+            "publisher": "Sağlık Bakanlığı Sağlık Yatırımları Genel Müdürlüğü",
+            "doc_title": "İstanbul Sancaktepe Şehir Hastanesinde Çalışmalar Tüm Hızıyla Sürüyor",
+            "doc_date": "2025-02-01",
+            "locator": "Haber gövdesi, 4. paragraf (“hizmet verecek olan İstanbul Sancaktepe Şehir Hastanesi’nin inşaatında…”)",
+            "quote": "hizmet verecek olan İstanbul Sancaktepe Şehir Hastanesi’nin inşaatında çalışmalar hızla ilerliyor.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "SYGM: inşaat çalışmaları hızla ilerliyor."
+        },
+        {
+          "id": "istanbul-sancaktepe-sehir:plan:2025-08-15",
+          "date": "2025-08-15",
+          "date_precision": "day",
+          "kind": "plan",
+          "text": "Bakan: ilk etap 2027'de hizmete sunulacak.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-110353/saglik-bakani-prof-dr-kemal-memisoglunun-istanbul-ziyareti.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Prof. Dr. Kemal Memişoğlu’nun İstanbul Ziyareti",
+            "doc_date": "2025-08-18",
+            "locator": "Haber gövdesi, 5. paragraf (““Sağlıklı Türkiye Yüzyılı kapsamında şehirlerimizi dolaşıyoruz. Medeni…”)",
+            "quote": "4 bin 50 yataklı Sancaktepe Şehir Hastanemizin de inşaatına devam etmekteyiz. İnşallah 2027 senesinde ilk etabını milletimizin hizmetine sunacağız.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: ilk etap 2027'de hizmete sunulacak."
+        },
+        {
+          "id": "istanbul-sancaktepe-sehir:plan:2026-11-06",
+          "date": "2026-11-06",
+          "date_precision": "day",
+          "kind": "plan",
+          "text": "Bakan: gelecek yıl (2027) tamamlanıp hizmete sunulacak.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Denizli Devlet Hastanesinin Açılışını Gerçekleştirdi",
+            "doc_date": "2026-11-07",
+            "locator": "Haber gövdesi, 6. paragraf (“Son bir yılda devlet hastaneleriyle birlikte toplam 9.500 yatak kapasi…”)",
+            "quote": "En büyüğü 4.000 yatak kapasiteli İstanbul Sancaktepe Şehir Hastanemizi, Rize Recep Tayyip Erdoğan Şehir Hastanemizi, Sakarya Şehir Hastanemizi de inşallah gelecek yıl tamamlayıp aziz milletimizin hizmetine sunacağız.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: gelecek yıl (2027) tamamlanıp hizmete sunulacak."
+        }
+      ],
+      "audit": [
+        {
+          "checked_at": "2026-11-29",
+          "target": "sygm / saglik.gov.tr",
+          "result": "Yatak sayısı çelişkili (4.000/4.200/4.050) → null + conflicts."
+        }
+      ],
+      "status": "under_construction",
+      "status_basis": "istanbul-sancaktepe-sehir:progress:2025-02-01",
+      "status_label": "İnşaat Devam Ediyor",
+      "beds": "Belgelenmedi —",
+      "first_announced_date": "15 Ağustos 2025",
+      "maternity": "Resmî belgede bulunamadı",
+      "progress": "Resmî belgede bulunamadı",
       "latest_target_date": "2027",
-      "actual_open_date": "Henüz açılmadı",
-      "announced_staff_need": "Resmî toplam sayı açıklanmadı",
-      "announced_midwife_quota": "Bilinmiyor",
+      "actual_open_date": "Henüz fiilî hasta kabulü belgelenmedi",
+      "announced_staff_need": "Resmî belgede açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor (yerleştirme kılavuzunda açıklanmadı)",
       "year": 2027,
       "verify": "Resmî Plan / Hedef",
-      "source_url": "https://sygm.saglik.gov.tr/",
-      "last_verified": "2026-11-29",
+      "source_url": "https://www.saglik.gov.tr/TR-126958/saglik-bakani-memisoglu-denizli-devlet-hastanesinin-acilisini-gerceklestirdi.html",
+      "last_verified": "2026-11-29"
+    },
+    {
+      "id": "diyarbakir-sehir",
+      "name": "Diyarbakır Şehir Hastanesi",
+      "aliases": [
+        "Diyarbakır Şehir"
+      ],
+      "pid": 21,
+      "city": "Diyarbakır",
+      "district": null,
+      "district_verified": false,
+      "type": "Şehir Hastanesi",
+      "claims": {
+        "beds": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgede bulunamadı."
+        },
+        "maternity": {
+          "value": null,
+          "evidence": [],
+          "note": "Bu projeye özgü kadın doğum birimi resmî belgede bulunamadı."
+        },
+        "progress": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgede bulunamadı."
+        },
+        "target_date": {
+          "value": "2027",
+          "evidence": [
+            {
+              "url": "https://www.saglik.gov.tr/TR-119477/bakan-memisoglu-tekirdagda-cosb-kapakli-devlet-hastanesinin-acilisinda-konustu.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Bakan Memişoğlu Tekirdağ’da ÇOSB Kapaklı Devlet Hastanesinin Açılışında Konuştu",
+              "doc_date": "2026-08-11",
+              "locator": "Haber gövdesi, 8. paragraf (“Sağlık Bakanı Memişoğlu, Türkiye genelinde yapımı devam eden şehir has…”)",
+              "quote": "Rize, Diyarbakır ve Mardin Şehir Hastanelerinin de 2027 yılından itibaren vatandaşlara hizmet vermeye başlayacağını belirten Sağlık Bakanı Memişoğlu",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "qualifier": "service_start_target",
+          "note": "'2027 yılından itibaren' hizmet vermeye başlayacak."
+        },
+        "actual_service_start": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgede bulunamadı."
+        },
+        "staff_need": {
+          "value": null,
+          "evidence": [],
+          "note": "Proje özelinde resmî personel ihtiyacı sayısı yayımlanmadı."
+        },
+        "midwife_quota": {
+          "value": null,
+          "evidence": [],
+          "note": "Ebe kontenjanı yalnız ÖSYM/YHGM yerleştirme kılavuzu tablosundan alınır; açılış/yatırım belgesinden çıkarılmaz."
+        }
+      },
       "timeline": [
-        {"date": "2026-11", "event": "4.000 yatak kapasiteli proje 2027 açılış hedefiyle yatırım takviminde yer aldı."}
-      ]
+        {
+          "id": "diyarbakir-sehir:progress:2026-01-24",
+          "date": "2026-01-24",
+          "date_precision": "day",
+          "kind": "progress",
+          "text": "Bakan: şehir hastanesi inşaatı devam ediyor.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-116380/saglik-bakani-memisoglu-aydin-sehir-hastanesi-acilis-toreninde-konustu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Aydın Şehir Hastanesi Açılış Töreni’nde Konuştu",
+            "doc_date": "2026-01-27",
+            "locator": "Haber gövdesi, 3. paragraf (“Şehir hastanelerinin sağlıkta dönüşümün en önemli yapı taşlarından bir…”)",
+            "quote": "Rize, Trabzon, Şanlıurfa, Mardin, Diyarbakır, Van, Denizli ve Kahramanmaraş şehir hastanelerimizin inşaat çalışmaları son hızla devam ediyor.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: şehir hastanesi inşaatı devam ediyor."
+        },
+        {
+          "id": "diyarbakir-sehir:plan:2026-08-08",
+          "date": "2026-08-08",
+          "date_precision": "day",
+          "kind": "plan",
+          "text": "Bakan: 2027 yılından itibaren hizmet vermeye başlayacak.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-119477/bakan-memisoglu-tekirdagda-cosb-kapakli-devlet-hastanesinin-acilisinda-konustu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Bakan Memişoğlu Tekirdağ’da ÇOSB Kapaklı Devlet Hastanesinin Açılışında Konuştu",
+            "doc_date": "2026-08-11",
+            "locator": "Haber gövdesi, 8. paragraf (“Sağlık Bakanı Memişoğlu, Türkiye genelinde yapımı devam eden şehir has…”)",
+            "quote": "Rize, Diyarbakır ve Mardin Şehir Hastanelerinin de 2027 yılından itibaren vatandaşlara hizmet vermeye başlayacağını belirten Sağlık Bakanı Memişoğlu",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: 2027 yılından itibaren hizmet vermeye başlayacak."
+        }
+      ],
+      "audit": [
+        {
+          "checked_at": "2026-11-29",
+          "target": "saglik.gov.tr",
+          "result": "Birincil belgeli 2027 hedefiyle kayda alındı (kayıt tohumlama, bildirim üretmez). Yatak/ilerleme belgelenmedi → null."
+        }
+      ],
+      "status": "under_construction",
+      "status_basis": "diyarbakir-sehir:progress:2026-01-24",
+      "status_label": "İnşaat Devam Ediyor",
+      "beds": "Belgelenmedi —",
+      "first_announced_date": "8 Ağustos 2026",
+      "maternity": "Resmî belgede bulunamadı",
+      "progress": "Resmî belgede bulunamadı",
+      "latest_target_date": "2027",
+      "actual_open_date": "Henüz fiilî hasta kabulü belgelenmedi",
+      "announced_staff_need": "Resmî belgede açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor (yerleştirme kılavuzunda açıklanmadı)",
+      "year": 2027,
+      "verify": "Resmî Plan / Hedef",
+      "source_url": "https://www.saglik.gov.tr/TR-119477/bakan-memisoglu-tekirdagda-cosb-kapakli-devlet-hastanesinin-acilisinda-konustu.html",
+      "last_verified": "2026-11-29"
+    },
+    {
+      "id": "mardin-sehir",
+      "name": "Mardin Şehir Hastanesi",
+      "aliases": [
+        "Mardin Şehir"
+      ],
+      "pid": 47,
+      "city": "Mardin",
+      "district": null,
+      "district_verified": false,
+      "type": "Şehir Hastanesi",
+      "claims": {
+        "beds": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgede bulunamadı."
+        },
+        "maternity": {
+          "value": null,
+          "evidence": [],
+          "note": "Bu projeye özgü kadın doğum birimi resmî belgede bulunamadı."
+        },
+        "progress": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgede bulunamadı."
+        },
+        "target_date": {
+          "value": "2027",
+          "evidence": [
+            {
+              "url": "https://www.saglik.gov.tr/TR-119477/bakan-memisoglu-tekirdagda-cosb-kapakli-devlet-hastanesinin-acilisinda-konustu.html",
+              "publisher": "T.C. Sağlık Bakanlığı",
+              "doc_title": "Bakan Memişoğlu Tekirdağ’da ÇOSB Kapaklı Devlet Hastanesinin Açılışında Konuştu",
+              "doc_date": "2026-08-11",
+              "locator": "Haber gövdesi, 8. paragraf (“Sağlık Bakanı Memişoğlu, Türkiye genelinde yapımı devam eden şehir has…”)",
+              "quote": "Rize, Diyarbakır ve Mardin Şehir Hastanelerinin de 2027 yılından itibaren vatandaşlara hizmet vermeye başlayacağını belirten Sağlık Bakanı Memişoğlu",
+              "doc_type": "html",
+              "retrieved_at": "2026-11-29",
+              "doc_date_kind": "news_publication_date"
+            }
+          ],
+          "qualifier": "service_start_target",
+          "note": "'2027 yılından itibaren' hizmet vermeye başlayacak."
+        },
+        "actual_service_start": {
+          "value": null,
+          "evidence": [],
+          "note": "Resmî belgede bulunamadı."
+        },
+        "staff_need": {
+          "value": null,
+          "evidence": [],
+          "note": "Proje özelinde resmî personel ihtiyacı sayısı yayımlanmadı."
+        },
+        "midwife_quota": {
+          "value": null,
+          "evidence": [],
+          "note": "Ebe kontenjanı yalnız ÖSYM/YHGM yerleştirme kılavuzu tablosundan alınır; açılış/yatırım belgesinden çıkarılmaz."
+        }
+      },
+      "timeline": [
+        {
+          "id": "mardin-sehir:progress:2026-01-24",
+          "date": "2026-01-24",
+          "date_precision": "day",
+          "kind": "progress",
+          "text": "Bakan: şehir hastanesi inşaatı devam ediyor.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-116380/saglik-bakani-memisoglu-aydin-sehir-hastanesi-acilis-toreninde-konustu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Sağlık Bakanı Memişoğlu Aydın Şehir Hastanesi Açılış Töreni’nde Konuştu",
+            "doc_date": "2026-01-27",
+            "locator": "Haber gövdesi, 3. paragraf (“Şehir hastanelerinin sağlıkta dönüşümün en önemli yapı taşlarından bir…”)",
+            "quote": "Rize, Trabzon, Şanlıurfa, Mardin, Diyarbakır, Van, Denizli ve Kahramanmaraş şehir hastanelerimizin inşaat çalışmaları son hızla devam ediyor.",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: şehir hastanesi inşaatı devam ediyor."
+        },
+        {
+          "id": "mardin-sehir:plan:2026-08-08",
+          "date": "2026-08-08",
+          "date_precision": "day",
+          "kind": "plan",
+          "text": "Bakan: 2027 yılından itibaren hizmet vermeye başlayacak.",
+          "evidence": {
+            "url": "https://www.saglik.gov.tr/TR-119477/bakan-memisoglu-tekirdagda-cosb-kapakli-devlet-hastanesinin-acilisinda-konustu.html",
+            "publisher": "T.C. Sağlık Bakanlığı",
+            "doc_title": "Bakan Memişoğlu Tekirdağ’da ÇOSB Kapaklı Devlet Hastanesinin Açılışında Konuştu",
+            "doc_date": "2026-08-11",
+            "locator": "Haber gövdesi, 8. paragraf (“Sağlık Bakanı Memişoğlu, Türkiye genelinde yapımı devam eden şehir has…”)",
+            "quote": "Rize, Diyarbakır ve Mardin Şehir Hastanelerinin de 2027 yılından itibaren vatandaşlara hizmet vermeye başlayacağını belirten Sağlık Bakanı Memişoğlu",
+            "doc_type": "html",
+            "retrieved_at": "2026-11-29",
+            "doc_date_kind": "news_publication_date"
+          },
+          "event": "Bakan: 2027 yılından itibaren hizmet vermeye başlayacak."
+        }
+      ],
+      "audit": [
+        {
+          "checked_at": "2026-11-29",
+          "target": "saglik.gov.tr",
+          "result": "Birincil belgeli 2027 hedefiyle kayda alındı (kayıt tohumlama, bildirim üretmez). Yatak/ilerleme belgelenmedi → null."
+        }
+      ],
+      "status": "under_construction",
+      "status_basis": "mardin-sehir:progress:2026-01-24",
+      "status_label": "İnşaat Devam Ediyor",
+      "beds": "Belgelenmedi —",
+      "first_announced_date": "8 Ağustos 2026",
+      "maternity": "Resmî belgede bulunamadı",
+      "progress": "Resmî belgede bulunamadı",
+      "latest_target_date": "2027",
+      "actual_open_date": "Henüz fiilî hasta kabulü belgelenmedi",
+      "announced_staff_need": "Resmî belgede açıklanmadı",
+      "announced_midwife_quota": "Bilinmiyor (yerleştirme kılavuzunda açıklanmadı)",
+      "year": 2027,
+      "verify": "Resmî Plan / Hedef",
+      "source_url": "https://www.saglik.gov.tr/TR-119477/bakan-memisoglu-tekirdagda-cosb-kapakli-devlet-hastanesinin-acilisinda-konustu.html",
+      "last_verified": "2026-11-29"
     }
   ]
 }

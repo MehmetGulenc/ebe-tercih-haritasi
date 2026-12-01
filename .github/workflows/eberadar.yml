@@ -13,9 +13,22 @@ on:
 permissions:
   contents: write
 
+# Üretim koşuları seri: yeni koşu, süren koşunun bitmesini bekler; iptal edilmez.
+# Böylece notification_state.json iki koşu tarafından aynı anda yazılmaz.
+concurrency:
+  group: eberadar-production
+  cancel-in-progress: false
+
 jobs:
-  radar-scan:
+  # ------------------------------------------------------------------
+  # Test kapısı: başarısızsa tarama, commit ve bildirim adımları çalışmaz.
+  # Bu işe hiçbir bildirim secret'ı verilmez; testler dış gönderim yapamaz.
+  # ------------------------------------------------------------------
+  test:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
     steps:
       - name: Depoyu indir
         uses: actions/checkout@v4
@@ -24,22 +37,88 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: pip
+          cache-dependency-path: requirements.txt
 
+      # PyYAML yalnız test işinde: workflow yapı testi CI'da atlanmadan çalışır.
+      - name: Bağımlılıkları kur
+        run: python3 -m pip install --disable-pip-version-check -r requirements.txt "pyyaml>=6,<7"
+
+      - name: Birim ve regresyon testleri
+        run: python3 -B -m unittest discover -s tests -v
+
+      - name: Hastane kanıt modülü öz testi
+        run: python3 -B scraper/hospital_evidence.py selftest
+
+      - name: Hastane kayıt doğrulaması
+        run: python3 -B scraper/hospital_evidence.py validate data/future_hospitals.json
+
+  radar-scan:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      # Tetikleyen SHA değil dalın güncel ucu: kuyrukta bekleyen koşu, önceki
+      # koşunun commit ettiği notification_state.json'u görerek başlar.
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Bağımlılıkları kur
+        run: python3 -m pip install --disable-pip-version-check -r requirements.txt
+
+      - name: Git kimliği
+        run: |
+          git config user.name "EbeRadar Bot"
+          git config user.email "eberadar-bot@users.noreply.github.com"
+
+      # Tarama bildirim göndermez (secret verilmez); yeni olayları
+      # notification_state.json içinde "pending" olarak işaretler.
+      # Çıkış 0: başarılı (tekil kaynak hataları source_status'ta), 1: kritik hata.
       - name: EbeRadar kaynak taramasını çalıştır
+        id: scan
+        run: python3 scraper/radar_scraper.py --data-dir data
+
+      - name: Hastane kaydını tarama sonrası doğrula
+        id: validate
+        if: ${{ !cancelled() }}
+        run: python3 -B scraper/hospital_evidence.py validate data/future_hospitals.json
+
+      # Gönderimden ÖNCE durum uzak depoya yazılır; gönderim sırasında koşu
+      # kesilirse sonraki koşu aynı olayı ikinci kez göndermez.
+      - name: Tarama sonucunu kalıcılaştır
+        id: persist
+        if: ${{ !cancelled() && steps.validate.outcome == 'success' }}
+        run: |
+          bash .github/scripts/persist_data.sh "EbeRadar: Otomatik kaynak güncellemesi"
+
+      - name: Bekleyen bildirimleri gönder
+        id: deliver
+        if: ${{ !cancelled() && steps.persist.outcome == 'success' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: |
-          if [ "${{ github.event.inputs.test_notify }}" = "true" ]; then
-            python3 scraper/radar_scraper.py --test-notify
-          else
-            python3 scraper/radar_scraper.py
-          fi
+        run: python3 scraper/radar_scraper.py --data-dir data --deliver-pending --notify
 
-      - name: Yeni veri varsa kaydet ve yayınla
+      - name: Bildirim durumunu kalıcılaştır
+        if: ${{ always() && steps.persist.outcome == 'success' && steps.deliver.outcome != 'skipped' }}
         run: |
-          git config user.name "EbeRadar Bot"
-          git config user.email "eberadar-bot@users.noreply.github.com"
-          git add data/radar_feed.json data/source_status.json
-          git diff --staged --quiet || (git commit -m "EbeRadar: Otomatik kaynak güncellemesi" && git push)
+          bash .github/scripts/persist_data.sh "EbeRadar: Bildirim teslim durumu"
+
+      # Elle tetiklenen açık deneme; durumu değiştirmez.
+      - name: Test bildirimi
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.test_notify == 'true' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python3 scraper/radar_scraper.py --data-dir data --notify --test-notify

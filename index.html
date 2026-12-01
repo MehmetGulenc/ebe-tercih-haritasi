@@ -186,6 +186,41 @@
     .feed-title:hover { color: var(--brand); text-decoration: underline; }
     .notify-setup { background: linear-gradient(135deg, #ecfeff 0%, #f5f3ff 100%); border: 1px solid #a5f3fc; border-radius: 12px; padding: 12px 15px; font-size: 0.81rem; color: var(--text-2); }
     .btn.rose-active { background: #be123c; border-color: #be123c; color: #fff; }
+    .radar-wrap, .radar-wrap * { min-width: 0; }
+    .radar-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .radar-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .feed-card { overflow-wrap: anywhere; word-break: break-word; }
+    .feed-card.p0-card { border: 2px solid #fca5a5; background: #fffafa; }
+    .feed-card.flash { border-color: var(--brand); box-shadow: 0 0 0 3px var(--brand-soft); }
+    .rd-badges { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+    .rd-badges .badge, .feed-card .badge, .radar-wrap .badge { white-space: normal; text-align: left; }
+    .rd-title { font-size: 0.94rem; font-weight: 800; color: var(--text); line-height: 1.35; }
+    .rd-meta { font-size: 0.76rem; color: var(--muted); }
+    .rd-summary { font-size: 0.81rem; color: var(--text-2); }
+    .rd-impact { font-size: 0.78rem; color: var(--text-2); background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 7px 9px; display: flex; flex-direction: column; gap: 3px; }
+    .rd-reason { color: var(--muted); font-size: 0.74rem; }
+    .rd-note { font-size: 0.76rem; color: var(--muted); }
+    .rd-empty { padding: 18px; color: var(--muted); font-size: 0.83rem; grid-column: 1 / -1; }
+    .rd-details { font-size: 0.77rem; border: 1px solid var(--border); border-radius: 8px; padding: 6px 9px; background: #fff; }
+    .rd-details > summary { cursor: pointer; font-weight: 700; color: var(--brand); }
+    .rd-details[open] > summary { margin-bottom: 6px; }
+    .rd-dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3px 12px; }
+    @media (max-width: 520px) { .rd-dl { grid-template-columns: 1fr; } }
+    .rd-foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; border-top: 1px solid var(--border); font-size: 0.74rem; }
+    .muted { color: var(--muted); }
+    .ev-item { border-left: 3px solid var(--brand-soft); padding: 4px 0 6px 8px; margin-top: 6px; display: flex; flex-direction: column; gap: 3px; align-items: flex-start; }
+    .ev-meta { font-size: 0.72rem; color: var(--muted); }
+    .ev-item blockquote { font-size: 0.76rem; color: var(--text-2); background: var(--surface-2); border-radius: 6px; padding: 4px 7px; font-style: italic; }
+    .claim-group { display: flex; flex-direction: column; gap: 5px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
+    .claim-group.staff { background: #fffbeb; border-color: #fde68a; }
+    .claim-row { font-size: 0.78rem; display: flex; flex-direction: column; gap: 3px; }
+    .claim-head { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+    .claim-note { font-size: 0.72rem; color: var(--muted); }
+    .tl-list { list-style: none; display: flex; flex-direction: column; gap: 7px; border-left: 2px solid var(--border-strong); padding-left: 10px; }
+    .tl-list li { font-size: 0.77rem; display: flex; flex-direction: column; gap: 3px; }
+    .tl-list li.tl-basis { border-left: 3px solid var(--green); margin-left: -13px; padding-left: 10px; }
+    .cov-tbl td { vertical-align: top; font-size: 0.76rem; }
+    .cov-tbl { min-width: 680px; }
 
   </style>
 </head>
@@ -274,7 +309,7 @@
       <div class="tabs">
         <div class="group">
           <button class="btn" data-tab="radar">📡 EbeRadar | Resmî Bilgi Merkezi</button>
-          <button class="btn" data-tab="hospitals">🏗️ Gelecek Hastaneler (2026–2027)</button>
+          <button class="btn" data-tab="hospitals">🏗️ Yatırım Zaman Çizelgesi (Hastaneler)</button>
           <button class="btn green-active" data-tab="strategy">🛡️ Sıralama &amp; 30 Tercihim (<span id="slot-cnt">0</span>/30)</button>
           <button class="btn" data-tab="scorer">🎛️ Kişisel Öncelik Skorlayıcı</button>
           <button class="btn" data-tab="compare">⚖️ Yan Yana Kıyas (<span id="cmp-cnt">0</span>/3)</button>
@@ -1123,190 +1158,497 @@
 
     
 
-    let radarFeed = null, radarStatus = null, futureHosp = null;
-    let radarCat = "ALL", hospYear = "ALL";
+    // ===================================================================
+    // EbeRadar v2 — Resmî Bilgi Merkezi
+    // Uzak (JSON) metin yalnız textContent/setAttribute ile yazılır;
+    // bağlantılar yalnız https://*.gov.tr ise açılır. P3/reddedilen kayıtlar
+    // hiçbir listede, aramada veya sayımda kullanılmaz.
+    // ===================================================================
+    let radarFeed = null, radarArchive = null, radarStatus = null, futureHosp = null;
+    const radarLoadErr = { feed: null, archive: null, status: null, hosp: null };
+    let radarLoaded = false;
+    let radarView = "live", radarCat = "ALL", hospYear = "ALL";
 
-    async function loadRadarData() {
-      try {
-        const [fRes, sRes, hRes] = await Promise.all([
-          fetch("./data/radar_feed.json?t=" + Date.now()),
-          fetch("./data/source_status.json?t=" + Date.now()),
-          fetch("./data/future_hospitals.json?t=" + Date.now())
-        ]);
-        if (fRes.ok) radarFeed = await fRes.json();
-        if (sRes.ok) radarStatus = await sRes.json();
-        if (hRes.ok) futureHosp = await hRes.json();
-        document.getElementById("radar-cnt").textContent = radarFeed ? radarFeed.verified_count : "0";
-        if (activeTab === "radar" || activeTab === "hospitals") renderBottom();
-      } catch (e) {
-        document.getElementById("radar-cnt").textContent = "Yerel";
+    const AYLAR = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+    const PRIO_META = {
+      P0: { label: "P0 · Acil — işlem gerekebilir", cls: "b-red" },
+      P1: { label: "P1 · Önemli gelişme", cls: "b-yellow" },
+      P2: { label: "P2 · Bilgi kütüphanesi", cls: "b-blue" }
+    };
+    const DATE_FIELDS = [
+      ["published_at", "Yayım"], ["event_date", "Olay"], ["effective_date", "Yürürlük"], ["repealed_at", "Yürürlükten kalkış"],
+      ["target_date", "Hedef"], ["first_seen_at", "İlk görülme"], ["last_checked_at", "Son kontrol"], ["last_changed_at", "Son değişiklik"]
+    ];
+    const LEGAL_LABEL = { in_force: "Yürürlükte", active: "Yürürlükte", repealed: "Yürürlükten kalkmış", amended: "Değiştirilmiş", draft: "Taslak", announced: "Duyuru", unknown: "Hukukî durum bilinmiyor" };
+    const STATUS_CLS = { planned: "b-gray", under_construction: "b-yellow", opening_prep: "b-purple", partial_service: "b-teal", in_service: "b-green" };
+    const KIND_LABEL = {
+      plan: "Plan / hedef açıklaması", progress: "İnşaat ilerlemesi", opening_prep: "Açılış hazırlığı", partial_service: "Kısmi hizmet",
+      service_start: "Hizmet başlangıcı", service_expansion: "Hizmet genişlemesi", ceremony: "Açılış töreni (statü üretmez)", target_revision: "Hedef revizyonu"
+    };
+    const KIND_CLS = { plan: "b-gray", progress: "b-yellow", opening_prep: "b-purple", partial_service: "b-teal", service_start: "b-green", service_expansion: "b-green", ceremony: "b-blue", target_revision: "b-red" };
+    const QUALIFIER_LABEL = {
+      service_start_target: "Hizmete giriş hedefi", patient_admission_target: "Hasta kabul hedefi", first_partial_service: "İlk kısmi hizmet",
+      construction_completion_target: "Yalnız inşaat tamamlanma hedefi (hizmet tarihi değil)", first_phase_service_target: "Yalnız ilk etap hizmet hedefi"
+    };
+
+    // ---------- Güvenli DOM yardımcıları ----------
+    function el(tag, props, ...kids) {
+      const n = document.createElement(tag);
+      if (props) for (const [k, v] of Object.entries(props)) {
+        if (v == null || v === false) continue;
+        if (k === "class") n.className = v;
+        else if (k === "text") n.textContent = String(v);
+        else if (k.startsWith("on") && typeof v === "function") n.addEventListener(k.slice(2), v);
+        else if (k === "href") throw new Error("href yalnız govLink ile verilir");
+        else n.setAttribute(k, v === true ? "" : String(v));
       }
+      for (const c of kids.flat(Infinity)) {
+        if (c == null || c === false || c === "") continue;
+        n.append(c instanceof Node ? c : String(c));
+      }
+      return n;
+    }
+    function has(v) { return v !== null && v !== undefined && !(typeof v === "string" && v.trim() === ""); }
+    function asText(v) {
+      if (!has(v)) return null;
+      if (typeof v === "string" || typeof v === "number") return String(v);
+      if (typeof v === "boolean") return v ? "Evet" : "Hayır";
+      try { return JSON.stringify(v); } catch (e) { return null; }
+    }
+    function safeGovUrl(u) {
+      if (typeof u !== "string" || !u.trim()) return null;
+      try {
+        const x = new URL(u.trim());
+        const h = x.hostname.toLowerCase().replace(/\.$/, "");
+        if (x.protocol !== "https:" || x.username || x.password) return null;
+        return (h === "gov.tr" || h.endsWith(".gov.tr")) ? x.href : null;
+      } catch (e) { return null; }
+    }
+    function govLink(u, label, cls) {
+      const safe = safeGovUrl(u);
+      if (!safe) return has(u) ? el("span", { class: "badge b-red", title: "Yalnız https://*.gov.tr resmî bağlantıları açılır", text: "⚠ Resmî olmayan/güvensiz bağlantı gizlendi" }) : null;
+      const a = el("a", { class: cls || "btn btn-sm", target: "_blank", rel: "noopener noreferrer" }, label);
+      a.href = safe;
+      return a;
+    }
+    function fmtDate(v, precision) {
+      if (!has(v)) return null;
+      const s = String(v).trim();
+      let m, out = s;
+      if ((m = s.match(/^(\d{4})-H([12])$/i))) out = `${m[1]} ${m[2] === "1" ? "ilk" : "ikinci"} yarısı`;
+      else if (/^\d{4}-\d{2}-\d{2}T/.test(s)) { const d = new Date(s); out = isNaN(d) ? s : d.toLocaleString("tr-TR", { timeZone: "Europe/Istanbul", day: "numeric", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit" }); }
+      else if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/)) && AYLAR[+m[2] - 1]) out = `${+m[3]} ${AYLAR[+m[2] - 1]} ${m[1]}`;
+      else if ((m = s.match(/^(\d{4})-(\d{2})$/)) && AYLAR[+m[2] - 1]) out = `${AYLAR[+m[2] - 1]} ${m[1]}`;
+      if (precision === "not_later_than") out = "En geç " + out;
+      else if (precision === "approximate") out = "Yaklaşık " + out;
+      return out;
+    }
+    // İstanbul takvim günü farkı: bitiş bugünse 0, dünse -1, yarınsa 1.
+    function istanbulToday(now) {
+      return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Istanbul", year: "numeric", month: "2-digit", day: "2-digit" }).format(now || new Date());
+    }
+    function dayDiff(iso, now) {
+      const m = has(iso) ? String(iso).match(/^(\d{4})-(\d{2})-(\d{2})/) : null;
+      if (!m) return null;
+      const t = istanbulToday(now).split("-").map(Number);
+      const end = Date.UTC(+m[1], +m[2] - 1, +m[3]), today = Date.UTC(t[0], t[1] - 1, t[2]);
+      return isNaN(end) ? null : Math.round((end - today) / 86400000);
+    }
+    function unknownChip(label, note) { return el("span", { class: "badge b-gray", title: note || "Resmî belgede bulunamadı", text: "❔ " + label + ": bilinmiyor" }); }
+
+    // ---------- Kayıt sınıflandırma ----------
+    const DOC_TYPE_LABELS = {
+      yonetmelik: "Yönetmelik", mevzuat: "Mevzuat", usul_esas: "Usul/Esas",
+      tercih_kilavuzu: "Tercih Kılavuzu", atama_duyurusu: "Atama Duyurusu",
+      yerlestirme_sonucu: "Yerleştirme Sonucu", sayisal_bilgi: "Sayısal Bilgi",
+      bilgilendirme: "Bilgilendirme", yatirim_haberi: "Yatırım Haberi",
+      resmi_aciklama: "Resmî Açıklama", genelge: "Genelge", kanun: "Kanun",
+    };
+    function recCat(r) {
+      if (r && r.cat) return r.cat;
+      if (r && r.document_type) return DOC_TYPE_LABELS[r.document_type] || r.document_type;
+      return null;
+    }
+    function prioOf(r) {
+      const p = r && typeof r.priority === "string" ? r.priority.trim().toUpperCase() : "";
+      return /^P[0-3]$/.test(p) ? p : null;
+    }
+    function isRejected(r) {
+      if (!r || typeof r !== "object") return true;
+      const d = typeof r.decision === "string" ? r.decision.toLowerCase() : "";
+      return prioOf(r) === "P3" || d === "reject" || d === "rejected";
+    }
+    function dedupe(list) {
+      const seen = new Set(), out = [];
+      for (const r of list) {
+        if (!r || typeof r !== "object" || isRejected(r)) continue;
+        const k = String(r.event_key || r.id || r.title || Math.random());
+        if (seen.has(k)) continue;
+        seen.add(k); out.push(r);
+      }
+      return out;
+    }
+    function feedRecords() {
+      const f = radarFeed || {};
+      return dedupe([].concat(Array.isArray(f.live_items) ? f.live_items : [], Array.isArray(f.items) ? f.items : []));
+    }
+    function liveRecords() { return feedRecords().filter(r => prioOf(r) === "P0" || prioOf(r) === "P1").sort(sortRecords); }
+    // Önceliksiz (v1) kayıtlar doğrulanmamıştır: gösterilmez, yalnız sayılıp uyarı verilir.
+    function legacyCount() {
+      const arch = radarArchive && Array.isArray(radarArchive.records) ? radarArchive.records : [];
+      return dedupe([].concat(feedRecords(), arch)).filter(r => prioOf(r) === null).length;
+    }
+    function libraryRecords() {
+      const arch = radarArchive && Array.isArray(radarArchive.records) ? radarArchive.records : [];
+      return dedupe([].concat(arch, feedRecords().filter(r => prioOf(r) === "P2")))
+        .filter(r => prioOf(r) === "P2").sort(sortRecords);
+    }
+    function recDate(r) { return String(r.published_at || r.event_date || r.effective_date || r.first_seen_at || r.verified_at || ""); }
+    function sortRecords(a, b) {
+      const pa = prioOf(a) || "P9", pb = prioOf(b) || "P9";
+      return pa !== pb ? (pa < pb ? -1 : 1) : recDate(b).localeCompare(recDate(a));
+    }
+    function recSearchText(r) {
+      return [r.title, r.publisher, r.who, r.summary, recCat(r), r.candidate_effect, r.why, r.document_type].map(x => asText(x) || "").join(" ");
     }
 
+    // ---------- Veri yükleme ----------
+    async function loadJson(url) {
+      const res = await fetch(url + "?t=" + Date.now(), { cache: "no-store" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const txt = await res.text();
+      try { return JSON.parse(txt); } catch (e) { throw new Error("Geçersiz JSON"); }
+    }
+    async function loadRadarData() {
+      const jobs = [["feed", "./data/radar_feed.json"], ["archive", "./data/official_archive.json"], ["status", "./data/source_status.json"], ["hosp", "./data/future_hospitals.json"]];
+      const results = await Promise.allSettled(jobs.map(([, u]) => loadJson(u)));
+      results.forEach((r, i) => {
+        const key = jobs[i][0];
+        const val = r.status === "fulfilled" && r.value && typeof r.value === "object" ? r.value : null;
+        radarLoadErr[key] = val ? null : (r.status === "rejected" ? (r.reason && r.reason.message) || "Yüklenemedi" : "Beklenmeyen biçim");
+        if (key === "feed") radarFeed = val; else if (key === "archive") radarArchive = val; else if (key === "status") radarStatus = val; else futureHosp = val;
+      });
+      radarLoaded = true;
+      const cnt = document.getElementById("radar-cnt");
+      cnt.textContent = radarFeed ? String(liveRecords().length) : "Veri yok";
+      if (activeTab === "radar" || activeTab === "hospitals") renderBottom();
+    }
+
+    // ---------- Kaynak kapsama ----------
+    const COUNTER_LABEL = {
+      scanned: "Taranan", accepted: "Kabul", rejected: "Elenen", discovered: "Keşfedilen", discovery: "Keşif", detail: "Detay sayfası", details: "Detay sayfası",
+      attachment: "Ek/PDF", attachments: "Ek/PDF", parse: "Ayrıştırma", parsed: "Ayrıştırılan", failed: "Başarısız", errors: "Hata", ok: "Başarılı", total: "Toplam", pdf: "PDF",
+      links: "bağlantı", candidates: "aday", filtered: "elenen", attempted: "denenen", blocked: "engellenen", skipped_old: "eski atlandı", skipped_unchanged: "değişmedi",
+      results: "Sonuç", duplicate: "mükerrer", new: "yeni", changed: "değişen"
+    };
+    function sourceList() { return radarStatus && Array.isArray(radarStatus.sources) ? radarStatus.sources.filter(s => s && typeof s === "object") : []; }
+    function sourceErrors(s) {
+      const out = [];
+      if (has(s.error)) out.push(asText(s.error));
+      if (Array.isArray(s.errors)) s.errors.forEach(e => { const t = asText(e && typeof e === "object" ? (e.message || e.error || e.url) : e); if (t) out.push(t); });
+      for (const k of ["discovery", "detail", "attachment", "parse"]) {
+        const v = s[k];
+        if (v && typeof v === "object" && has(v.error)) out.push((COUNTER_LABEL[k] || k) + ": " + asText(v.error));
+      }
+      if (s.ok === false && !out.length) out.push("Kaynak okunamadı");
+      return out;
+    }
+    function sourceHasError(s) { return sourceErrors(s).length > 0; }
+    function sourceName(s) { return asText(s.name) || [asText(s.publisher), asText(s.scope)].filter(Boolean).join(" — ") || asText(s.id) || "Adsız kaynak"; }
+    function sourceCounters(s) {
+      const out = [];
+      for (const [k, v] of Object.entries(s)) {
+        if (["ok", "checked_at", "error", "errors", "id", "name", "url", "zero_reason", "critical", "publisher", "scope"].includes(k)) continue;
+        const lab = COUNTER_LABEL[k] || k;
+        if (typeof v === "number") out.push(lab + ": " + v);
+        else if (v && typeof v === "object" && !Array.isArray(v)) {
+          const parts = Object.entries(v).filter(([, x]) => typeof x === "number" && x !== 0).map(([kk, x]) => (COUNTER_LABEL[kk] || kk) + " " + x);
+          if (typeof v.ok === "boolean") parts.unshift(v.ok ? "tamam" : "yapılmadı");
+          if (parts.length) out.push(lab + " (" + parts.join(", ") + ")");
+        }
+      }
+      return out;
+    }
+    function staleHours(iso) {
+      if (!has(iso)) return null;
+      const d = new Date(String(iso));
+      return isNaN(d) ? null : (Date.now() - d) / 3600000;
+    }
+    function coverageAlerts() {
+      const box = [];
+      const loadNames = { feed: "radar_feed.json (canlı akış)", archive: "official_archive.json (bilgi kütüphanesi)", status: "source_status.json (kaynak durumu)", hosp: "future_hospitals.json (yatırımlar)" };
+      for (const [k, e] of Object.entries(radarLoadErr)) if (e) box.push(el("div", { class: "danger-box", role: "alert" }, el("strong", { text: "✕ Veri dosyası okunamadı: " }), loadNames[k] + " — " + e + ". Bu bölüm boş görünse bile ‘yeni bilgi yok’ anlamına gelmez."));
+      const bad = sourceList().filter(sourceHasError);
+      if (bad.length) box.push(el("div", { class: "danger-box", role: "alert" },
+        el("strong", { text: `✕ ${bad.length} resmî kaynakta tarama hatası: ` }), bad.map(sourceName).join(", "),
+        ". Bu kaynaklardaki yeni duyurular kaçmış olabilir; ayrıntı için ‘Kaynak Kapsama’ görünümüne bakın."));
+      const upd = radarStatus && radarStatus.updated_at || radarFeed && radarFeed.updated_at;
+      const age = staleHours(upd);
+      if (age !== null && age > 3) box.push(el("div", { class: "warn-box" }, el("strong", { text: "⏱ Tarama eski: " }), `son başarılı güncelleme ${fmtDate(upd)} (${Math.round(age)} saat önce). Otomatik tarama 30 dakikada bir çalışır; gecikme varsa Actions koşusunu kontrol edin.`));
+      return box;
+    }
+    function renderCoverage() {
+      const srcs = sourceList();
+      if (!srcs.length) return el("div", { class: "warn-box", text: "Kaynak durumu dosyası yok veya boş; tarama kapsamı doğrulanamıyor." });
+      const fallbackChecked = radarStatus && radarStatus.updated_at;
+      const rows = srcs.map(s => {
+        const errs = sourceErrors(s), err = errs.length > 0;
+        const zero = (s.accepted === 0 || s.accepted == null) && has(s.zero_reason);
+        return el("tr", null,
+          el("td", null, el("span", { class: "badge " + (err ? "b-red" : "b-green"), text: err ? "✕ Hata" : "● Çalışıyor" })),
+          el("td", null, el("strong", { text: sourceName(s) }), s.critical === true ? el("span", { class: "badge b-purple", style: "margin-left:4px;", text: "Kritik" }) : null, el("div", null, govLink(s.url, "Kaynağı aç ↗", "feed-title"))),
+          el("td", { text: sourceCounters(s).join(" • ") || "Sayaç yok" }),
+          el("td", null,
+            err ? el("div", { style: "color:var(--red);font-weight:700;", text: errs.join("; ") }) : null,
+            zero ? el("div", { style: "color:var(--yellow);", text: "Sıfır kayıt nedeni: " + asText(s.zero_reason) }) : null,
+            (!err && !zero && s.accepted === 0) ? el("div", { style: "color:var(--muted);", text: "Bu koşuda ilgili yeni resmî kayıt bulunmadı (neden belirtilmedi)." }) : null),
+          el("td", { text: fmtDate(s.checked_at || fallbackChecked) || "—" })
+        );
+      });
+      return el("div", { class: "table-wrap", style: "max-height:none;" },
+        el("table", { class: "data-tbl cov-tbl" },
+          el("thead", null, el("tr", null, ["Durum", "Kaynak", "Kapsama sayaçları", "Hata / sıfır sonuç nedeni", "Son kontrol"].map(h => el("th", { text: h })))),
+          el("tbody", null, rows)));
+    }
+
+    // ---------- Kayıt kartı ----------
+    function evidenceBlock(list, missingReason, title) {
+      const ev = Array.isArray(list) ? list.filter(e => e && typeof e === "object") : [];
+      if (!ev.length) return el("div", { class: "danger-box", style: "font-size:0.76rem;", text: "⚠ Kanıt yok: " + (asText(missingReason) || "kayıtta belge/sayfa/madde kanıtı bulunmuyor; iddia doğrulanmamış kabul edilmelidir.") });
+      return el("details", { class: "rd-details" },
+        el("summary", { text: `${title || "🔎 Kaynak / iddia kanıtı"} (${ev.length})` }),
+        ev.map(e => el("div", { class: "ev-item" },
+          el("div", { style: "font-weight:700;", text: asText(e.doc_title) || "Başlıksız belge" }),
+          el("div", { class: "ev-meta", text: [asText(e.publisher), e.doc_date ? "Belge tarihi: " + fmtDate(e.doc_date) : "Belge tarihi bilinmiyor", e.locator ? "Konum: " + asText(e.locator) : "Konum belirtilmemiş", asText(e.doc_type)].filter(Boolean).join(" • ") }),
+          has(e.quote) ? el("blockquote", { text: "“" + asText(e.quote) + "”" }) : el("div", { class: "ev-meta", text: "Birebir alıntı yok." }),
+          has(e.value) ? el("div", { class: "ev-meta", text: "Değer: " + asText(e.value) + (e.approximate ? " (yaklaşık)" : "") }) : null,
+          govLink(e.url, "Belgeyi aç ↗")
+        )));
+    }
+    function previousBlock(r) {
+      const pv = r.previous_values;
+      if (!pv || typeof pv !== "object" || !Object.keys(pv).length) return null;
+      const entries = Array.isArray(pv) ? pv.map((x, i) => [String(i + 1), x]) : Object.entries(pv);
+      return el("details", { class: "rd-details" }, el("summary", { text: "↺ Önceki değerler / fark" }),
+        el("div", { class: "rd-dl" }, entries.map(([k, v]) => el("div", null, el("strong", { text: k + ": " }), asText(v) || "—"))));
+    }
+    function recordCard(r) {
+      const p = prioOf(r);
+      const pm = PRIO_META[p];
+      const legal = typeof r.legal_status === "string" ? r.legal_status : null;
+      const effect = r.candidate_effect || r.why;
+      const unknown = [];
+      const facts = [];
+      // İlk atama uygunluğu
+      if (r.first_appointment_eligible === true) facts.push(el("span", { class: "badge b-green", text: "✓ İlk atama adayı başvurabilir" }));
+      else if (r.first_appointment_eligible === false) facts.push(el("span", { class: "badge b-red", text: "✕ İlk atama adayına uygun değil" }));
+      else if ("first_appointment_eligible" in r) unknown.push(unknownChip("İlk atama uygunluğu"));
+      // Ebe payı
+      if (r.midwife_share === "known") facts.push(el("span", { class: "badge b-green", text: "Ebe kontenjanı: " + (has(r.midwife_positions) ? asText(r.midwife_positions) : "açıklandı (sayı kayıtta yok)") }));
+      else if (r.midwife_share === "none") facts.push(el("span", { class: "badge b-gray", text: "Bu ilanda ebe kadrosu yok" }));
+      else if (r.midwife_share === "unknown") unknown.push(el("span", { class: "badge b-yellow", title: "Genel alım duyurusunda ebe payı ayrıca açıklanmadı", text: "❔ Ebe payı açıklanmadı — genel alımın ne kadarının ebe olduğu bilinmiyor" }));
+      if ("legal_status" in r && (!legal || legal === "unknown")) unknown.push(unknownChip("Hukukî durum"));
+      const keyDates = DATE_FIELDS.filter(([k]) => ["published_at", "event_date", "effective_date", "repealed_at", "target_date"].includes(k) && has(r[k]))
+        .map(([k, lab]) => lab + ": " + fmtDate(r[k]));
+      if (!keyDates.length && has(r.event_date) === false && !has(r.published_at)) unknown.push(unknownChip("Tarih", "Belgede yayım/olay tarihi bulunamadı"));
+      const v2 = DATE_FIELDS.some(([k]) => k in r);
+      const aw = r.action_window && typeof r.action_window === "object" ? r.action_window : null;
+      let awNode = null;
+      if (aw && (has(aw.start) || has(aw.end))) {
+        const left = dayDiff(aw.end);
+        const state = left === null ? "" : (left < 0 ? " — süre doldu" : (left === 0 ? " — BUGÜN son gün" : ` — ${left} gün kaldı`));
+        awNode = el("div", { class: left !== null && left >= 0 && left <= 7 ? "danger-box" : "warn-box", style: "font-size:0.78rem;" },
+          el("strong", { text: "⏳ İşlem/başvuru penceresi: " }), (fmtDate(aw.start) || "başlangıç belirtilmemiş") + " → " + (fmtDate(aw.end) || "bitiş belirtilmemiş") + state);
+      }
+      const links = [govLink(r.source_url, "Resmî kaynak ↗"), r.pdf_url ? govLink(r.pdf_url, "📄 Resmî PDF ↗", "btn btn-sm active") : null];
+      if (Array.isArray(r.urls)) r.urls.filter(u => u !== r.source_url && u !== r.pdf_url).slice(0, 4).forEach((u, i) => links.push(govLink(u, `Ek bağlantı ${i + 1} ↗`)));
+      const hospNames = Array.isArray(r.hospital_ids) && futureHosp && Array.isArray(futureHosp.hospitals)
+        ? r.hospital_ids.map(id => futureHosp.hospitals.find(h => h && h.id === id)).filter(Boolean) : [];
+      return el("article", { class: "feed-card" + (p === "P0" ? " p0-card" : ""), "data-priority": p || "legacy" },
+        el("div", { class: "rd-badges" },
+          pm ? el("span", { class: "badge " + pm.cls, text: pm.label }) : el("span", { class: "badge b-gray", title: "Eski şema kaydı; çekirdek yeniden işleyene kadar öncelik doğrulanmadı", text: "Öncelik belirtilmemiş (eski şema)" }),
+          has(recCat(r)) ? el("span", { class: "badge b-blue", text: asText(recCat(r)) }) : null,
+          has(r.document_type) ? el("span", { class: "badge b-purple", text: asText(r.document_type) }) : null,
+          legal && legal !== "unknown" ? el("span", { class: "badge " + (legal === "repealed" ? "b-red" : "b-teal"), text: LEGAL_LABEL[legal] || legal }) : null,
+          has(r.certainty) ? el("span", { class: "badge b-gray", text: asText(r.certainty) }) : null,
+          r.verified === false ? el("span", { class: "badge b-red", text: "Doğrulanmadı" }) : null),
+        el("h4", { class: "rd-title", text: asText(r.title) || "Başlıksız kayıt" }),
+        el("div", { class: "rd-meta", text: [asText(r.publisher || r.who) || "Yayımlayan belirtilmemiş", keyDates.join(" • ")].filter(Boolean).join(" — ") }),
+        has(r.summary) && r.summary !== r.title ? el("div", { class: "rd-summary", text: asText(r.summary) }) : null,
+        el("div", { class: "rd-impact" },
+          el("div", null, el("strong", { text: "💡 Ebe adayına etkisi: " }), asText(effect) || el("em", { text: "Belirtilmemiş" })),
+          el("div", null, el("strong", { text: "⚡ Yapmanız gereken: " }), asText(r.action) || el("em", { text: "Belirtilmemiş" })),
+          has(r.change) ? el("div", null, el("strong", { text: "🔄 Ne değişti: " }), asText(r.change)) : null,
+          has(r.reason) ? el("div", { class: "rd-reason" }, el("strong", { text: "Sınıflandırma gerekçesi: " }), asText(r.reason)) : null),
+        awNode,
+        (facts.length || unknown.length) ? el("div", { class: "rd-badges" }, facts, unknown) : null,
+        hospNames.length ? el("div", { class: "rd-badges" }, el("span", { class: "g-label", text: "Bağlı hastane:" }),
+          hospNames.map(h => el("button", { class: "btn btn-sm", type: "button", onclick: () => openHospital(h), text: "🏗️ " + (asText(h.name) || h.id) }))) : null,
+        v2 ? el("details", { class: "rd-details" }, el("summary", { text: "📅 Tüm tarihler (8 alan)" }),
+          el("div", { class: "rd-dl" }, DATE_FIELDS.map(([k, lab]) => el("div", null, el("strong", { text: lab + ": " }), fmtDate(r[k]) || el("span", { class: "muted", text: "Belirtilmemiş" }))))) : null,
+        evidenceBlock(r.evidence, r.missing_evidence_reason),
+        previousBlock(r),
+        el("div", { class: "rd-foot" }, el("div", { class: "rd-badges" }, links),
+          el("span", { class: "muted", text: (has(r.last_checked_at) ? "Son kontrol: " + fmtDate(r.last_checked_at) : (has(r.verified_at) ? "Doğrulama: " + fmtDate(r.verified_at) : "")) }))
+      );
+    }
+
+    // ---------- Radar sekmesi ----------
+    function kpi(label, value, sub, color) {
+      return el("div", { class: "kpi" }, el("div", { class: "kl", text: label }), el("div", { class: "kv", style: `font-size:1.25rem;color:${color || "var(--text)"};`, text: value }), el("div", { class: "ks", text: sub }));
+    }
+    function viewBtn(key, label) {
+      return el("button", { class: "btn" + (radarView === key ? " rose-active" : ""), type: "button", "aria-pressed": radarView === key ? "true" : "false", onclick: () => { radarView = key; radarCat = "ALL"; renderRadarTab(); }, text: label });
+    }
     function renderRadarTab() {
       const custom = document.getElementById("bottom-custom-area");
       const wrap = document.getElementById("bottom-table-wrap");
-      wrap.innerHTML = "";
-      if (!radarFeed) {
-        custom.innerHTML = `<div class="radar-wrap"><div class="warn-box">📡 EbeRadar Resmî Bilgi Merkezi verileri canlı sitede (<code>https://mehmetgulenc.github.io/ebe-tercih-haritasi/</code>) otomatik yüklenir.</div></div>`;
-        return;
-      }
+      wrap.replaceChildren();
+      if (!radarLoaded) { custom.replaceChildren(el("div", { class: "radar-wrap" }, el("div", { class: "warn-box", text: "📡 Resmî bilgi verileri yükleniyor…" }))); return; }
       const q = norm(document.getElementById("global-search").value);
-      const allItems = radarFeed.items || [];
-      const items = allItems.filter(it => {
-        if (radarCat !== "ALL" && it.cat !== radarCat) return false;
-        if (q && !norm((it.title||"") + " " + (it.who||"") + " " + (it.summary||"") + " " + (it.cat||"")).includes(q)) return false;
-        return true;
-      });
-      const sources = radarStatus?.sources || [];
-      const okSources = sources.filter(s => s.ok).length;
-      const srcHtml = sources.map(s =>
-        `<span class="badge ${s.ok ? "b-green" : "b-red"}" title="${s.error || ('Taranan: ' + s.scanned + ' • Kabul: ' + s.accepted + ' • Reddedilen: ' + s.rejected)}">${s.ok ? "●" : "✕"} ${s.name}</span>`
-      ).join("");
+      const live = liveRecords(), legacyN = legacyCount(), lib = libraryRecords();
+      const srcs = sourceList(), okSrc = srcs.filter(s => !sourceHasError(s)).length;
+      const p0 = live.filter(r => prioOf(r) === "P0").length;
+      const upd = (radarFeed && radarFeed.updated_at) || (radarStatus && radarStatus.updated_at);
 
-      const cats = [
-        "ALL",
-        "Kesinleşmiş Atamalar",
-        "Resmî İstihdam Açıklamaları",
-        "Sağlık Yatırımları",
-        "Mevzuat ve Politikalar",
-        "Resmî Belge Kütüphanesi"
-      ];
+      const root = el("div", { class: "radar-wrap" },
+        el("div", { class: "radar-kpis" },
+          kpi("Canlı akış (P0/P1)", String(live.length), p0 ? `${p0} acil (P0) kayıt` : "Acil kayıt yok", "var(--red)"),
+          kpi("Bilgi kütüphanesi (P2)", String(lib.length), "Arşivlenmiş resmî belge", "var(--brand)"),
+          kpi("Çalışan resmî kaynak", srcs.length ? `${okSrc} / ${srcs.length}` : "—", srcs.length && okSrc < srcs.length ? "Hatalı kaynak var!" : "ÖSYM, YHGM, Bakanlık birimleri", okSrc < srcs.length ? "var(--red)" : "var(--green)"),
+          kpi("Son otomatik tarama", fmtDate(upd) || "Bilinmiyor", "30 dakikada bir resmî tarama")),
+        coverageAlerts(),
+        legacyN ? el("div", { class: "warn-box", role: "status" }, el("strong", { text: "⚠ Eski veri şeması: " }),
+          `${legacyN} kayıt öncelik (P0–P3) sınıflandırması olmadan yayımlanmış (v1). Bu kayıtlar doğrulanmadığı için gizlendi; çekirdek tarayıcı yeniden işleyince akış ve kütüphanede görünecek.`) : null,
+        el("div", { class: "group", role: "group", "aria-label": "EbeRadar görünümü" },
+          viewBtn("live", `🔔 Canlı Akış (${live.length})`),
+          viewBtn("library", `📚 Bilgi Kütüphanesi (${lib.length})`),
+          viewBtn("coverage", `🛰️ Kaynak Kapsama (${okSrc}/${srcs.length})`),
+          el("button", { class: "btn", type: "button", onclick: () => document.querySelector('[data-tab="hospitals"]').click(), text: "🏗️ Yatırım Zaman Çizelgesi →" }))
+      );
 
-      const brk = radarFeed.rejection_breakdown || {};
-      const brkTxt = Object.entries(brk).map(([k,v]) => `${k}: ${v}`).join(" • ");
+      if (radarView === "coverage") { root.append(renderCoverage()); custom.replaceChildren(root); return; }
 
-      custom.innerHTML = `
-        <div class="radar-wrap">
-          <!-- Header KPI Strip (EbeRadar | Resmî Bilgi Merkezi) -->
-          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;">
-            <div class="kpi" style="border-color:#86efac;background:#f0fdf4;">
-              <div class="kl">Doğrulanmış Resmî Bilgi</div>
-              <div class="kv" style="font-size:1.35rem;color:var(--green);">${radarFeed.verified_count}</div>
-              <div class="ks">Yalnızca .gov.tr &amp; resmî arşiv</div>
-            </div>
-            <div class="kpi" style="border-color:#fca5a5;background:#fef2f2;" title="${brkTxt}">
-              <div class="kl">Reddedilen Gürültü / İlgisiz</div>
-              <div class="kv" style="font-size:1.35rem;color:var(--red);">${radarFeed.rejected_total || 0}</div>
-              <div class="ks">Clickbait, işçi, tayin, DHY, mükerrer</div>
-            </div>
-            <div class="kpi">
-              <div class="kl">Aktif Resmî Kaynak</div>
-              <div class="kv" style="font-size:1.35rem;color:var(--brand);">${okSources} / ${sources.length}</div>
-              <div class="ks">ÖSYM, YHGM, SYGM, KHGM, HSGM, SBB</div>
-            </div>
-            <div class="kpi">
-              <div class="kl">Son Otomatik Doğrulama</div>
-              <div class="kv" style="font-size:0.95rem;">${(radarFeed.updated_at || "").replace("T"," ").replace("Z"," UTC")}</div>
-              <div class="ks">30 dk'da bir resmî tarama</div>
-            </div>
-          </div>
-
-          <div class="radar-top">
-            <div style="width:100%;">
-              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
-                <strong style="font-size:0.88rem;">🏛️ EbeRadar | Resmî Bilgi Merkezi — Kaynak Doğrulama Durumu</strong>
-                <span style="font-size:0.75rem;color:var(--muted);">Tıklanma/SEO siteleri kapalıdır. Yeni bilgi yoksa akış boş kalır, sahte bildirim gitmez.</span>
-              </div>
-              <div class="src-pills">${srcHtml}</div>
-            </div>
-          </div>
-
-          <div class="group">
-            ${cats.map(c => {
-              const cnt = c === "ALL" ? allItems.length : allItems.filter(x => x.cat === c).length;
-              return `<button class="btn ${radarCat===c?'active':''}" onclick="radarCat='${c}';renderRadarTab()">${c==="ALL"?"Tümü":c} (${cnt})</button>`;
-            }).join("")}
-          </div>
-
-          <div class="feed-grid">
-            ${items.map(it => {
-              const cCls = it.cat==="Kesinleşmiş Atamalar" ? "b-green" : (it.cat==="Resmî İstihdam Açıklamaları" ? "b-purple" : (it.cat==="Sağlık Yatırımları" ? "b-teal" : "b-blue"));
-              const certCls = (it.certainty||"").includes("Kesinleşmiş") ? "b-green" : "b-yellow";
-              return `
-                <div class="feed-card">
-                  <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
-                    <span class="badge ${cCls}">${it.cat}</span>
-                    <span class="badge ${certCls}">${it.certainty}</span>
-                  </div>
-                  <div style="font-size:0.94rem;font-weight:800;color:var(--text);line-height:1.35;">${it.title}</div>
-                  <div style="font-size:0.81rem;color:var(--text-2);">${it.summary}</div>
-                  <div style="font-size:0.77rem;color:var(--text-2);background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:7px 9px;display:flex;flex-direction:column;gap:3px;">
-                    <div><strong>🏛️ Kim açıkladı:</strong> ${it.who} (${it.event_date})</div>
-                    <div><strong>🔄 Ne değişti:</strong> ${it.change}</div>
-                    <div><strong>💡 Ebe adayını neden ilgilendiriyor:</strong> ${it.why}</div>
-                    <div><strong>⚡ İşlem gerekli mi:</strong> ${it.action}</div>
-                  </div>
-                  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px;border-top:1px solid var(--border);font-size:0.75rem;">
-                    <div style="display:flex;gap:6px;flex-wrap:wrap;">
-                      <a class="btn btn-sm" href="${it.source_url}" target="_blank" rel="noopener noreferrer">Resmî Kaynak ↗</a>
-                      ${it.pdf_url ? `<a class="btn btn-sm active" href="${it.pdf_url}" target="_blank" rel="noopener noreferrer">📄 Resmî PDF ↗</a>` : ''}
-                    </div>
-                    <span style="color:var(--muted);">Doğrulama: ${it.verified_at}</span>
-                  </div>
-                </div>
-              `;
-            }).join("") || '<div style="padding:18px;color:var(--muted);">Bu kategoride doğrulanmış resmî kayıt bulunmuyor.</div>'}
-          </div>
-        </div>
-      `;
+      const base = radarView === "library" ? lib : live;
+      const cats = ["ALL"].concat([...new Set(base.map(r => asText(recCat(r))).filter(Boolean))]);
+      if (radarCat !== "ALL" && !cats.includes(radarCat)) radarCat = "ALL";
+      if (cats.length > 2) root.append(el("div", { class: "group", role: "group", "aria-label": "Kategori" }, cats.map(c => {
+        const cnt = c === "ALL" ? base.length : base.filter(r => asText(recCat(r)) === c).length;
+        return el("button", { class: "btn btn-sm" + (radarCat === c ? " active" : ""), type: "button", onclick: () => { radarCat = c; renderRadarTab(); }, text: `${c === "ALL" ? "Tümü" : c} (${cnt})` });
+      })));
+      const filt = list => list.filter(r => (radarCat === "ALL" || asText(recCat(r)) === radarCat) && (!q || norm(recSearchText(r)).includes(q)));
+      const items = filt(base);
+      root.append(el("div", { class: "rd-note", text: radarView === "library"
+        ? "P2: Doğrudan işlem gerektirmeyen ama referans olarak saklanan resmî belgeler (yürürlükteki/kalkmış mevzuat, eski kılavuzlar, plan belgeleri). İlgisiz/geçersiz (P3) kayıtlar gösterilmez."
+        : "P0/P1: Ebe adayını doğrudan ilgilendiren yeni resmî gelişmeler. Yeni bilgi yoksa akış boş kalır; sahte bildirim gönderilmez." }));
+      const grid = el("div", { class: "feed-grid" }, items.map(recordCard));
+      if (!items.length) grid.append(el("div", { class: "rd-empty", text: q ? "Aramanızla eşleşen kayıt yok." : (radarView === "library" ? "Kütüphanede kayıt yok." : (srcs.some(sourceHasError) || radarLoadErr.feed ? "Gösterilecek doğrulanmış kayıt yok — ancak bazı kaynaklar okunamadığı için bu kesin ‘yeni bilgi yok’ anlamına gelmez." : "Şu an doğrulanmış yeni P0/P1 resmî gelişme yok.")) }));
+      root.append(grid);
+      custom.replaceChildren(root);
     }
 
+    // ---------- Yatırım zaman çizelgesi ----------
+    function claimValueText(key, c) {
+      if (!c || typeof c !== "object" || !has(c.value)) return null;
+      if (key === "target_date" || key === "actual_service_start") return fmtDate(c.value, c.precision);
+      if (typeof c.value === "number") return c.value.toLocaleString("tr-TR") + (key === "beds" ? " yatak" : "");
+      const t = asText(c.value);
+      return c.precision === "not_later_than" ? "En geç " + t : t;
+    }
+    function claimRow(key, label, c) {
+      c = c && typeof c === "object" ? c : {};
+      const val = claimValueText(key, c);
+      const q = c.qualifier ? (QUALIFIER_LABEL[c.qualifier] || asText(c.qualifier)) : null;
+      const extras = [];
+      const ev = [].concat(Array.isArray(c.evidence) ? c.evidence : []);
+      if (Array.isArray(c.corroboration) && c.corroboration.length) extras.push(evidenceBlock(c.corroboration, null, "Destekleyici ikincil kanıt"));
+      if (Array.isArray(c.approximate_mentions) && c.approximate_mentions.length) extras.push(evidenceBlock(c.approximate_mentions.map(m => Object.assign({ value: m.value, approximate: m.approximate }, m.evidence || {})), null, "Yaklaşık/yuvarlak anılan değerler"));
+      if (Array.isArray(c.conflicts) && c.conflicts.length) extras.push(el("div", { class: "warn-box", style: "font-size:0.76rem;" },
+        el("strong", { text: `⚠ Çelişen resmî değerler (${c.conflicts.length}) — kesin sayı gösterilmiyor: ` }),
+        c.conflicts.map(x => asText(x.value)).filter(Boolean).join(" / ")), evidenceBlock(c.conflicts.map(x => Object.assign({ value: x.value }, x.evidence || {})), null, "Çelişen değerlerin kanıtı"));
+      if (Array.isArray(c.history) && c.history.length) extras.push(evidenceBlock(c.history.map(x => Object.assign({ value: key === "target_date" ? fmtDate(x.value, x.precision) : x.value }, x.evidence || {})), null, "↺ Önceki hedef/değerler"));
+      return el("div", { class: "claim-row" },
+        el("div", { class: "claim-head" }, el("strong", { text: label + ": " }),
+          val ? el("span", { text: val }) : el("span", { class: "badge b-gray", text: "Belgelenmedi" }),
+          q ? el("span", { class: "badge b-purple", text: q }) : null,
+          c.precision === "not_later_than" ? el("span", { class: "badge b-yellow", title: "Kesin başlangıç günü belgelenmedi", text: "kesin gün değil" }) : null),
+        has(c.note) ? el("div", { class: "claim-note", text: asText(c.note) }) : null,
+        val || ev.length ? evidenceBlock(ev, null, "Kanıt") : null,
+        extras);
+    }
+    function hospYearOf(h) {
+      if (typeof h.year === "number" || /^\d{4}$/.test(String(h.year || ""))) return String(h.year);
+      const t = h.claims && h.claims.target_date && h.claims.target_date.value;
+      const m = String(t || "").match(/^(\d{4})/);
+      return m ? m[1] : "Bilinmiyor";
+    }
+    function timelineList(h) {
+      // Sıra, hassasiyeti (yıl/yarıyıl → dönem sonu) bilen üretici modülden geldiği gibi korunur.
+      const tl = (Array.isArray(h.timeline) ? h.timeline : []).filter(t => t && typeof t === "object");
+      if (!tl.length) return el("div", { class: "claim-note", text: "Zaman çizelgesi olayı yok." });
+      return el("ol", { class: "tl-list" }, tl.map(t => el("li", { class: t.id && t.id === h.status_basis ? "tl-basis" : null },
+        el("div", { class: "rd-badges" },
+          el("strong", { text: fmtDate(t.date, t.date_precision) || "Tarih belgelenmedi" }),
+          el("span", { class: "badge " + (KIND_CLS[t.kind] || "b-gray"), text: KIND_LABEL[t.kind] || asText(t.kind) || "Olay" }),
+          t.id && t.id === h.status_basis ? el("span", { class: "badge b-green", text: "Güncel statünün dayanağı" }) : null),
+        el("div", { text: asText(t.text || t.event) || "" }),
+        t.evidence ? evidenceBlock([t.evidence].concat(Array.isArray(t.also_reported_by) ? t.also_reported_by : []), null, "Kanıt") : el("div", { class: "claim-note", text: "Kanıt yok." }))));
+    }
+    function openHospital(h) {
+      document.querySelector('[data-tab="hospitals"]').click();
+      const n = document.getElementById("hosp-" + h.id);
+      if (n) { n.scrollIntoView({ behavior: "smooth", block: "start" }); n.classList.add("flash"); setTimeout(() => n.classList.remove("flash"), 1600); }
+    }
+    function hospitalCard(h) {
+      const c = h.claims && typeof h.claims === "object" ? h.claims : null;
+      const loc = [asText(h.city) || "İl belgelenmedi", has(h.district) ? asText(h.district) + (h.district_verified === false ? " (ilçe doğrulanmadı)" : "") : "ilçe belgelenmedi"].join(" / ");
+      const cityOk = Number.isInteger(h.pid) && typeof selectCity === "function";
+      return el("article", { class: "feed-card", id: "hosp-" + String(h.id || "").replace(/[^a-z0-9_-]/gi, "") },
+        el("div", { class: "rd-badges", style: "justify-content:space-between;" },
+          el("strong", { class: "rd-title", text: asText(h.name) || "Adsız proje" }),
+          el("span", { class: "badge " + (STATUS_CLS[h.status] || "b-gray"), title: "Statü yalnız fiilî olaylardan türetilir; tören statü üretmez", text: asText(h.status_label) || asText(h.status) || "Statü bilinmiyor" })),
+        el("div", { class: "rd-meta", text: loc + (has(h.type) ? " • " + asText(h.type) : "") }),
+        c ? el("div", { class: "claim-group" }, el("div", { class: "g-label", text: "Klinik kapasite ve hizmet" }),
+          claimRow("beds", "Yatak", c.beds), claimRow("maternity", "Kadın doğum", c.maternity), claimRow("progress", "Fiziki ilerleme", c.progress),
+          claimRow("target_date", "Güncel resmî hedef", c.target_date), claimRow("actual_service_start", "Fiilî hizmet başlangıcı", c.actual_service_start)) : el("div", { class: "warn-box", text: "Bu kayıt eski şemada; belge kanıtları yok." }),
+        c ? el("div", { class: "claim-group staff" }, el("div", { class: "g-label", text: "Personel ve ebe kontenjanı (klinik hizmetten ayrı)" }),
+          claimRow("staff_need", "Personel ihtiyacı", c.staff_need), claimRow("midwife_quota", "Ebe kontenjanı", c.midwife_quota),
+          el("div", { class: "claim-note", text: "Hastanenin açılması ebe kontenjanı anlamına gelmez; kontenjan yalnız ÖSYM/YHGM yerleştirme kılavuzunda açıklanırsa gösterilir." })) : null,
+        Array.isArray(h.conflicts) && h.conflicts.length ? el("div", { class: "warn-box", style: "font-size:0.76rem;", text: "⚠ Çözülmemiş çelişki: " + h.conflicts.map(asText).join(" • ") }) : null,
+        el("details", { class: "rd-details", open: true }, el("summary", { text: "🗓️ Proje zaman çizelgesi (plan, tören ve hizmet ayrı)" }), timelineList(h)),
+        Array.isArray(h.audit) && h.audit.length ? el("details", { class: "rd-details" }, el("summary", { text: `Denetim notları (${h.audit.length})` }),
+          h.audit.map(a => el("div", { class: "claim-note", text: [fmtDate(a.checked_at), asText(a.target), asText(a.result)].filter(Boolean).join(" — ") }))) : null,
+        el("div", { class: "rd-foot" },
+          cityOk ? el("button", { class: "btn btn-sm", type: "button", onclick: () => { selectCity(h.pid); window.scrollTo({ top: 0, behavior: "smooth" }); }, text: "🗺️ Haritada ili göster" }) : null,
+          el("span", { class: "muted", text: has(h.last_verified) ? "Son doğrulama: " + fmtDate(h.last_verified) : "" })));
+    }
     function renderHospitalsTab() {
       const custom = document.getElementById("bottom-custom-area");
       const wrap = document.getElementById("bottom-table-wrap");
-      wrap.innerHTML = "";
-      if (!futureHosp) {
-        custom.innerHTML = `<div class="radar-wrap"><div class="warn-box">🏗️ Gelecek hastaneler verisi yükleniyor...</div></div>`;
+      wrap.replaceChildren();
+      if (!radarLoaded) { custom.replaceChildren(el("div", { class: "radar-wrap" }, el("div", { class: "warn-box", text: "🏗️ Yatırım verisi yükleniyor…" }))); return; }
+      if (!futureHosp || !Array.isArray(futureHosp.hospitals)) {
+        custom.replaceChildren(el("div", { class: "radar-wrap" }, el("div", { class: "danger-box", role: "alert", text: "✕ future_hospitals.json okunamadı" + (radarLoadErr.hosp ? " (" + radarLoadErr.hosp + ")" : "") + "; yatırım zaman çizelgesi gösterilemiyor." })));
         return;
       }
+      const all = futureHosp.hospitals.filter(h => h && typeof h === "object");
       const q = norm(document.getElementById("global-search").value);
-      const list = futureHosp.hospitals.filter(h => {
-        if (hospYear !== "ALL" && String(h.year) !== hospYear) return false;
-        if (q && !norm(h.name + " " + h.city + " " + (h.district||"") + " " + h.status).includes(q)) return false;
-        return true;
-      });
-      custom.innerHTML = `
-        <div class="radar-wrap">
-          <div class="warn-box"><strong>⚠️ Resmî Bilgi Ayrımı:</strong> ${futureHosp.note} <strong>(${futureHosp.summary})</strong></div>
-          <div class="group">
-            <span class="g-label">Hedef Açılış Yılı:</span>
-            <button class="btn ${hospYear==="ALL"?"active":""}" onclick="hospYear='ALL';renderHospitalsTab()">Tümü (${futureHosp.hospitals.length})</button>
-            <button class="btn ${hospYear==="2026"?"active":""}" onclick="hospYear='2026';renderHospitalsTab()">2026 (Hizmete Alınan / Tamamlanan)</button>
-            <button class="btn ${hospYear==="2027"?"active":""}" onclick="hospYear='2027';renderHospitalsTab()">2027 Hedefli</button>
-          </div>
-          <div class="feed-grid">
-            ${list.map(h => `
-              <div class="feed-card" style="cursor:pointer;" onclick="selectCity(${h.pid});window.scrollTo({top:0,behavior:'smooth'});">
-                <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
-                  <strong>${h.name} <span style="color:var(--muted);font-weight:600;">(${h.city}${h.district?" / "+h.district:""})</span></strong>
-                  <span class="badge b-blue">${h.beds.toLocaleString("tr-TR")} Yatak</span>
-                </div>
-                <div style="display:flex;gap:5px;flex-wrap:wrap;">
-                  <span class="badge b-teal">${h.status}</span>
-                  <span class="badge b-gray">${h.verify}</span>
-                </div>
-                <div style="font-size:0.78rem;color:var(--text-2);display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;background:var(--surface-2);padding:8px 10px;border-radius:8px;border:1px solid var(--border);">
-                  <div><strong>Kadın Doğum:</strong> ${h.maternity}</div>
-                  <div><strong>İlerleme:</strong> ${h.progress || "—"}</div>
-                  <div><strong>İlk Hedef:</strong> ${h.first_announced_date || "—"}</div>
-                  <div><strong>Güncel Hedef:</strong> ${h.latest_target_date || h.year}</div>
-                  <div><strong>Fiilî Açılış:</strong> ${h.actual_open_date || "—"}</div>
-                  <div><strong>Ebe Kontenjanı:</strong> <span style="color:var(--yellow);font-weight:700;">${h.announced_midwife_quota || "Bilinmiyor"}</span></div>
-                </div>
-                <div style="font-size:0.75rem;color:var(--muted);">
-                  <strong>Proje Zaman Çizelgesi:</strong>
-                  ${(h.timeline || []).map(t => `<div style="margin-top:2px;">• <strong>${t.date}:</strong> ${t.event}</div>`).join("")}
-                </div>
-                <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.73rem;color:var(--muted);border-top:1px solid var(--border);padding-top:5px;">
-                  <a href="${h.source_url}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" style="color:var(--brand);font-weight:600;">Resmî Kaynak (SYGM) ↗</a>
-                  <span>Son doğrulama: ${h.last_verified}</span>
-                </div>
-              </div>
-            `).join("")}
-          </div>
-        </div>
-      `;
+      const years = [...new Set(all.map(hospYearOf))].sort();
+      if (hospYear !== "ALL" && !years.includes(hospYear)) hospYear = "ALL";
+      const list = all.filter(h => (hospYear === "ALL" || hospYearOf(h) === hospYear) &&
+        (!q || norm([h.name, h.city, h.district, h.status_label, (h.aliases || []).join(" ")].map(x => asText(x) || "").join(" ")).includes(q)));
+      const cand = Array.isArray(futureHosp.candidate_projects) ? futureHosp.candidate_projects.filter(x => x && typeof x === "object") : [];
+      const root = el("div", { class: "radar-wrap" },
+        el("div", { class: "warn-box" }, el("strong", { text: "⚠️ Resmî bilgi ayrımı: " }), asText(futureHosp.note) || ""),
+        has(futureHosp.summary) ? el("div", { class: "info-box" }, el("p", { text: asText(futureHosp.summary) }), evidenceBlock(futureHosp.summary_evidence, null, "Özet kanıtı")) : null,
+        el("div", { class: "group", role: "group", "aria-label": "Hedef yılı" }, el("span", { class: "g-label", text: "Hedef / hizmet yılı:" }),
+          ["ALL"].concat(years).map(y => el("button", { class: "btn btn-sm" + (hospYear === y ? " active" : ""), type: "button", onclick: () => { hospYear = y; renderHospitalsTab(); },
+            text: (y === "ALL" ? "Tümü" : y) + " (" + (y === "ALL" ? all.length : all.filter(h => hospYearOf(h) === y).length) + ")" }))),
+        el("div", { class: "feed-grid" }, list.length ? list.map(hospitalCard) : el("div", { class: "rd-empty", text: "Filtreyle eşleşen proje yok." })),
+        cand.length ? el("details", { class: "rd-details" }, el("summary", { text: `Kayıt dışı aday projeler (${cand.length})` }),
+          cand.map(x => el("div", { class: "ev-item" }, el("strong", { text: asText(x.name) || "Adsız" }), " — ", fmtDate(x.target_date) || "hedef belgelenmedi", has(x.note) ? el("div", { class: "claim-note", text: asText(x.note) }) : null, evidenceBlock(x.evidence ? [x.evidence] : [], null, "Kanıt")))) : null
+      );
+      custom.replaceChildren(root);
     }
 
     document.getElementById("jump-radar").onclick = () => {
