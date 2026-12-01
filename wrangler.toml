@@ -1,0 +1,14 @@
+name = "ebe-ai"
+main = "workers/ebe-ai.js"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Deploy sonrası şu komutu çalıştır:
+#   wrangler secret put ANTHROPIC_API_KEY
+#
+# Worker URL'in olacak:
+#   https://ebe-ai.<CLOUDFLARE_HESAP>.workers.dev
+# Bu URL'i index.html içindeki EBE_AI_URL const'una yaz.
+
+[observability]
+enabled = true
