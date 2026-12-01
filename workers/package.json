@@ -2,9 +2,6 @@
   "name": "ebe-ai-worker",
   "private": true,
   "type": "module",
-  "dependencies": {
-    "@anthropic-ai/sdk": "1.15.0"
-  },
   "devDependencies": {
     "wrangler": "4.170.0"
   }

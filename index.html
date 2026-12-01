@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lisans Ebe (78,52611 • 3.183. Sıra) — Tam Kapsamlı Tercih Karar Merkezi (ASM + Hastaneler)</title>
+  <title>EbeRadar — Tercih ve Atama</title>
   <style>
     :root {
       --bg: #f1f5f9; --surface: #ffffff; --surface-2: #f8fafc;
@@ -21,11 +21,6 @@
     body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; -webkit-font-smoothing: antialiased; }
     header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 12px 24px; position: sticky; top: 0; z-index: 50; box-shadow: 0 2px 8px rgba(15,23,42,0.04); }
     .header-inner { max-width: 1740px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
-    .brand h1 { font-size: 1.1rem; font-weight: 800; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .chip-blue { background: var(--brand); color: #fff; padding: 2px 9px; border-radius: 999px; font-size: 0.77rem; font-weight: 700; }
-    .chip-purple { background: var(--purple); color: #fff; padding: 2px 9px; border-radius: 999px; font-size: 0.77rem; font-weight: 700; }
-    .brand p { font-size: 0.77rem; color: var(--muted); margin-top: 2px; }
-    .header-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
     .input-text { background: var(--surface-2); border: 1px solid var(--border-strong); color: var(--text); padding: 7px 11px; border-radius: 8px; font-size: 0.83rem; width: 205px; outline: none; }
     .input-text:focus { border-color: var(--brand); background: #fff; }
     .btn { background: var(--surface); color: var(--text-2); border: 1px solid var(--border-strong); padding: 6px 10px; border-radius: 8px; font-size: 0.79rem; font-weight: 600; cursor: pointer; transition: all 0.14s ease; }
@@ -116,8 +111,6 @@
     .inst-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; font-size: 0.73rem; color: var(--muted); }
 
     /* Strategy, Scorer, Compare, Kilavuz */
-    .strat-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 16px; padding: 16px; }
-    @media (max-width: 1050px) { .strat-grid { grid-template-columns: 1fr; } }
     .sim-panel { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 15px; display: flex; flex-direction: column; gap: 11px; }
     .slider-row { display: flex; flex-direction: column; gap: 3px; }
     .slider-row label { font-size: 0.8rem; font-weight: 700; color: var(--text-2); display: flex; justify-content: space-between; }
@@ -128,12 +121,10 @@
     .danger-box { background: #fef2f2; border: 1px solid #fca5a5; border-radius: 10px; padding: 9px 12px; font-size: 0.8rem; color: #991b1b; }
     .ok-box { background: #f0fdf4; border: 1px solid #86efac; border-radius: 10px; padding: 9px 12px; font-size: 0.8rem; color: #166534; }
 
-    .builder-panel { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 15px; display: flex; flex-direction: column; gap: 11px; }
     .slot-list { max-height: 430px; overflow-y: auto; border: 1px solid var(--border); border-radius: 10px; }
     .slot-item { padding: 7px 10px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 0.8rem; }
     .slot-item:last-child { border-bottom: none; }
     .slot-num { width: 23px; height: 23px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.74rem; color: #fff; flex-shrink: 0; }
-    .zone-dream { background: #7c3aed; } .zone-target { background: #0284c7; } .zone-safe { background: #16a34a; }
 
     .scorer-bar { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; padding: 14px 16px; background: var(--surface-2); border-bottom: 1px solid var(--border); }
     @media (max-width: 1050px) { .scorer-bar { grid-template-columns: repeat(2, 1fr); } }
@@ -222,122 +213,280 @@
     .cov-tbl td { vertical-align: top; font-size: 0.76rem; }
     .cov-tbl { min-width: 680px; }
 
+
+    :root {
+      --bg: #f4f6fa; --surface-2: #f8fafc; --brand: #364da4; --brand-soft: #edf0ff;
+      --border: #e1e6ef; --border-strong: #cbd3e2; --text: #172342; --muted: #586783;
+      --shadow: 0 4px 16px rgba(27,42,83,.05);
+    }
+    [hidden] { display: none !important; }
+    :is(button, a, input, select, summary, textarea):focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
+    header { padding: 0 24px; }
+    .header-inner { max-width: 1540px; min-height: 66px; display: grid; grid-template-columns: auto 1fr auto; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 9px; color: var(--text); text-decoration: none; font-size: 1.17rem; font-weight: 800; letter-spacing: -.035em; }
+    .brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 10px; background: var(--brand); color: #fff; font-size: 1.25rem; }
+    .page-nav { display: flex; align-items: center; justify-content: center; gap: 5px; }
+    .page-nav a, .page-nav button { padding: 8px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--text-2); font: inherit; font-size: .87rem; font-weight: 650; text-decoration: none; cursor: pointer; white-space: nowrap; }
+    .page-nav :is(a,button):hover { background: var(--brand-soft); color: var(--brand); }
+    .profile-menu { position: relative; }
+    .profile-menu > summary, .tools-menu > summary { list-style: none; cursor: pointer; }
+    :is(.profile-menu,.tools-menu) > summary::-webkit-details-marker { display: none; }
+    .profile-menu > summary { border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; font-size: .78rem; color: var(--muted); white-space: nowrap; }
+    .profile-menu strong { color: var(--text); }
+    .profile-panel, .tools-panel { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 10px; box-shadow: 0 8px 24px rgba(27,42,83,.12); }
+    .profile-panel { position: absolute; z-index: 9; top: calc(100% + 8px); right: 0; min-width: 205px; display: grid; gap: 8px; }
+    .profile-panel label { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: .8rem; }
+    .profile-panel input { width: 100px; }
+    .container { max-width: 1588px; margin: 0 auto; padding-top: 26px; gap: 18px; }
+    .workspace-intro { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
+    .workspace-intro h1 { font-size: clamp(1.55rem, 3vw, 2.16rem); letter-spacing: -.04em; line-height: 1.15; }
+    .workspace-intro p { color: var(--muted); font-size: .91rem; margin-top: 6px; }
+    .search-form { width: min(100%, 410px); display: flex; align-items: stretch; gap: 6px; }
+    .search-form input { width: 100%; min-width: 0; min-height: 42px; background: #fff; font-size: .92rem; }
+    .search-form button { background: var(--brand); color: #fff; border-color: var(--brand); padding-inline: 15px; }
+    .search-form button:hover { background: #293f91; color: #fff; }
+    .workspace-grid { display: grid; grid-template-columns: minmax(0, 1fr) 350px; grid-template-areas: "discover choices" "results choices"; gap: 16px; align-items: start; }
+    .discovery { grid-area: discover; min-width: 0; }
+    .results { grid-area: results; min-width: 0; }
+    .decision-rail { grid-area: choices; min-width: 0; position: sticky; top: 82px; }
+    .decision-rail:has(#ai-panel[open]) { position: static; }
+    :is(#kesfet,#tercihlerim,#records) { scroll-margin-top: 82px; }
+    .explore-controls { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+    .explore-controls select { max-width: 100%; }
+    .explore-controls .explore-filters { width: 100%; }
+    .explore-filters > summary { width: fit-content; }
+    .explore-filters[open] > summary { margin-bottom: 8px; }
+    .explore-filters .toolbar { padding: 9px; border: 1px solid var(--border); border-radius: 10px; }
+    .explore-filters .toolbar-inner { gap: 8px 15px; justify-content: flex-start; }
+    .top-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 330px); gap: 12px; align-items: stretch; }
+    .map-card { display: flex; flex-direction: column; }
+    .map-card .card-head { align-items: center; background: #fff; min-height: 47px; }
+    .map-wrap { flex: 1; display: grid; align-content: center; min-height: 242px; padding: 6px; }
+    .legend { min-height: 45px; gap: 8px; }
+    .detail-panel { max-height: 440px; }
+    .detail-header { background: #fff; }
+    .detail-header .detail-actions { display: flex; gap: 4px; flex-wrap: wrap; justify-content: end; }
+    .detail-panel .kpi { min-width: 0; }
+    .detail-panel .kpi .kv { font-size: .87rem; }
+    .detail-extra > summary { color: var(--brand); font-size: .79rem; font-weight: 700; cursor: pointer; }
+    .detail-extra[open] { display: grid; gap: 8px; }
+    .detail-extra[open] > summary { margin-bottom: 6px; }
+    .tabs { background: #fff; justify-content: flex-start; gap: 6px; padding: 8px 10px; }
+    .tabs .btn { border-color: transparent; min-height: 34px; }
+    .tabs .btn[aria-pressed="true"] { color: var(--brand); background: var(--brand-soft); }
+    .tabs > #inst-filters { border-top: 1px solid var(--border); padding-top: 8px; width: 100%; }
+    .tabs > #inst-filters .btn { border-color: var(--border); }
+    .tools-menu { position: relative; }
+    .tools-panel { position: absolute; z-index: 10; right: 0; top: calc(100% + 4px); min-width: 190px; display: grid; gap: 2px; }
+    .tools-panel button { text-align: left; white-space: nowrap; }
+    .results .table-wrap { max-height: 480px; }
+    .compare-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr)); }
+    .decision-rail .card-head { background: #fff; padding: 14px; }
+    .choice-head h2 { font-size: 1.06rem; letter-spacing: -.02em; }
+    .choice-count { color: var(--brand); background: var(--brand-soft); padding: 4px 9px; border-radius: 999px; font-size: .78rem; font-weight: 700; }
+    .choice-empty { padding: 17px 14px; color: var(--muted); font-size: .88rem; }
+    .choice-empty p { margin-bottom: 11px; }
+    .choice-actions { display: flex; flex-wrap: wrap; gap: 6px; padding: 9px 14px; }
+    .choice-actions a, .choice-empty a { text-decoration: none; }
+    .decision-rail .slot-list { border: 0; border-radius: 0; max-height: 300px; }
+    .slot-item { padding: 10px 14px; border-bottom: 1px solid var(--border); align-items: start; }
+    .slot-body { display: flex; align-items: start; gap: 7px; min-width: 0; }
+    .slot-body div { min-width: 0; }
+    .slot-body p { overflow-wrap: anywhere; }
+    .slot-body small { color: var(--muted); }
+    .slot-num { background: var(--brand-soft); color: var(--brand); }
+    .slot-buttons { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 3px; flex: 0 0 59px; }
+    .slot-buttons .btn { padding: 2px 5px; }
+    .slot-buttons .btn:disabled { opacity: .4; cursor: default; }
+    .decision-rail .choice-audit { margin: 6px 14px 12px; font-size: .76rem; }
+    .decision-rail .choice-audit summary { cursor: pointer; color: var(--muted); }
+    .decision-rail .choice-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .record-note { padding: 8px 13px; border-bottom: 1px solid var(--border); color: var(--muted); font-size: .77rem; }
+    .sim-panel { margin: 14px; }
+    @media (max-width: 1250px) and (min-width: 901px) {
+      .workspace-grid { grid-template-columns: minmax(0, 1fr) 316px; }
+      .top-grid { grid-template-columns: 1fr; }
+      .detail-panel { max-height: 390px; }
+    }
+    @media (max-width: 900px) {
+      .workspace-grid { grid-template-columns: 1fr; grid-template-areas: "discover" "choices" "results"; }
+      .decision-rail { position: static; }
+      .top-grid { align-items: start; }
+    }
+    @media (max-width: 640px) {
+      header { padding: 0 12px; }
+      .header-inner { grid-template-columns: auto 1fr; min-height: 0; gap: 2px 10px; padding: 8px 0 4px; }
+      .profile-menu { justify-self: end; }
+      .page-nav { grid-column: 1 / -1; grid-row: 2; justify-content: flex-start; gap: 3px; }
+      .page-nav a, .page-nav button { font-size: .81rem; padding: 7px 9px; }
+      .brand { font-size: 1.08rem; }
+      .brand-mark { width: 26px; height: 26px; }
+      .container { padding: 17px 12px 28px; gap: 12px; }
+      .workspace-intro { display: grid; gap: 11px; }
+      .workspace-intro p { margin-top: 4px; }
+      .top-grid { grid-template-columns: 1fr; }
+      .map-wrap { min-height: 172px; }
+      .detail-panel { max-height: none; }
+      .detail-panel .detail-header, .detail-panel .detail-body { padding: 10px; }
+      .workspace-grid { gap: 12px; }
+      :is(#kesfet,#tercihlerim,#records) { scroll-margin-top: 94px; }
+      .tools-panel { right: 0; }
+    }
+    @media (max-width: 640px) {
+      .institutions-table, .institutions-table tbody { display: block; }
+      .institutions-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+      .institutions-table tbody tr[data-id] { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px 8px; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+      .institutions-table tbody tr[data-id] td { padding: 0; border: 0; min-width: 0; overflow-wrap: anywhere; }
+      .institutions-table td[data-label]::before { content: attr(data-label) " "; color: var(--muted); }
+      .institutions-table tbody tr[data-id] td:nth-child(3) { grid-column: 1 / -1; font-weight: 700; }
+      .institutions-table tbody tr[data-id] td:nth-child(4) { grid-column: 3; grid-row: 1; justify-self: end; }
+      .institutions-table tbody tr[data-id] td:nth-child(8) { grid-column: 1 / 3; align-self: center; }
+      .institutions-table tbody tr[data-id] td:nth-child(9) { grid-column: 3; justify-self: end; }
+      .institutions-table .btn { min-height: 33px; }
+    }
+    @media (max-width: 350px) { .tools-panel { right: auto; left: 0; } }
   </style>
 </head>
 <body>
   <header>
     <div class="header-inner">
-      <div class="brand">
-        <h1>
-          🩺 Lisans Ebe — Tam Kapsamlı Tercih Karar Merkezi (ASM + Hastaneler)
-          <span class="chip-blue" id="hdr-score">78,52611</span>
-          <span class="chip-purple" id="hdr-rank">3.183. Sıra</span>
-        </h1>
-        <p>3.298 Resmi ÖSYM Kaydı (1.705 1. Basamak + 1.578 Hastane) • Kişisel Skorlayıcı • Yan Yana Kıyas • Yeni Kılavuz Entegrasyonu</p>
-      </div>
-      <div class="header-controls">
-        <input type="text" id="global-search" class="input-text" placeholder="İl, ilçe veya hastane ara..." />
-        <button class="btn" id="jump-radar" style="border-color:#be123c;color:#be123c;font-weight:700;">🔔 EbeRadar (<span id="radar-cnt">...</span>)</button>
-        <button class="btn" id="open-news">📰 2026 &amp; 3+1 Kuralları</button>
-        <button class="btn" id="open-summary">📊 6 Dönem Trendi</button>
-        <button class="btn" id="open-conditions">🏥 ASM vs Hastane</button>
-      </div>
+      <a class="brand" href="#kesfet"><span class="brand-mark" aria-hidden="true">+</span>EbeRadar</a>
+      <nav class="page-nav" aria-label="Çalışma alanı">
+        <a href="#kesfet">Keşfet</a>
+        <a href="#tercihlerim">Tercih listem</a>
+        <button type="button" id="jump-radar">Gelişmeler <span id="radar-cnt"></span></button>
+      </nav>
+      <details class="profile-menu">
+        <summary>KPSS <strong id="hdr-score">78,52611</strong> <span aria-hidden="true">⌄</span></summary>
+        <div class="profile-panel">
+          <label>KPSS puanı <input type="number" id="score-input" class="num-input" value="78.52611" step="0.00001" min="60" max="95" /></label>
+          <label>Sıra <input type="number" id="rank-input" class="num-input" value="3183" step="1" min="1" max="50000" /></label>
+          <small id="hdr-rank">3.183. Sıra</small>
+        </div>
+      </details>
     </div>
   </header>
-
-  <div class="toolbar">
-    <div class="toolbar-inner">
-      <div class="group">
-        <span class="g-label">Kapsam:</span>
-        <button class="btn active" data-grp="ALL">Tümü (3.298)</button>
-        <button class="btn" data-grp="1">Sadece 1. Basamak</button>
-        <button class="btn" data-grp="2">Sadece Hastaneler</button>
-        <span class="g-label" style="margin-left:6px;">Harita:</span>
-        <button class="btn active" data-mode="fit">🎯 Puan Uyumu</button>
-        <button class="btn" data-mode="personal">🏆 Kişisel Skor</button>
-        <button class="btn" data-mode="forecast">🔮 Tahmin</button>
-        <button class="btn" data-mode="afford">💰 Maaş/Kira</button>
-        <button class="btn" data-mode="safety">🛡️ Güvenlik</button>
-        <button class="btn" data-mode="region">📍 Bölge</button>
+  <main class="container">
+    <section class="workspace-intro" id="kesfet" aria-labelledby="workspace-title">
+      <div>
+        <h1 id="workspace-title">Tercih çalışma alanı</h1>
+        <p>İl veya kurum seç, seçenekleri karşılaştır ve listeni oluştur.</p>
       </div>
-      <div class="group">
-        <select id="scenario-select" class="btn" style="padding:5px 8px;border-color:#c4b5fd;color:#6d28d9;font-weight:700;">
-          <option value="low">Dar (~900 Ebe)</option>
-          <option value="base" selected>Baz (~1.350 Ebe)</option>
-          <option value="high">Geniş (~2.200 Ebe)</option>
-        </select>
-        <label class="toggle-chk"><input type="checkbox" id="chk-hide-se" checked /> Köy S.Evini Gizle</label>
-        <select id="period-select" class="btn" style="padding:5px 8px;">
-          <option value="ALL">Son 6 Atama</option>
-          <option value="2025/5" selected>KPSS-2025/5</option>
-          <option value="2025/4">KPSS-2025/4</option>
-          <option value="2024/5">KPSS-2024/5</option>
-          <option value="2023/5">KPSS-2023/5</option>
-          <option value="2022/11">KPSS-2022/11</option>
-          <option value="2022/5">KPSS-2022/5</option>
-        </select>
-        <span class="g-label">Puan:</span>
-        <input type="number" id="score-input" class="num-input" value="78.52611" step="0.01" min="60" max="95" />
-        <span class="g-label">Sıra:</span>
-        <input type="number" id="rank-input" class="num-input" value="3183" step="10" min="1" max="50000" style="width:65px;color:#6d28d9;" />
-      </div>
-    </div>
-  </div>
-
-  <div class="container">
-    <div class="top-grid">
-      <div class="card">
-        <div class="card-head">
-          <h3 id="map-title">🗺️ Türkiye 81 İl Haritası</h3>
-          <span style="font-size:0.76rem;color:var(--muted);">İl seçin • Yakınlaştırma için +/- kullanın</span>
-        </div>
-        <div class="map-wrap">
-          <div class="zoom-controls">
-            <button class="zoom-btn" id="zoom-in">+</button>
-            <button class="zoom-btn" id="zoom-out">−</button>
-            <button class="zoom-btn" id="zoom-reset" style="font-size:0.74rem;">1:1</button>
+      <form class="search-form" id="search-form" role="search">
+        <input type="search" id="global-search" class="input-text" aria-label="İl, ilçe veya kurum ara" placeholder="İl, ilçe veya kurum ara" />
+        <button class="btn" type="submit">Ara</button>
+      </form>
+    </section>
+    <div class="workspace-grid">
+      <section class="discovery" aria-label="İlleri keşfet">
+        <div class="explore-controls">
+          <div class="group" aria-label="Kurum türü">
+            <button class="btn active" data-grp="ALL">Tümü</button>
+            <button class="btn" data-grp="1">Birinci basamak</button>
+            <button class="btn" data-grp="2">Hastaneler</button>
           </div>
-          <svg id="turkey-svg" viewBox="0 0 1200 560" xmlns="http://www.w3.org/2000/svg"></svg>
-        </div>
-        <div class="legend" id="map-legend"></div>
-      </div>
-
-      <div class="card detail-panel" id="detail-panel"></div>
-    </div>
-
-    <div class="card">
-      <div class="tabs">
-        <div class="group">
-          <button class="btn" data-tab="radar">📡 EbeRadar | Resmî Bilgi Merkezi</button>
-          <button class="btn" data-tab="hospitals">🏗️ Yatırım Zaman Çizelgesi (Hastaneler)</button>
-          <button class="btn green-active" data-tab="strategy">🛡️ Sıralama &amp; 30 Tercihim (<span id="slot-cnt">0</span>/30)</button>
-          <button class="btn" data-tab="scorer">🎛️ Kişisel Öncelik Skorlayıcı</button>
-          <button class="btn" data-tab="compare">⚖️ Yan Yana Kıyas (<span id="cmp-cnt">0</span>/3)</button>
-          <button class="btn" data-tab="kilavuz">📋 Yeni Kılavuz Yapıştır &amp; Analiz</button>
-          <button class="btn" data-tab="forecast">🔮 Yeni Alım Tahmini</button>
-          <button class="btn" data-tab="insts">🏛️ Tüm 3.298 Kurum</button>
-        </div>
-        <div class="group" id="inst-filters" style="display:none;">
-          <select id="inst-type-filter" class="btn" style="padding:5px 9px;">
-            <option value="ALL">Tüm Türler</option>
-            <option value="ASM">ASM</option>
-            <option value="İSM">İlçe Sağlık Md.</option>
-            <option value="TSM">TSM</option>
-            <option value="Şehir H.">Şehir Hastanesi</option>
-            <option value="EAH">Eğitim &amp; Araştırma H.</option>
-            <option value="İl/Merkez DH">İl/Merkez Devlet H.</option>
-            <option value="Devlet H.">Devlet Hastanesi</option>
-            <option value="İlçe DH">İlçe Devlet H.</option>
-            <option value="Entegre H.">Entegre Hastane</option>
+          <select id="period-select" aria-label="Atama dönemi" class="btn" style="padding:5px 8px;">
+            <option value="ALL">Son 6 Atama</option>
+            <option value="2025/5" selected>KPSS-2025/5</option>
+            <option value="2025/4">KPSS-2025/4</option>
+            <option value="2024/5">KPSS-2024/5</option>
+            <option value="2023/5">KPSS-2023/5</option>
+            <option value="2022/11">KPSS-2022/11</option>
+            <option value="2022/5">KPSS-2022/5</option>
           </select>
-          <label class="toggle-chk"><input type="checkbox" id="chk-inst-fit" /> Sadece Puanımla Gelenler</label>
-          <span id="inst-count-lbl" style="font-size:0.78rem;color:var(--muted);font-weight:600;"></span>
+          <details class="explore-filters">
+            <summary class="btn btn-sm">Harita ve diğer filtreler</summary>
+            <div class="toolbar">
+              <div class="toolbar-inner">
+                <div class="group" aria-label="Harita görünümü">
+                  <button class="btn active" data-mode="fit">🎯 Puan Uyumu</button>
+                  <button class="btn" data-mode="personal">🏆 Kişisel Skor</button>
+                  <button class="btn" data-mode="forecast">🔮 Tahmin</button>
+                  <button class="btn" data-mode="afford">💰 Maaş/Kira</button>
+                  <button class="btn" data-mode="safety">🛡️ Güvenlik</button>
+                  <button class="btn" data-mode="region">📍 Bölge</button>
+                </div>
+                <div class="group">
+                  <select id="scenario-select" aria-label="Tahmin senaryosu" class="btn" style="padding:5px 8px;border-color:#c4b5fd;color:#6d28d9;font-weight:700;">
+                    <option value="low">Dar (~900 Ebe)</option>
+                    <option value="base" selected>Baz (~1.350 Ebe)</option>
+                    <option value="high">Geniş (~2.200 Ebe)</option>
+                  </select>
+                  <label class="toggle-chk"><input type="checkbox" id="chk-hide-se" checked /> Köy sağlık evlerini gizle</label>
+                </div>
+              </div>
+            </div>
+          </details>
         </div>
-      </div>
-      <div id="bottom-custom-area"></div>
-      <div class="table-wrap" id="bottom-table-wrap"></div>
+        <div class="top-grid">
+          <div class="card map-card">
+            <div class="card-head">
+              <h3 id="map-title">Türkiye haritası</h3>
+            </div>
+            <div class="map-wrap">
+              <div class="zoom-controls">
+                <button class="zoom-btn" id="zoom-in" aria-label="Haritayı yakınlaştır">+</button>
+                <button class="zoom-btn" id="zoom-out" aria-label="Haritayı uzaklaştır">−</button>
+                <button class="zoom-btn" id="zoom-reset" aria-label="Haritayı sıfırla" style="font-size:0.74rem;">1:1</button>
+              </div>
+              <svg id="turkey-svg" viewBox="0 0 1200 560" xmlns="http://www.w3.org/2000/svg"></svg>
+            </div>
+            <div class="legend" id="map-legend"></div>
+          </div>
+
+          <div class="card detail-panel" id="detail-panel"></div>
+        </div>
+
+      </section>
+      <aside class="decision-rail card" id="tercihlerim" aria-labelledby="choice-title">
+        <div class="card-head choice-head">
+          <h2 id="choice-title">Tercih listem</h2>
+          <span class="choice-count"><span id="slot-cnt">0</span> / 30</span>
+        </div>
+        <div class="choice-live" id="choice-live" aria-live="polite"></div>
+        <div id="choice-list"></div>
+        <div id="advisor-mount"></div>
+      </aside>
+      <section class="results card" id="records" aria-label="Kurumlar, karşılaştırma ve resmî gelişmeler">
+        <div class="tabs">
+          <button class="btn" data-tab="insts" aria-pressed="true">Kurumlar</button>
+          <button class="btn" data-tab="compare" aria-pressed="false">Karşılaştır (<span id="cmp-cnt">0</span>/3)</button>
+          <button class="btn" data-tab="radar" aria-pressed="false">Gelişmeler</button>
+          <details class="tools-menu">
+            <summary class="btn">Diğer araçlar <span aria-hidden="true">⌄</span></summary>
+            <div class="tools-panel">
+              <button class="btn" data-tab="hospitals" aria-pressed="false">Yeni hastaneler</button>
+              <button class="btn" data-tab="strategy" aria-pressed="false">Sıralama simülatörü</button>
+              <button class="btn" data-tab="scorer" aria-pressed="false">Kişisel öncelikler</button>
+              <button class="btn" data-tab="kilavuz" aria-pressed="false">Kılavuz analizi</button>
+              <button class="btn" data-tab="forecast" aria-pressed="false">Alım senaryoları</button>
+              <button class="btn" id="open-news">Atama kuralları</button>
+              <button class="btn" id="open-summary">Altı dönem trendi</button>
+              <button class="btn" id="open-conditions">ASM ve hastane koşulları</button>
+            </div>
+          </details>
+          <div class="group" id="inst-filters" style="display:none;">
+            <select id="inst-type-filter" aria-label="Kurum türü filtresi" class="btn" style="padding:5px 9px;">
+              <option value="ALL">Tüm türler</option>
+              <option value="ASM">ASM</option>
+              <option value="İSM">İlçe Sağlık Md.</option>
+              <option value="TSM">TSM</option>
+              <option value="Şehir H.">Şehir Hastanesi</option>
+              <option value="EAH">Eğitim &amp; Araştırma H.</option>
+              <option value="İl/Merkez DH">İl/Merkez Devlet H.</option>
+              <option value="Devlet H.">Devlet Hastanesi</option>
+              <option value="İlçe DH">İlçe Devlet H.</option>
+              <option value="Entegre H.">Entegre Hastane</option>
+            </select>
+            <label class="toggle-chk"><input type="checkbox" id="chk-inst-fit" /> Puanım geçmiş tabana yeterli</label>
+            <span id="inst-count-lbl" style="font-size:0.78rem;color:var(--muted);font-weight:600;"></span>
+          </div>
+        </div>
+        <div id="bottom-custom-area"></div>
+        <div class="table-wrap" id="bottom-table-wrap"></div>
+      </section>
     </div>
-  </div>
+  </main>
 
   <div class="tooltip" id="tooltip"></div>
 
@@ -398,7 +547,7 @@
     let userScore = 78.52611, userRank = 3183, studentPct = 15, nonApplyPct = 12;
     let groupFilter = "ALL"; // "ALL", "1" (1.Basamak), "2" (Hastane)
     let colorMode = "fit", scenarioKey = "base", selectedPeriod = "2025/5", hideSE = true;
-    let selectedId = 26, activeTab = "strategy", instTypeFilter = "ALL", instOnlyFit = false, detailPeriodFilter = "ALL";
+    let selectedId = 26, activeTab = "insts", instTypeFilter = "ALL", instOnlyFit = false, detailPeriodFilter = "ALL";
 
     // Personal scorer weights (0..10)
     let weights = { soc: 8, rent: 7, trn: 9, safe: 8, fit: 9 };
@@ -413,19 +562,36 @@
     function norm(s) {
       return (s || "").toLocaleLowerCase("tr-TR").replace(/ı/g,"i").replace(/İ/g,"i").replace(/ğ/g,"g").replace(/ü/g,"u").replace(/ş/g,"s").replace(/ö/g,"o").replace(/ç/g,"c");
     }
+    function escText(value) {
+      return String(value ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
     function fmtScore(v) { return v == null ? "—" : v.toFixed(2).replace(".", ","); }
     function rentRatio(c) { return Math.round(((c.rentMin + c.rentMax) / 2) / BASE_SALARY * 100); }
 
     function saveChoices() {
       localStorage.setItem("ebe_choices_v1", JSON.stringify(myChoices));
-      document.getElementById("slot-cnt").textContent = myChoices.length;
+      renderChoices();
     }
-    window.addChoice = (pid, label, predMin, note = "") => {
+    window.addChoice = (pid, label, predMin, note = "", historyPeriod = null, legacyLabel = label) => {
+      const existing = myChoices.find(choice => choice.pid === pid && (choice.label === label || choice.label === legacyLabel));
+      if (existing) {
+        if (historyPeriod && existing.label === legacyLabel && existing.label !== label) {
+          Object.assign(existing, { label, predMin, historyPeriod });
+          saveChoices();
+        }
+        return;
+      }
       if (myChoices.length >= 30) { alert("30 tercih limitine ulaştınız!"); return; }
-      if (myChoices.some(x => x.pid === pid && x.label === label)) return;
-      myChoices.push({ pid, city: cityById.get(pid).name, label, predMin, note });
+      myChoices.push({ pid, city: cityById.get(pid).name, label, predMin, note, historyPeriod });
       saveChoices();
-      if (activeTab === "strategy") renderBottom();
+      document.getElementById("choice-live").textContent = `${label} listene eklendi.`;
+    };
+    window.addHistoricalChoice = index => {
+      const row = OSYM_ROWS[index];
+      const clean = row.k.replace(/'/g, "");
+      const label = `${row.k} (${row.t})`;
+      const legacyLabel = `${clean.slice(0, 48)} (${row.t})`;
+      addChoice(row.pid, label, row.mn, "", row.p, legacyLabel);
     };
     window.toggleCompare = (pid) => {
       if (compareIds.includes(pid)) compareIds = compareIds.filter(x => x !== pid);
@@ -497,9 +663,9 @@
     function getFitInfo(city, stats) {
       if (city.exclude) return { code:"exclude", label:"⛔ Hariç (İstanbul)", badge:"b-gray", fill:"#94a3b8" };
       if (!stats.count || stats.min == null) return { code:"none", label:"⚪ Bu Filtrede Yok", badge:"b-gray", fill:"#e2e8f0" };
-      if (userScore >= stats.max) return { code:"allfit", label:`✅ Tamamı Geliyor (${stats.fitCount}/${stats.count})`, badge:"b-green", fill:"#22c55e" };
-      if (stats.fitCount > 0) return { code:"partial", label:`🟡 Kısmi (${stats.fitCount}/${stats.count})`, badge:"b-yellow", fill:"#facc15" };
-      return { code:"hard", label:`🔴 Puan Üstü (Min ${fmtScore(stats.min)})`, badge:"b-red", fill:"#f87171" };
+      if (userScore >= stats.max) return { code:"allfit", label:`Puan ≥ taban (${stats.fitCount}/${stats.count})`, badge:"b-green", fill:"#73c7aa" };
+      if (stats.fitCount > 0) return { code:"partial", label:`Kısmi uyum (${stats.fitCount}/${stats.count})`, badge:"b-yellow", fill:"#f4d986" };
+      return { code:"hard", label:`Geçmiş taban ≥ ${fmtScore(stats.min)}`, badge:"b-red", fill:"#e9a0a5" };
     }
 
     function getFillColor(city) {
@@ -534,7 +700,7 @@
 
     function renderLegend() {
       const legends = {
-        fit: [["#22c55e","Tamamı Geliyor"],["#facc15","Kısmi / İlçe Bazlı"],["#f87171","Puan Üstü"],["#e2e8f0","Dönemde Yok"],["#94a3b8","İstanbul (Hariç)"]],
+        fit: [["#73c7aa","Tümünde puan ≥ taban"],["#f4d986","Bazılarında puan ≥ taban"],["#e9a0a5","Puan taban altında"],["#e2e8f0","Dönemde kayıt yok"],["#94a3b8","İstanbul (hariç)"]],
         personal: [["#0f766e","82–100 (Süper Uyum)"],["#14b8a6","74–81 (Çok İyi)"],["#5eead4","65–73 (İyi)"],["#fde047","55–64 (Orta)"],["#fca5a5","<55"]],
         forecast: [["#6d28d9","Yüksek Kont. & Güçlü"],["#8b5cf6","Orta Kont. & Güçlü"],["#c4b5fd","Sınırda"],["#fca5a5","Puan Üstünde"],["#e2e8f0","Düşük Beklenti"]],
         afford: [["#22c55e","Kira ≤ %18 Maaş (Çok Rahat)"],["#84cc16","%19–24 (Rahat)"],["#facc15","%25–32 (Orta)"],["#f87171","%33+ (Pahalı)"]],
@@ -605,7 +771,7 @@
 
     function updateMap() {
       const gLbl = groupFilter === "ALL" ? "ASM + Hastaneler" : (groupFilter === "1" ? "Sadece 1. Basamak" : "Sadece Hastaneler");
-      document.getElementById("map-title").textContent = `🗺️ 81 İl Haritası (${gLbl}) — ${selectedPeriod==="ALL"?"Son 6 Atama":"KPSS-"+selectedPeriod}`;
+      document.getElementById("map-title").textContent = `Türkiye haritası · ${gLbl}`;
       document.querySelectorAll(".prov-path").forEach(p => {
         const c = cityById.get(Number(p.dataset.id));
         p.setAttribute("fill", getFillColor(c));
@@ -660,7 +826,7 @@
             <td><strong>${p}</strong></td>
             <td>${sp1.kont} <span style="color:var(--muted);">(${sp1.min!=null?fmtScore(sp1.min):"—"})</span></td>
             <td>${spH.kont} <span style="color:var(--muted);">(${spH.min!=null?fmtScore(spH.min):"—"})</span></td>
-            <td>${(sp1.fitCount+spH.fitCount) > 0 ? `<span class="badge b-green">${sp1.fitCount+spH.fitCount} gelir</span>` : `<span class="badge b-gray">0</span>`}</td>
+            <td>${(sp1.fitCount+spH.fitCount) > 0 ? `<span class="badge b-green">${sp1.fitCount+spH.fitCount} uygun taban</span>` : `<span class="badge b-gray">0</span>`}</td>
           </tr>
         `;
       }).join("");
@@ -679,8 +845,8 @@
               <span>Kont: <strong>${r.q}</strong></span>
               <span>Taban: <strong>${fmtScore(r.mn)}</strong></span>
               <span>Tavan: <strong>${fmtScore(r.mx)}</strong></span>
-              <span class="badge ${ok ? "b-green" : "b-red"}">${ok ? "✅ Geliyor" : "🔴 Üstünde"}</span>
-              <button class="btn btn-sm" onclick="addChoice(${c.id}, '${r.k.replace(/'/g,"").slice(0,48)} (${r.t})', ${r.mn || 'null'}, '')">+Ekle</button>
+              <span class="badge ${ok ? "b-green" : "b-gray"}">${r.mn == null ? "Taban yok" : ok ? "Puanın ≥ taban" : "Puanın < taban"}</span>
+              <button class="btn btn-sm" onclick="addHistoricalChoice(${OSYM_ROWS.indexOf(r)})">+Ekle</button>
             </div>
           </div>
         `;
@@ -693,29 +859,45 @@
               <span class="plate">${String(c.id).padStart(2,"0")}</span>
               <h2>${c.name}</h2>
               <span class="badge b-teal">🏆 ${ps}/100</span>
-              ${c.top15 ? '<span class="badge b-purple">⭐ Öncelikli 15</span>' : ''}
             </div>
             <div style="margin-top:5px;display:flex;gap:5px;flex-wrap:wrap;">
               <span class="badge ${fit.badge}">${fit.label}</span>
-              ${c.yht?'<span class="badge b-blue">🚄 YHT</span>':''}
-              ${c.air?'<span class="badge b-blue">✈️ Havalimanı</span>':''}
-              ${c.rail?'<span class="badge b-blue">🚊 Raylı</span>':''}
-              <span class="badge b-gray">${c.clim}</span>
             </div>
           </div>
-          <div style="display:flex;gap:5px;">
-            <button class="btn btn-sm ${isCmp?'teal-active':''}" onclick="toggleCompare(${c.id})">⚖️ ${isCmp?'Kıyasta':'Kıyasla'}</button>
+          <div class="detail-actions">
+            <button class="btn btn-sm" onclick="askAboutCity()">Danış</button>
+            <button class="btn btn-sm ${isCmp?'teal-active':''}" onclick="toggleCompare(${c.id})">${isCmp?"Kıyasta":"Kıyasla"}</button>
           </div>
         </div>
 
         <div class="detail-body">
           <div class="kpi-grid">
-            <div class="kpi"><div class="kl">Eşyalı Kira &amp; Maaş Oranı</div><div class="kv">${c.rentMin.toLocaleString("tr-TR")}–${c.rentMax.toLocaleString("tr-TR")} ₺</div><div class="ks">85 bin ₺ maaşın ~<strong>%${rr}</strong>'i kiraya gider</div></div>
-            <div class="kpi"><div class="kl">Hizmet Bölgesi &amp; Puanı</div><div class="kv">${c.region}. Bölge (~${c.hp})</div><div class="ks">6 Dönem: ${stB1.kont} 1.B + ${stH.kont} Hast.</div></div>
-            <div class="kpi"><div class="kl">Güvenilirlik / SEGE</div><div class="kv">${"★".repeat(c.safety)}${'☆'.repeat(5-c.safety)}</div><div class="ks">${c.safetyText}</div></div>
+            <div class="kpi"><div class="kl">Sitedeki kira tahmini</div><div class="kv">${c.rentMin.toLocaleString("tr-TR")}–${c.rentMax.toLocaleString("tr-TR")} ₺</div><div class="ks">85 bin ₺ maaşın ~<strong>%${rr}</strong>'i kiraya gider</div></div>
             <div class="kpi"><div class="kl">Yeni Alım Tahmini (${sc.key==="base"?"Baz":sc.key==="low"?"Dar":"Geniş"})</div><div class="kv">${fc.lo}–${fc.hi} kont. (~${fmtScore(fc.predMin)})</div><div class="ks"><span class="badge ${fc.chanceBadge}">${fc.chance}</span></div></div>
           </div>
 
+          <div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:5px;">
+              <span class="g-label">${c.name} · Geçmiş ÖSYM kayıtları (${instRows.length})</span>
+              <select id="detail-period-sel" aria-label="İl kayıtlarının dönemi" class="btn" style="padding:3px 7px;font-size:0.73rem;">
+                <option value="ALL" ${detailPeriodFilter==="ALL"?"selected":""}>Tüm 6 Dönem</option>
+                ${PERIODS.map(p => `<option value="${p}" ${detailPeriodFilter===p?"selected":""}>KPSS-${p}</option>`).join("")}
+              </select>
+            </div>
+            <div class="city-inst-list">${instHtml}</div>
+          </div>
+          <details class="detail-extra" ${document.getElementById("detail-analysis")?.open ? "open" : ""} id="detail-analysis">
+            <summary>Şehir bilgileri ve dönem geçmişi</summary>
+            <div class="group">
+              ${c.yht?'<span class="badge b-blue">🚄 YHT</span>':''}
+              ${c.air?'<span class="badge b-blue">✈️ Havalimanı</span>':''}
+              ${c.rail?'<span class="badge b-blue">🚊 Raylı</span>':''}
+              <span class="badge b-gray">${c.clim}</span>
+            </div>
+            <div class="kpi-grid">
+            <div class="kpi"><div class="kl">Hizmet Bölgesi &amp; Puanı</div><div class="kv">${c.region}. Bölge (~${c.hp})</div><div class="ks">6 Dönem: ${stB1.kont} 1.B + ${stH.kont} Hast.</div></div>
+            <div class="kpi"><div class="kl">Güvenilirlik / SEGE</div><div class="kv">${"★".repeat(c.safety)}${'☆'.repeat(5-c.safety)}</div><div class="ks">${c.safetyText}</div></div>
+            </div>
           <div class="fc-box">
             <h4><span>🔮 En Sık Açılan Birimler (Tekrar Skoru — Kesin Olasılık Değildir)</span></h4>
             <div class="fc-dist-list">${topUnitsHtml}</div>
@@ -728,39 +910,55 @@
           <div>
             <div class="g-label" style="margin-bottom:4px;">📊 ${c.name} — 6 Dönem 1. Basamak vs. Hastane Özeti</div>
             <div class="period-strip">
-              <table><thead><tr><th>Dönem</th><th>1. Basamak (Taban)</th><th>Hastane (Taban)</th><th>Puanımla</th></tr></thead><tbody>${periodRowsHtml}</tbody></table>
+              <table><thead><tr><th>Dönem</th><th>1. Basamak (Taban)</th><th>Hastane (Taban)</th><th>Puan ≥ taban</th></tr></thead><tbody>${periodRowsHtml}</tbody></table>
             </div>
           </div>
 
-          <div>
-            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;">
-              <span class="g-label">🏛️ ${c.name} Resmi ÖSYM Kurumları (${instRows.length})</span>
-              <select id="detail-period-sel" class="btn" style="padding:3px 7px;font-size:0.73rem;">
-                <option value="ALL" ${detailPeriodFilter==="ALL"?"selected":""}>Tüm 6 Dönem</option>
-                ${PERIODS.map(p => `<option value="${p}" ${detailPeriodFilter===p?"selected":""}>KPSS-${p}</option>`).join("")}
-              </select>
-            </div>
-            <div class="city-inst-list">${instHtml}</div>
-          </div>
+          </details>
         </div>
       `;
       document.getElementById("detail-period-sel").onchange = e => { detailPeriodFilter = e.target.value; renderDetail(); };
     }
 
     // Audit & 30-choice builder
-    function auditChoices() {
-      const w = [];
-      if (!myChoices.length) return { w: ["Henüz tercih eklemediniz. '✨ Örnek 20 Liste (ASM + Hastane)' ile hızlı başlayabilir veya haritadan/tablolardan '+Ekle' kullanabilirsiniz."], ok: false };
-      let inv = 0;
-      for (let i = 0; i < myChoices.length - 1; i++) {
-        if (myChoices[i].predMin != null && myChoices[i+1].predMin != null && myChoices[i].predMin < myChoices[i+1].predMin - 1.5) inv++;
+    function renderChoices() {
+      document.getElementById("slot-cnt").textContent = myChoices.length;
+      const area = document.getElementById("choice-list");
+      if (!myChoices.length) {
+        area.innerHTML = `<div class="choice-empty"><p>Haritadan bir il seçip bir kurumu ekleyerek başla.</p>
+          <a href="#records" class="btn" data-open-institutions>Kurumları gör</a></div>
+          <div class="choice-actions"><button class="btn btn-sm" onclick="fillMixedSample()">Örnek liste oluştur</button></div>`;
+        return;
       }
-      if (inv > 0) w.push(`⚠️ <strong>Sıralama Kontrolü (${inv}):</strong> Daha düşük puanlı bir yeri daha yüksek puanlı yerin ÜSTÜNE koydunuz. Gerçekten üsttekini daha çok istiyorsanız sorun yok; değilse alttaki tercih <strong>ölü tercih</strong> olur!`);
-      if (myChoices.some(x => x.pid === 34)) w.push(`⛔ <strong>İstanbul Uyarısı:</strong> Gitmeyeceğiniz yeri yazıp yerleşirseniz <strong>1 yıl ÖSYM cezası</strong> uygulanır.`);
-      const safeCnt = myChoices.filter(x => x.predMin != null && x.predMin <= userScore - 1.0).length;
-      if (myChoices.length >= 10 && safeCnt === 0) w.push(`💡 <strong>Emniyet Supabı:</strong> Listenin sonuna (21–30) puanınızın 1+ puan altında kapatan 4–5 ilçe/ilçe devlet hastanesi ekleyerek riski sıfırlayabilirsiniz.`);
-      if (!w.length) w.push(`✅ <strong>Listeniz Dengeli!</strong> ASM önceliğinizi koruyup alt sıralara konforlu illerin ilçe devlet hastanelerini ekleyerek hem konforu hem atanma güvencesini birleştirebilirsiniz.`);
-      return { w, ok: w[0].startsWith("✅") };
+
+      area.innerHTML = `
+        <div class="slot-list">${myChoices.map((choice, index) => `
+          <div class="slot-item">
+            <div class="slot-body"><span class="slot-num">${index + 1}</span>
+              <div><strong>${escText(choice.city)}</strong><p>${escText(choice.label)}</p><small>${choice.historyPeriod ? `${escText(choice.historyPeriod)} tabanı` : "Puan referansı"} ${fmtScore(Number.isFinite(choice.predMin) ? choice.predMin : null)}</small></div>
+            </div>
+            <div class="slot-buttons">
+              <button class="btn btn-sm" onclick="moveChoice(${index},-1)" aria-label="${index + 1}. tercihi yukarı taşı" ${index === 0 ? "disabled" : ""}>↑</button>
+              <button class="btn btn-sm" onclick="moveChoice(${index},1)" aria-label="${index + 1}. tercihi aşağı taşı" ${index === myChoices.length - 1 ? "disabled" : ""}>↓</button>
+              <button class="btn btn-sm" onclick="delChoice(${index})" aria-label="${index + 1}. tercihi sil">×</button>
+              <button class="btn btn-sm" data-coach-choice="${index}" aria-label="${index + 1}. tercihi danışmana sor">Danış</button>
+            </div>
+          </div>`).join("")}</div>
+        <div class="choice-actions">
+          <a href="#records" class="btn btn-sm" data-open-institutions>Kurum ekle</a>
+          <button class="btn btn-sm" onclick="copyChoices()">Kopyala</button>
+          <button class="btn btn-sm" id="btn-clear-ch">Listeyi temizle</button>
+        </div>
+        <details class="choice-audit"><summary>Tercih listesi kontrolü</summary>
+          <ul><li>Gerçekten gitmek istediğin kurumları kendi önceliğine göre sırala.</li>
+          <li>Kurumları ve nitelik kodlarını başvurduğun dönemin ÖSYM kılavuzuyla doğrula.</li>
+          <li>Geçmiş veya tahmini puan gelecekteki yerleşmeyi garanti etmez.</li></ul>
+        </details>`;
+      document.getElementById("btn-clear-ch").onclick = () => {
+        if (!confirm("Tercih listesindeki tüm kurumları kaldırmak istiyor musun?")) return;
+        myChoices = [];
+        saveChoices();
+      };
     }
 
     window.fillMixedSample = () => {
@@ -780,10 +978,10 @@
         const pm = uh && uh.bm != null ? Math.max(63, uh.bm + sc.scoreShift) : (FC_PROV[pid].bmH ? Math.max(63, FC_PROV[pid].bmH + sc.scoreShift) : null);
         myChoices.push({ pid, city: c.name, label: uh ? `${uh.d} (${uh.t})` : `${c.name} İlçe Devlet H.`, predMin: pm, note: "Hastane Güvencesi" });
       });
-      saveChoices(); renderBottom();
+      saveChoices();
     };
-    window.moveChoice = (i, d) => { const n = i + d; if (n < 0 || n >= myChoices.length) return; [myChoices[i], myChoices[n]] = [myChoices[n], myChoices[i]]; saveChoices(); renderBottom(); };
-    window.delChoice = (i) => { myChoices.splice(i, 1); saveChoices(); renderBottom(); };
+    window.moveChoice = (i, d) => { const n = i + d; if (n < 0 || n >= myChoices.length) return; [myChoices[i], myChoices[n]] = [myChoices[n], myChoices[i]]; saveChoices(); document.querySelectorAll(".slot-item")[n]?.querySelector("button:not(:disabled)")?.focus(); };
+    window.delChoice = (i) => { myChoices.splice(i, 1); saveChoices(); };
     window.copyChoices = () => {
       const txt = myChoices.map((x, i) => `${i+1}. ${x.city} — ${x.label} (Tahmini Taban: ~${fmtScore(x.predMin)})`).join("\n");
       navigator.clipboard.writeText(txt).then(() => alert("Tercih listeniz panoya kopyalandı!"));
@@ -833,8 +1031,7 @@
     function renderBottom() {
       const wrap = document.getElementById("bottom-table-wrap");
       const custom = document.getElementById("bottom-custom-area");
-      const q = norm(document.getElementById("global-search").value);
-      document.getElementById("slot-cnt").textContent = myChoices.length;
+      const q = norm(document.getElementById("global-search").value.trim());
       document.getElementById("cmp-cnt").textContent = compareIds.length;
       document.getElementById("inst-filters").style.display = activeTab === "insts" ? "flex" : "none";
 
@@ -844,48 +1041,20 @@
         wrap.innerHTML = "";
         const sc = SCENARIOS[scenarioKey];
         const effRank = Math.round(userRank * (1 - studentPct/100) * (1 - nonApplyPct/100));
-        const twoYear = Math.round(sc.totalEbe * 1.9);
-        const audit = auditChoices();
-        const verdict = effRank <= sc.totalEbe
-          ? `<div class="ok-box"><strong>✅ 1. Alımda Doğrudan Atanma Bandında!</strong> Aktif sıranız (~${effRank.toLocaleString("tr-TR")}), seçili senaryo kontenjanının (~${sc.totalEbe.toLocaleString("tr-TR")}) içinde.</div>`
-          : `<div class="warn-box"><strong>🟡 1. Alımda Sınırda, 2 Yıllık Süreçte Çok Güçlü!</strong> Aktif sıranız (~${effRank.toLocaleString("tr-TR")}), 1. alım (~${sc.totalEbe.toLocaleString("tr-TR")} ebe) için sınırda ama 2 yıllık toplamda (~${twoYear.toLocaleString("tr-TR")}+ ebe) çok güçlü. <strong>Strateji:</strong> Üst sıralara (1–15) istediğiniz konforlu ASM'leri, alt sıralara (16–30) aynı konforlu illerin sakin İlçe Devlet Hastanelerini yazarak riski dengeleyin!</div>`;
-
         custom.innerHTML = `
-          <div class="strat-grid">
-            <div class="sim-panel">
-              <h3 style="font-size:0.98rem;font-weight:800;">🎯 2026 KPSS Sıralama &amp; Gerçek Rakip Simülatörü</h3>
-              <div class="slider-row"><label><span>🎓 Mezun Olmayan Öğrenci Oranı</span><strong>%${studentPct}</strong></label><input type="range" id="sl-student" min="5" max="30" value="${studentPct}" /></div>
-              <div class="slider-row"><label><span>🚫 Tercih Yapmayan / Tek Şehir / Ölü Tercih</span><strong>%${nonApplyPct}</strong></label><input type="range" id="sl-nonapply" min="5" max="25" value="${nonApplyPct}" /></div>
-              <div class="result-box">
-                <div style="font-size:0.73rem;color:var(--muted);font-weight:700;text-transform:uppercase;">Tahmini Gerçek Aktif Sıranız</div>
-                <div class="big-num">~${effRank.toLocaleString("tr-TR")}. Sıra <span style="font-size:0.82rem;color:var(--muted);">(Ham: ${userRank.toLocaleString("tr-TR")})</span></div>
-                <div style="font-size:0.78rem;color:var(--text-2);margin-top:3px;">Seçili Senaryo: <strong>${sc.name}</strong> → ~${sc.firstLevel} 1. Basamak + ~${sc.hosp} Hastane</div>
-              </div>
-              ${verdict}
-              <div class="info-box"><h4>📌 ASM Öncelikli + Hastane Güvenceli 30 Tercih Formülü</h4><p><strong>1–12:</strong> Konforlu illerin merkeze yakın <strong>ASM / İSM / TSM</strong> kadroları<br/><strong>13–24:</strong> Aynı konforlu illerin sakin <strong>İlçe Devlet Hastaneleri / EAH</strong> kadroları<br/><strong>25–30:</strong> Puanınızın 1–2 puan altında kapatan <strong>garanti emniyet</strong> tercihleri (gitmeyeceğiniz yeri asla yazmayın!)</p></div>
+          <div class="sim-panel">
+            <h3>Sıralama simülatörü</h3>
+            <p class="record-note">Bu hesap seçtiğin varsayımlara dayanır.</p>
+            <div class="slider-row"><label for="sl-student"><span>Mezun olmayan aday varsayımı</span><strong>%${studentPct}</strong></label><input type="range" id="sl-student" min="5" max="30" value="${studentPct}" /></div>
+            <div class="slider-row"><label for="sl-nonapply"><span>Tercih yapmayan aday varsayımı</span><strong>%${nonApplyPct}</strong></label><input type="range" id="sl-nonapply" min="5" max="25" value="${nonApplyPct}" /></div>
+            <div class="result-box">
+              <div>Tahmini aktif sıra</div>
+              <div class="big-num">~${effRank.toLocaleString("tr-TR")}</div>
+              <div>Başlangıç sırası ${userRank.toLocaleString("tr-TR")} · ${sc.name} · ~${sc.totalEbe.toLocaleString("tr-TR")} ebe varsayımı</div>
             </div>
-            <div class="builder-panel">
-              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
-                <h3 style="font-size:0.98rem;font-weight:800;">🛡️ 30 Tercih Listem &amp; Ölü Tercih Denetleyicisi (${myChoices.length}/30)</h3>
-                <div style="display:flex;gap:5px;">
-                  <button class="btn btn-sm" onclick="fillMixedSample()">✨ Örnek 20 Liste (ASM+Hastane)</button>
-                  <button class="btn btn-sm" onclick="copyChoices()">📋 Kopyala</button>
-                  <button class="btn btn-sm" id="btn-clear-ch" style="color:var(--red);">🗑️</button>
-                </div>
-              </div>
-              <div class="${audit.ok?"ok-box":"warn-box"}">${audit.w.map(x=>`<div style="margin-bottom:3px;">${x}</div>`).join("")}</div>
-              <div class="slot-list">
-                ${myChoices.length ? myChoices.map((x,i) => {
-                  const z = i<5 ? ["zone-dream","Hedef"] : (i<20 ? ["zone-target","Gerçekçi"] : ["zone-safe","Garanti"]);
-                  return `<div class="slot-item"><div style="display:flex;align-items:center;gap:8px;"><span class="slot-num ${z[0]}">${i+1}</span><div><strong>${x.city}</strong> — ${x.label}<div style="font-size:0.72rem;color:var(--muted);"><span class="badge b-gray">${z[1]}</span> Taban: <strong>~${fmtScore(x.predMin)}</strong> ${x.note?`<span class="badge b-blue">${x.note}</span>`:""}</div></div></div><div style="display:flex;gap:3px;"><button class="btn btn-sm" onclick="moveChoice(${i},-1)">↑</button><button class="btn btn-sm" onclick="moveChoice(${i},1)">↓</button><button class="btn btn-sm" onclick="delChoice(${i})" style="color:var(--red);">×</button></div></div>`;
-                }).join("") : `<div style="padding:26px;text-align:center;color:var(--muted);font-size:0.83rem;">Liste boş. <strong>"✨ Örnek 20 Liste (ASM+Hastane)"</strong> ile anında şablon oluşturabilir veya haritadan/tablolardan <strong>+Ekle</strong> kullanabilirsiniz.</div>`}
-              </div>
-            </div>
-          </div>
-        `;
+          </div>`;
         document.getElementById("sl-student").oninput = e => { studentPct = Number(e.target.value); renderBottom(); };
         document.getElementById("sl-nonapply").oninput = e => { nonApplyPct = Number(e.target.value); renderBottom(); };
-        document.getElementById("btn-clear-ch").onclick = () => { myChoices = []; saveChoices(); renderBottom(); };
         return;
       }
 
@@ -1041,7 +1210,7 @@
       }
 
       // Tab: All 3,298 OSYM institutions
-      custom.innerHTML = "";
+      custom.innerHTML = `<p class="record-note">Geçmiş ÖSYM sonuçları. Güncel başvuru ve kılavuz için Gelişmeler’e bak.</p>`;
       const rows = OSYM_ROWS.filter(r => {
         if (selectedPeriod !== "ALL" && r.p !== selectedPeriod) return false;
         if (groupFilter !== "ALL" && String(r.g) !== String(groupFilter)) return false;
@@ -1051,12 +1220,13 @@
         if (q && !norm((cityById.get(r.pid)?.name || "") + " " + r.k + " " + r.t).includes(q)) return false;
         return true;
       }).sort((a,b) => (PERIODS.indexOf(a.p) - PERIODS.indexOf(b.p)) || ((a.mn || 999) - (b.mn || 999)));
-      document.getElementById("inst-count-lbl").textContent = `${rows.length} resmi kayıt`;
+      document.getElementById("inst-count-lbl").textContent = rows.length > 400
+        ? `${rows.length} kayıttan ilk 400’ü` : `${rows.length} resmî kayıt`;
       wrap.innerHTML = `
-        <table class="data-tbl">
+        <table class="data-tbl institutions-table">
           <thead><tr><th>Dönem</th><th>İl</th><th>Kurum Adı</th><th>Tür</th><th>Kont.</th><th>Taban</th><th>Tavan</th><th>Durum</th><th>İşlem</th></tr></thead>
           <tbody>
-            ${rows.slice(0, 400).map(r => {
+            ${rows.length ? rows.slice(0, 400).map(r => {
               const c = cityById.get(r.pid);
               const ok = r.mn != null && r.mn <= userScore;
               return `
@@ -1065,18 +1235,21 @@
                   <td><strong>${c.name}</strong></td>
                   <td>${r.k}${r.se?' <span class="badge b-gray">Köy S.Evi</span>':''}</td>
                   <td><span class="badge ${r.g===1?'b-teal':'b-purple'}">${r.t}</span></td>
-                  <td><strong>${r.q}</strong></td>
-                  <td><strong>${fmtScore(r.mn)}</strong></td>
-                  <td>${fmtScore(r.mx)}</td>
-                  <td><span class="badge ${ok?'b-green':'b-red'}">${ok?'✅ Geliyor':'🔴 Üstünde'}</span></td>
-                  <td><button class="btn btn-sm" onclick="event.stopPropagation();addChoice(${r.pid},'${r.k.replace(/'/g,"").slice(0,48)} (${r.t})',${r.mn||'null'},'')">+Ekle</button></td>
+                  <td data-label="Kontenjan"><strong>${r.q}</strong></td>
+                  <td data-label="Taban"><strong>${fmtScore(r.mn)}</strong></td>
+                  <td data-label="Tavan">${fmtScore(r.mx)}</td>
+                  <td><span class="badge ${ok?'b-green':'b-gray'}">${r.mn == null ? "Taban yok" : ok ? "Puanın ≥ taban" : "Puanın < taban"}</span></td>
+                  <td><button class="btn btn-sm" onclick="event.stopPropagation();addHistoricalChoice(${OSYM_ROWS.indexOf(r)})">+Ekle</button></td>
                 </tr>
               `;
-            }).join("")}
+            }).join("") : `<tr><td colspan="9">Bu arama ve filtrelerle eşleşen kurum bulunamadı.</td></tr>`}
           </tbody>
         </table>
       `;
-      wrap.querySelectorAll("tbody tr").forEach(tr => tr.onclick = () => { selectCity(Number(tr.dataset.id)); window.scrollTo({top:0,behavior:"smooth"}); });
+      wrap.querySelectorAll("tbody tr[data-id]").forEach(tr => tr.onclick = () => {
+        selectCity(Number(tr.dataset.id));
+        document.getElementById("kesfet").scrollIntoView({ behavior: "smooth" });
+      });
     }
 
     function renderKilavuzTable() {
@@ -1129,12 +1302,28 @@
       document.querySelectorAll("[data-mode]").forEach(x => x.classList.remove("active"));
       b.classList.add("active"); colorMode = b.dataset.mode; updateMap();
     });
-    document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => {
-      document.querySelectorAll("[data-tab]").forEach(x => { x.classList.remove("active","purple-active","green-active","teal-active","rose-active"); });
-      const t = b.dataset.tab;
-      b.classList.add(t==="radar"?"rose-active":(t==="strategy"?"green-active":(t==="scorer"||t==="compare"||t==="hospitals"?"teal-active":(t==="forecast"?"purple-active":"active"))));
-      activeTab = t; renderBottom();
+    function showTab(tab, scroll = false) {
+      document.querySelectorAll("[data-tab]").forEach(button => {
+        button.setAttribute("aria-pressed", String(button.dataset.tab === tab));
+      });
+      document.querySelector(".tools-menu").open = false;
+      activeTab = tab;
+      renderBottom();
+      if (scroll) document.getElementById("records").scrollIntoView({ behavior: "smooth" });
+    }
+    document.querySelectorAll("[data-tab]").forEach(button => {
+      button.onclick = () => showTab(button.dataset.tab);
     });
+    document.addEventListener("click", event => {
+      if (event.target.closest("[data-open-institutions]")) showTab("insts");
+      document.querySelectorAll(".tools-menu[open], .profile-menu[open]").forEach(menu => {
+        if (!menu.contains(event.target) || event.target.closest(".tools-panel button")) menu.open = false;
+      });
+    });
+    document.getElementById("search-form").onsubmit = event => {
+      event.preventDefault();
+      showTab("insts", true);
+    };
     document.getElementById("scenario-select").onchange = e => { scenarioKey = e.target.value; updateMap(); renderDetail(); renderBottom(); };
     document.getElementById("period-select").onchange = e => { selectedPeriod = e.target.value; detailPeriodFilter = selectedPeriod; updateMap(); renderDetail(); renderBottom(); };
     document.getElementById("chk-hide-se").onchange = e => { hideSE = e.target.checked; updateMap(); renderDetail(); renderBottom(); };
@@ -1330,7 +1519,7 @@
       });
       radarLoaded = true;
       const cnt = document.getElementById("radar-cnt");
-      cnt.textContent = radarFeed ? String(liveRecords().length) : "Veri yok";
+      cnt.textContent = radarFeed ? `· ${liveRecords().length}` : "";
       if (activeTab === "radar" || activeTab === "hospitals") renderBottom();
     }
 
@@ -1651,14 +1840,37 @@
       custom.replaceChildren(root);
     }
 
-    document.getElementById("jump-radar").onclick = () => {
-      document.querySelector('[data-tab="radar"]').click();
-      document.querySelector('[data-tab="radar"]').scrollIntoView({ behavior: "smooth" });
-    };
-    buildMap(); renderLegend(); renderDetail(); renderBottom(); renderSummaryModal(); loadRadarData();
+    document.getElementById("jump-radar").onclick = () => showTab("radar", true);
+    buildMap(); updateMap(); renderDetail(); renderChoices(); renderBottom(); renderSummaryModal(); loadRadarData();
 
     // ═══ EbeRadar Danışman ═══
-    const EBE_AI_URL = "https://ebe-ai.YOUR_ACCOUNT.workers.dev";
+    const EBE_AI_URL = "https://ebe-ai.mehmetgulenc915.workers.dev"; // Deployment URL of the Worker on the Workers Free plan.
+
+    function coachWorkspace(question) {
+      const city = cityById.get(selectedId);
+      const compared = compareIds.map(id => cityById.get(id)).filter(Boolean);
+      const candidate = `KPSS puanı ${userScore}, sırası ${userRank}. Seçili il ${city.name}. Karşılaştırılan iller: ${compared.map(item => item.name).join(", ") || "yok"}.`;
+      const describeCity = item => `${item.name}: site kira tahmini ${item.rentMin}–${item.rentMax} TL (canlı ilan değil). Ulaşım için site notu: ${item.transport}`;
+      const list = myChoices.map((choice, index) => `${index + 1}. ${String(choice.city).slice(0, 60)} — ${String(choice.label).slice(0, 120)}`);
+      const focus = new Set((question.match(/\b(?:[1-9]|[12]\d|30)\b/g) || []).map(Number));
+      const labelOf = choice => norm(String(choice.label).replace(/'/g, "").replace(/ \([^)]*\)$/, ""));
+      const recent = myChoices.map((choice, index) => ({ choice, index }))
+        .filter(({ choice, index }) => focus.has(index + 1) || (labelOf(choice).length > 3 && norm(question).includes(labelOf(choice))))
+        .slice(0, 3);
+      if (!recent.length) recent.push(...myChoices.slice(0, 3).map((choice, index) => ({ choice, index })));
+      const history = recent.map(({ choice, index }) => {
+        const target = labelOf(choice);
+        const rows = OSYM_ROWS.filter(row => row.pid === choice.pid && target.length > 3 && norm(row.k.replace(/'/g, "")).startsWith(target))
+          .sort((a, b) => PERIODS.indexOf(a.p) - PERIODS.indexOf(b.p)).slice(0, 3);
+        return rows.length ? `${index + 1}. tercih: ${rows.map(row => `${row.p} ${row.k}, kontenjan ${row.q}, taban ${fmtScore(row.mn)}`).join("; ")}` : "";
+      }).filter(Boolean);
+      return [
+        candidate,
+        ...[...new Set([city, ...compared])].map(describeCity),
+        `Tercih listesi: ${list.length ? "\n" + list.join("\n") : "boş"}`,
+        ...(history.length ? ["Sitedeki geçmiş ÖSYM sonuçları:", ...history] : []),
+      ].join("\n");
+    }
 
     (function initAiCoach() {
       const LS = {
@@ -1671,25 +1883,22 @@
 
       const style = document.createElement("style");
       style.textContent = `
-        #ai-fab { position:fixed; bottom:24px; right:24px; z-index:9999; height:52px; padding:0 18px; border-radius:26px;
-          background:var(--brand); color:#fff; border:none; cursor:pointer; font-weight:700; font-size:.9rem;
-          box-shadow:0 4px 16px rgba(2,132,199,.4); display:flex; align-items:center; gap:8px; }
-        #ai-fab:hover { filter:brightness(1.07); }
-        #ai-panel { position:fixed; bottom:88px; right:24px; z-index:9998; width:440px; height:min(680px, calc(100vh - 120px));
-          background:var(--surface); border:1px solid var(--border); border-radius:18px; box-shadow:0 8px 32px rgba(15,23,42,.16);
-          display:flex; flex-direction:column; overflow:hidden; transition:opacity .18s, transform .18s; transform-origin:bottom right; }
-        #ai-panel.ai-hidden { opacity:0; transform:scale(.92) translateY(8px); pointer-events:none; }
-        #ai-head { background:var(--brand); color:#fff; padding:12px 14px; display:flex; align-items:center; gap:8px; flex-shrink:0; }
-        #ai-head b { font-size:.95rem; } #ai-head small { display:block; font-size:.72rem; opacity:.85; font-weight:400; }
-        #ai-head .sp { flex:1; }
-        #ai-head button { background:rgba(255,255,255,.14); border:none; color:#fff; border-radius:8px; padding:5px 8px; cursor:pointer; font-size:.75rem; }
-        #ai-head button:hover { background:rgba(255,255,255,.26); }
+        #ai-panel { border-top: 1px solid var(--border); }
+        #ai-panel > summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+          cursor: pointer; padding: 13px 14px; color: var(--brand); font-weight: 750; background: var(--brand-soft); }
+        #ai-panel > summary::-webkit-details-marker { display: none; }
+        #ai-panel[open] > summary > span:last-child { transform: rotate(180deg); }
+        #ai-head { display: flex; align-items: center; justify-content: space-between; gap: 5px; padding: 9px 12px; border-bottom: 1px solid var(--border); }
+        #ai-head .ai-head-actions { display: flex; gap: 4px; }
+        #ai-head small { color: var(--muted); font-size: .74rem; }
+        #ai-quick { display: flex; gap: 4px; flex-wrap: wrap; padding: 8px 12px 0; }
+        #ai-quick .btn { color: var(--brand); }
         #ai-profile { display:none; padding:10px 14px; border-bottom:1px solid var(--border); background:var(--surface-2); flex-shrink:0; }
         #ai-profile.open { display:block; }
         #ai-profile textarea { width:100%; box-sizing:border-box; min-height:84px; border:1px solid var(--border-strong); border-radius:10px;
           padding:8px 10px; font:inherit; font-size:.8rem; background:var(--surface); color:var(--text); resize:vertical; }
         #ai-profile p { margin:0 0 6px; font-size:.75rem; color:var(--muted); }
-        #ai-msgs { flex:1; overflow-y:auto; padding:14px; display:flex; flex-direction:column; gap:10px; }
+        #ai-msgs { max-height: 330px; overflow-y: auto; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; }
         .ai-b { max-width:92%; padding:9px 13px; border-radius:14px; font-size:.85rem; line-height:1.55; word-break:break-word; }
         .ai-b.user { align-self:flex-end; background:var(--brand); color:#fff; border-bottom-right-radius:4px; white-space:pre-wrap; }
         .ai-b.assistant { align-self:flex-start; background:var(--surface-2); color:var(--text); border:1px solid var(--border); border-bottom-left-radius:4px; }
@@ -1711,48 +1920,46 @@
         #ai-in:focus { border-color:var(--brand); }
         #ai-send { background:var(--brand); color:#fff; border:none; border-radius:10px; padding:0 15px; cursor:pointer; font-size:1rem; }
         #ai-send:disabled { opacity:.45; cursor:not-allowed; }
-        @media (max-width:520px) {
-          #ai-panel { inset:0; width:auto; height:auto; border-radius:0; bottom:0; right:0; }
-          #ai-fab { right:16px; bottom:16px; }
-        }
+        #ai-in { width: 100%; min-width: 0; }
+        #ai-code-form { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+        #ai-code-form label { width: 100%; text-align: left; }
+        #ai-code { width: min(100%, 170px); }
+        .ai-welcome { text-align: left; padding: 3px 2px; }
       `;
       document.head.appendChild(style);
 
-      document.body.insertAdjacentHTML("beforeend", `
-        <button id="ai-fab" aria-label="Danışmanı aç">💬 Danışman</button>
-        <div id="ai-panel" class="ai-hidden" role="dialog" aria-label="EbeRadar danışman">
+      document.getElementById("advisor-mount").innerHTML = `
+        <details id="ai-panel">
+          <summary><span>Danışmana sor</span><span aria-hidden="true">⌄</span></summary>
           <div id="ai-head">
-            <div><b>EbeRadar Danışman</b><small>Tercih, atama ve yaşam araştırması</small></div>
-            <div class="sp"></div>
-            <button id="ai-prof-btn" title="Profil notların">Profilim</button>
-            <button id="ai-new" title="Yeni sohbet">Yeni</button>
-            <button id="ai-x" aria-label="Kapat">✕</button>
+            <small>${EBE_AI_URL ? "Ücretsiz danışman" : "Liste ve resmî kayıtlar"}</small>
+            <div class="ai-head-actions">
+              <button class="btn btn-sm" id="ai-prof-btn" aria-controls="ai-profile" aria-expanded="false">Notlarım</button>
+              <button class="btn btn-sm" id="ai-new">Yeni sohbet</button>
+            </div>
           </div>
           <div id="ai-profile">
-            <p>Danışman bunları her konuşmada hatırlar: puanın, puan türün, istediğin şehirler, öncelikler…</p>
-            <textarea id="ai-prof" maxlength="4000" placeholder="Örn: KPSS P10 puanım 74,2. Ege tarafı olsun, şehir merkezi isterim, ailem İzmir'de. Arabam yok."></textarea>
+            <p>Önceliklerini yaz. Puanın ve tercih listen çalışma alanından alınır.</p>
+            <textarea id="ai-prof" rows="3" maxlength="1200" aria-label="Tercih notlarım" placeholder="Örn. Arabam yok, nöbet çıkışında toplu taşıma önemli."></textarea>
           </div>
-          <div id="ai-msgs"></div>
+          <div id="ai-quick">
+            <button class="btn btn-sm" id="ai-list">Listeyi özetle</button>
+            <button class="btn btn-sm" id="ai-news">Son gelişmeler</button>
+          </div>
+          <div id="ai-msgs" role="log" aria-label="Danışman sohbeti" aria-live="polite"></div>
           <div id="ai-row">
-            <textarea id="ai-in" rows="1" maxlength="4000" placeholder="Yaz…"></textarea>
-            <button id="ai-send" aria-label="Gönder">➤</button>
+            <textarea id="ai-in" rows="1" maxlength="1800" aria-label="Danışmana sor" placeholder="Örn. 2. sırayı değiştireyim mi?"></textarea>
+            <button id="ai-send" aria-label="Gönder">↑</button>
           </div>
-        </div>
-      `);
+        </details>`;
 
       const $ = id => document.getElementById(id);
       const panel = $("ai-panel"), msgs = $("ai-msgs"), input = $("ai-in"), sendBtn = $("ai-send"), prof = $("ai-prof");
       prof.value = LS.get("ebeai.profile", "");
       prof.addEventListener("input", () => LS.set("ebeai.profile", prof.value));
 
-      function esc(s) { return s.replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
-      function inline(s) {
-        return esc(s)
-          .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, (_, t, u) => `<a href="${u}" target="_blank" rel="noopener noreferrer">${t}</a>`)
-          .replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, (_, p, u) => `${p}<a href="${u}" target="_blank" rel="noopener noreferrer">${u.length > 50 ? u.slice(0, 47) + "…" : u}</a>`)
-          .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
-          .replace(/(^|[^*])\*([^*\s][^*]*)\*/g, "$1<em>$2</em>")
-          .replace(/(^|[^_])_([^_\s][^_]*)_/g, "$1<em>$2</em>");
+      function inline(text) {
+        return escText(text).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
       }
       function md(src) {
         const lines = src.split("\n"); const out = []; let list = null, para = [], table = null;
@@ -1796,27 +2003,53 @@
         b.querySelector(".ai-body").innerHTML = md(text);
         if (done) b.querySelector(".ai-tools").hidden = false;
       }
+      function addSources(b, items) {
+        const links = (Array.isArray(items) ? items : []).filter(item => safeGovUrl(item?.url));
+        if (!links.length) return;
+        const sourceArea = b.querySelector(".ai-src");
+        sourceArea.replaceChildren(el("b", {}, "Kaynaklar"), ...links.map(item => govLink(item.url, item.title || item.url)));
+        sourceArea.hidden = false;
+      }
+
       function welcome() {
-        msgs.innerHTML = `<div class="ai-welcome">Merhaba 👋 Tercih listeni birlikte hazırlayabiliriz.<br>Puanını ve nerede yaşamak istediğini <b>Profilim</b>'e yazarsan her seferinde hatırlarım.<br><br>Örn: "Puanım 74, Ege'de şehir merkezi istiyorum, nereleri yazayım?"</div>`;
+        const message = EBE_AI_URL
+          ? "Seçili ili, karşılaştırdığın illeri ve tercih sıralarını kullanarak yardımcı olurum."
+          : "Liste özeti ve son gelişmeler hazır. Serbest sohbet, ücretsiz model bağlantısı kurulduğunda açılır.";
+        msgs.replaceChildren(el("div", { class: "ai-welcome", text: message }));
       }
       function renderHistory() {
         if (!history.length) return welcome();
         msgs.innerHTML = "";
-        for (const m of history) bubble(m.role, m.content);
+        for (const m of history) {
+          const item = bubble(m.role, m.content);
+          if (m.role === "assistant") addSources(item, m.sources);
+        }
       }
       function askCode() {
-        msgs.innerHTML = `<div class="ai-welcome">Danışmanı kullanmak için erişim kodunu gir.<br><br>
-          <input id="ai-code" type="password" autocomplete="off" style="padding:8px 10px;border:1px solid var(--border-strong);border-radius:10px;width:70%">
-          <button id="ai-code-ok" style="margin-left:6px;padding:8px 12px;border:none;border-radius:10px;background:var(--brand);color:#fff;cursor:pointer">Tamam</button></div>`;
-        const ok = () => { const v = $("ai-code").value.trim(); if (v) { LS.set("ebeai.code", v); renderHistory(); input.focus(); } };
-        $("ai-code-ok").onclick = ok;
-        $("ai-code").onkeydown = e => { if (e.key === "Enter") ok(); };
+        const existing = $("ai-code");
+        if (existing) return existing.focus();
+        msgs.insertAdjacentHTML("beforeend", `<div class="ai-welcome"><form id="ai-code-form">
+          <label for="ai-code">Danışman erişim kodu</label>
+          <input class="input-text" id="ai-code" type="password" autocomplete="off" required maxlength="200">
+          <button class="btn" type="submit">Aç</button></form></div>`);
+        $("ai-code-form").onsubmit = event => {
+          event.preventDefault();
+          const code = $("ai-code").value.trim();
+          if (!code) return;
+          LS.set("ebeai.code", code);
+          $("ai-code-form").parentElement.remove();
+          void send();
+        };
+        $("ai-code").focus();
       }
 
       async function send() {
         const q = input.value.trim();
         if (!q || busy) return;
-        if (EBE_AI_URL.includes("YOUR_ACCOUNT")) { bubble("assistant", "Danışman henüz kurulmadı (Worker adresi eksik)."); return; }
+        if (!EBE_AI_URL) {
+          bubble("assistant", "Serbest sohbet henüz bağlı değil. Listeyi özetle ve Son gelişmeler seçeneklerini kullanabilirsin.");
+          return;
+        }
         const code = LS.get("ebeai.code", "");
         if (!code) return askCode();
         if (!history.length) msgs.innerHTML = "";
@@ -1830,13 +2063,18 @@
         const b = bubble("assistant", "");
         const status = b.querySelector(".ai-status");
         status.textContent = "🧠 Düşünüyor…";
-        let text = "", failed = false;
+        let text = "", failed = false, completed = false, sources = [];
 
         try {
           const resp = await fetch(EBE_AI_URL, {
             method: "POST",
             headers: { "Content-Type": "application/json", "X-Access-Code": code },
-            body: JSON.stringify({ question: q, history: prior, profile: prof.value }),
+            body: JSON.stringify({
+              question: q,
+              history: prior.slice(-6).map(m => ({ role: m.role, content: m.content.slice(0, 720) })),
+              profile: prof.value.slice(0, 1200),
+              workspace: coachWorkspace(q),
+            }),
           });
           if (resp.status === 401) { LS.del("ebeai.code"); throw new Error("Erişim kodu hatalı. Tekrar mesaj gönderdiğinde yeni kod isteyeceğim."); }
           if (!resp.ok || !resp.body) { const e = await resp.json().catch(() => ({})); throw new Error(e.error || `Bağlantı hatası (${resp.status})`); }
@@ -1856,32 +2094,66 @@
               let d; try { d = JSON.parse(dataLine); } catch { continue; }
               if (ev === "status") status.textContent = d.text;
               else if (ev === "text") { text += d.t; setBody(b, text, false); msgs.scrollTop = msgs.scrollHeight; }
-              else if (ev === "sources" && d.items?.length) {
-                const s = b.querySelector(".ai-src");
-                s.innerHTML = "<b>Kaynaklar</b>" + d.items.map(x => /^https?:\/\//.test(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title || x.url)}</a>` : "").join("");
-                s.hidden = false;
-              }
+              else if (ev === "sources") { sources = d.items || []; addSources(b, sources); }
+              else if (ev === "done") completed = true;
               else if (ev === "error") throw new Error(d.text);
             }
           }
-          if (!text.trim()) throw new Error("Yanıt alınamadı, tekrar dener misin?");
+          if (!text.trim() || !completed) throw new Error("Yanıt tamamlanamadı, tekrar deneyebilirsin.");
         } catch (err) {
           failed = true;
           text = (text ? text + "\n\n" : "") + "⚠️ " + (err.message || "Bağlantı hatası");
         } finally {
           status.remove();
           setBody(b, text, true);
-          if (failed) history.pop();
-          else { history.push({ role: "assistant", content: text }); history = history.slice(-40); LS.set("ebeai.history", history); }
+          if (failed) {
+            history.pop();
+            if (!input.value) input.value = q;
+          } else {
+            history.push({ role: "assistant", content: text, sources });
+            history = history.slice(-40);
+            LS.set("ebeai.history", history);
+          }
           busy = false; sendBtn.disabled = false; input.focus();
         }
       }
 
-      $("ai-fab").onclick = $("ai-x").onclick = () => {
-        panel.classList.toggle("ai-hidden");
-        if (!panel.classList.contains("ai-hidden")) { LS.get("ebeai.code", "") ? input.focus() : askCode(); msgs.scrollTop = msgs.scrollHeight; }
+      function openCoach(question) {
+        panel.open = true;
+        input.value = question;
+        input.dispatchEvent(new Event("input"));
+        document.getElementById("tercihlerim").scrollIntoView({ behavior: "smooth", block: "start" });
+        input.focus({ preventScroll: true });
+      }
+
+      window.askAboutCity = () => openCoach(`${cityById.get(selectedId).name} tercih listeme uygun mu?`);
+      document.getElementById("choice-list").addEventListener("click", event => {
+        const button = event.target.closest("[data-coach-choice]");
+        if (!button) return;
+        const index = Number(button.dataset.coachChoice);
+        const choice = myChoices[index];
+        if (choice) openCoach(`${index + 1}. sıradaki ${choice.city} — ${choice.label} listemde doğru yerde mi?`);
+      });
+      $("ai-prof-btn").onclick = () => {
+        const open = $("ai-profile").classList.toggle("open");
+        $("ai-prof-btn").setAttribute("aria-expanded", String(open));
+        if (open) prof.focus();
       };
-      $("ai-prof-btn").onclick = () => $("ai-profile").classList.toggle("open");
+      $("ai-list").onclick = () => {
+        if (!myChoices.length) return bubble("assistant", "Listen boş. Kurumlar tablosundan veya il kartından bir kurum ekleyebilirsin.");
+        const lines = myChoices.map((choice, index) => `${index + 1}. ${choice.city} — ${choice.label}`);
+        bubble("assistant", `**${myChoices.length} tercihin var.**\n\n` + lines.join("\n"));
+      };
+      $("ai-news").onclick = () => {
+        if (!radarLoaded) return bubble("assistant", "Resmî gelişmeler yükleniyor. Biraz sonra tekrar bakabilirsin.");
+        if (!radarFeed) return bubble("assistant", "Resmî akışa şu anda ulaşılamıyor. Gelişmeler bölümünde tekrar deneyebilirsin.");
+        const items = liveRecords().slice(0, 4);
+        if (!items.length) return bubble("assistant", "EbeRadar’ın son taramasında canlı gelişme kaydı bulunmuyor.");
+        const lines = items.map(item => `- ${item.title}${item.event_date || item.published_at ? " · " + (item.event_date || item.published_at) : ""}`);
+        const item = bubble("assistant", lines.join("\n"));
+        addSources(item, items.map(entry => ({ url: entry.source_url, title: entry.title })));
+      };
+
       $("ai-new").onclick = () => { if (busy) return; history = []; LS.set("ebeai.history", history); welcome(); };
       sendBtn.onclick = send;
       input.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(); } });

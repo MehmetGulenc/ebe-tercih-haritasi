@@ -1,14 +1,16 @@
 name = "ebe-ai"
 main = "ebe-ai.js"
 compatibility_date = "2025-06-01"
-compatibility_flags = ["nodejs_compat"]
+
+# Deploy this Worker on a Workers Free account so the daily AI allocation
+# is a hard limit rather than billable overage. No model API key is needed.
+# Set the access code with: npx wrangler secret put ACCESS_CODE
+# Copy the deployed URL to EBE_AI_URL in index.html.
+[ai]
+binding = "AI"
 
 [vars]
 ALLOWED_ORIGINS = "https://mehmetgulenc.github.io"
-
-# Secrets (kodda tutulmaz):
-#   npx wrangler secret put ANTHROPIC_API_KEY
-#   npx wrangler secret put ACCESS_CODE
 
 [observability]
 enabled = true
