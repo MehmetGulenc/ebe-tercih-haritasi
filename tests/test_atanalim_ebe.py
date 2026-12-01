@@ -42,3 +42,26 @@ class AtanalimArchiveTest(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "dönemi doğrulanamadı"):
                     refresh(output)
             self.assertEqual(output.read_text(encoding="utf-8"), '{"previous":true}')
+
+
+class AtanalimInstitutionTest(unittest.TestCase):
+    def test_institution_page_preserves_source_id_and_closing_rank(self):
+        from scraper.atanalim_institutions import archive_page
+
+        cells = {
+            "Dönem": "KPSS-2025/5",
+            "Kurum": '<a class="record-title" href="/saglik-bakanligi-atama-puanlari/kayit/42">ÖRNEK AİLE SAĞLIĞI MERKEZİ</a>',
+            "İl": "ESKİŞEHİR",
+            "Branş / unvan": "EBE",
+            "Öğrenim": "Lisans",
+            "Kontenjan": "2",
+            "Taban puan": "76.85668",
+            "Tavan puan": "76.99668",
+            "Tahmini kapanış sırası": "2024 KPSS: 1.104–1.111",
+        }
+        table = "".join(f'<td data-label="{name}">{value}</td>' for name, value in cells.items())
+        page = f'<h2 id="results-title">1 kayıt · Sayfa 1 / 1</h2><table class="data-table"><tbody><tr>{table}</tr></tbody></table>'
+        total, pages, rows = archive_page(page, 1)
+        self.assertEqual((total, pages, rows[0][0], rows[0][-1]), (1, 1, 42, [2024, 1104, 1111]))
+        with self.assertRaises(ValueError):
+            archive_page(page, 2)

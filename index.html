@@ -238,8 +238,43 @@
     .profile-panel label { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: .8rem; }
     .profile-panel input { width: 100px; }
     .container { max-width: 1588px; margin: 0 auto; padding-top: 26px; gap: 18px; }
+    [id="profilim"], [id="kesfet"], [id="tercihlerim"] { scroll-margin-top: 76px; }
+    .start-page { display: grid; gap: 12px; }
+    .start-panel { grid-column: 1 / -1; padding: clamp(14px, 2.2vw, 24px); border-top: 3px solid var(--brand); display: grid; gap: 13px; }
+    .start-panel h1 { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.15; letter-spacing: -.035em; }
+    .start-status { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 12px; padding: 10px 12px; background: var(--surface-2); border-radius: 9px; }
+    .start-status p, .candidate-panel p { color: var(--muted); font-size: .82rem; }
+    .start-help ol { margin: 7px 0 0; padding-left: 1.25rem; font-size: .86rem; }
+    .start-help li + li { margin-top: 4px; }
+    .candidate-panel { grid-column: 1 / -1; padding: 13px 15px; }
+    .candidate-panel h2 { font-size: .97rem; margin-bottom: 8px; }
+    .candidate-grid { display: grid; grid-template-columns: .85fr 1.2fr 1fr; gap: 10px; }
+    .candidate-item { min-width: 0; display: grid; align-content: start; gap: 5px; padding: 9px; border: 1px solid var(--border); border-radius: 9px; }
+    .candidate-item strong, .candidate-item label { font-size: .82rem; }
+    .candidate-item input, .candidate-item select { width: 100%; max-width: 150px; }
+    .candidate-item a, .candidate-item button { justify-self: start; }
+    .candidate-score-fields { display: flex; gap: 7px; }
+    .candidate-score-fields label { flex: 1; min-width: 0; }
+    .comparison-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; margin-top: 6px; }
+    .comparison-facts > div { min-width: 0; padding: 7px; border: 1px solid var(--border); border-radius: 8px; }
+    .comparison-facts > div:not(:first-child) { background: #f8f5ff; }
+    .comparison-facts dt { font-size: .71rem; color: var(--muted); line-height: 1.35; }
+    .comparison-facts dd { margin: 3px 0 0; font-size: .79rem; font-weight: 730; overflow-wrap: anywhere; }
+    .comparison-facts dd a, .institution-estimate a { color: var(--brand); }
+    .cmp-card .comparison-facts { grid-template-columns: 1fr; }
+    .cmp-card .comparison-facts > div { padding: 7px 9px; }
+    .institution-estimate { display: block; color: var(--muted); font-size: .72rem; margin-top: 4px; }
+    .choice-storage { color: var(--muted); font-size: .75rem; padding: 6px 14px; }
+    .choice-backup { padding: 4px 14px 9px; display: flex; flex-wrap: wrap; gap: 6px; }
+    .choice-guide-link { margin-top: 5px; display: inline-flex; }
+    @media (max-width: 680px) {
+      .candidate-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .candidate-item:first-child { grid-column: 1 / -1; }
+      .comparison-facts { grid-template-columns: 1fr; }
+      .comparison-facts > div { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 3px 8px; }
+    }
     .workspace-intro { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
-    .workspace-intro h1 { font-size: clamp(1.55rem, 3vw, 2.16rem); letter-spacing: -.04em; line-height: 1.15; }
+    .workspace-intro h2 { font-size: clamp(1.55rem, 3vw, 2.16rem); letter-spacing: -.04em; line-height: 1.15; }
     .workspace-intro p { color: var(--muted); font-size: .91rem; margin-top: 6px; }
     .search-form { width: min(100%, 410px); display: flex; align-items: stretch; gap: 6px; }
     .search-form input { width: 100%; min-width: 0; min-height: 42px; background: #fff; font-size: .92rem; }
@@ -288,7 +323,7 @@
     .decision-rail:has(.atanalim-personal[open]) { position: static; }
     .map-wrap { flex: 1; display: grid; align-content: center; min-height: 242px; padding: 6px; }
     .legend { min-height: 45px; gap: 8px; }
-    .detail-panel { max-height: 440px; }
+    .detail-panel { max-height: none; overflow: visible; }
     .detail-header { background: #fff; }
     .detail-header .detail-actions { display: flex; gap: 4px; flex-wrap: wrap; justify-content: end; }
     .detail-panel .kpi { min-width: 0; }
@@ -331,7 +366,7 @@
     @media (max-width: 1250px) and (min-width: 901px) {
       .workspace-grid { grid-template-columns: minmax(0, 1fr) 316px; }
       .top-grid { grid-template-columns: 1fr; }
-      .detail-panel { max-height: 390px; }
+      .detail-panel { max-height: none; }
     }
     @media (max-width: 900px) {
       .workspace-grid { grid-template-columns: 1fr; grid-template-areas: "discover" "choices" "results"; }
@@ -381,20 +416,54 @@
         <a href="#tercihlerim">Tercih listem</a>
         <button type="button" id="jump-radar">Gelişmeler <span id="radar-cnt"></span></button>
       </nav>
-      <details class="profile-menu">
-        <summary>KPSS <strong id="hdr-score">78,52611</strong> <span aria-hidden="true">⌄</span></summary>
-        <div class="profile-panel">
-          <label>KPSS puanı <input type="number" id="score-input" class="num-input" value="78.52611" step="0.00001" min="60" max="95" /></label>
-          <label>Planlama sırası <input type="number" id="rank-input" class="num-input" value="3183" step="1" min="1" max="50000" /></label>
-          <small id="hdr-rank">3.183. Sıra</small>
-        </div>
-      </details>
+      <a href="#profilim" class="btn btn-sm">KPSS bilgilerim</a>
     </div>
   </header>
-  <main class="container">
+  <main class="container start-page">
+    <section class="start-panel card" aria-labelledby="start-title">
+      <h1 id="start-title">Ebelik atama rehberi</h1>
+      <div class="start-status">
+        <div aria-live="polite" id="start-status"><strong>Başvuru durumu kontrol ediliyor…</strong></div>
+        <div class="group" id="start-links">
+          <a class="btn btn-sm" href="https://www.osym.gov.tr/SinavGrubu/Menu/335" target="_blank" rel="noopener noreferrer">ÖSYM duyuruları</a>
+        </div>
+      </div>
+      <div class="group">
+        <button type="button" class="btn" id="start-guide" aria-controls="start-help" aria-expanded="false">İlk kez tercih yapıyorum</button>
+        <a class="btn btn-sm" href="#kesfet">İl ve kurumları incele</a>
+      </div>
+      <div class="start-help" id="start-help" hidden>
+        <ol>
+          <li>ÖSYM AİS’ten KPSS puanını ve ebelik branş sıranı öğren. Puanın elinde yoksa illeri yine inceleyebilirsin.</li>
+          <li>Yaşayabileceğin illeri seç. Kurumları geçmiş tabanları, kontenjanları ve çalışma koşullarıyla karşılaştır.</li>
+          <li>Kılavuz yayımlandığında kurum kodunu ve başvuru koşullarını kontrol et. EbeRadar’daki taslağını kullanarak resmî tercihini ÖSYM AİS’te tamamla.</li>
+        </ol>
+      </div>
+    </section>
+    <section class="candidate-panel card" id="profilim" aria-labelledby="candidate-title">
+      <h2 id="candidate-title">KPSS puanım ve ebelik sıralamalarım</h2>
+      <div class="candidate-grid">
+        <div class="candidate-item">
+          <div class="candidate-score-fields">
+            <label>KPSS puanı <input type="text" inputmode="decimal" id="score-input" class="input-text" placeholder="Örn. 78,50" maxlength="9"></label>
+            <label>Sınav yılı <select class="input-text" id="exam-year"><option value="">Seç</option></select></label>
+          </div>
+        </div>
+        <div class="candidate-item">
+          <label>ÖSYM AİS’teki branş sıram <input type="text" inputmode="numeric" id="rank-input" class="input-text" placeholder="İsteğe bağlı" maxlength="12"></label>
+          <a href="https://ais.osym.gov.tr/" class="btn btn-sm" target="_blank" rel="noopener noreferrer">AİS’te sırama bak</a>
+        </div>
+        <div class="candidate-item">
+          <strong>Atanalım katılımcıları arasındaki sıram</strong>
+          <p id="candidate-atanalim" aria-live="polite">Erişim koduyla açılır.</p>
+          <button class="btn btn-sm" type="button" id="open-atanalim-profile">Atanalım kaydımı aç</button>
+        </div>
+      </div>
+      <p id="candidate-status" aria-live="polite"></p>
+    </section>
     <section class="workspace-intro" id="kesfet" aria-labelledby="workspace-title">
       <div>
-        <h1 id="workspace-title">Tercih çalışma alanı</h1>
+        <h2 id="workspace-title">İlleri ve kurumları karşılaştır</h2>
         <p>İl veya kurum seç, seçenekleri karşılaştır ve listeni oluştur.</p>
       </div>
       <form class="search-form" id="search-form" role="search">
@@ -477,13 +546,19 @@
       </section>
       <aside class="decision-rail card" id="tercihlerim" aria-labelledby="choice-title">
         <div class="card-head choice-head">
-          <h2 id="choice-title">Tercih listem</h2>
+          <h2 id="choice-title">Tercih taslağım</h2>
           <span class="choice-count"><span id="slot-cnt">0</span> / 30</span>
         </div>
         <div class="choice-live" id="choice-live" aria-live="polite"></div>
+        <p class="choice-storage" id="choice-storage" aria-live="polite"></p>
         <div id="choice-list"></div>
+        <div class="choice-backup">
+          <button type="button" class="btn btn-sm" id="backup-choices" disabled>Yedek indir</button>
+          <button type="button" class="btn btn-sm" id="restore-choices">Yedekten aç</button>
+          <input type="file" id="choice-file" accept=".json,application/json" hidden>
+        </div>
         <details class="atanalim-personal" id="atanalim-personal">
-          <summary>Atanalım sıram ve tercihlerim</summary>
+          <summary>Atanalım simülasyon tercihlerim</summary>
           <div id="atanalim-personal-content" aria-live="polite"></div>
           <form id="atanalim-profile-form" hidden>
             <label for="atanalim-profile-code">EbeRadar erişim kodu</label>
@@ -594,8 +669,10 @@
     const cityById = new Map(META.map(c => [c.id, c]));
     const ATANALIM_HEATMAP_URL = "https://atanalim.com/heatmap";
     const ATANALIM_HISTORY_FILE = "data/atanalim_ebe_history.json";
-    const ATANALIM_HISTORY_URL = "https://raw.githubusercontent.com/MehmetGulenc/ebe-tercih-haritasi/main/" + ATANALIM_HISTORY_FILE;
+    const LIVE_FILES = "https://raw.githubusercontent.com/MehmetGulenc/ebe-tercih-haritasi/main/";
+    const ATANALIM_HISTORY_URL = LIVE_FILES + ATANALIM_HISTORY_FILE;
     const ATANALIM_ARCHIVE = "https://atanalim.com/saglik-bakanligi-atama-puanlari";
+    const ATANALIM_INSTITUTION_FILE = "data/atanalim_ebe_institutions.json";
     const ATANALIM_PERIODS = [...PERIODS, "2021/10", "2020/14"];
     const ATANALIM_PERMISSION = "Atanalım verileri, Atanalım’ın izniyle kullanılmaktadır.";
     const DENSITY_LEVELS = [
@@ -607,7 +684,14 @@
     const DENSITY_NO_DATA = "#e2e8f0";
     let atanalimHeatmap = null;
     let atanalimHistory = null;
-    let userScore = 78.52611, userRank = 3183, studentPct = 15, nonApplyPct = 12;
+    let atanalimInstitutions = null;
+    const CHOICE_KEY = "ebe_choices_v1";
+    const PROFILE_KEY = "ebe_candidate_v1";
+    const candidateProfile = readBrowserData(PROFILE_KEY, {});
+    let userScore = Number.isFinite(candidateProfile?.score) && candidateProfile.score >= 0 && candidateProfile.score <= 100 ? candidateProfile.score : null;
+    let userRank = Number.isSafeInteger(candidateProfile?.rank) && candidateProfile.rank > 0 ? candidateProfile.rank : null;
+    let examYear = Number.isSafeInteger(candidateProfile?.year) && candidateProfile.year >= 2000 && candidateProfile.year <= new Date().getFullYear() ? candidateProfile.year : null;
+    let studentPct = 15, nonApplyPct = 12;
     let groupFilter = "ALL"; // "ALL", "1" (1.Basamak), "2" (Hastane)
     let colorMode = "fit", scenarioKey = "base", selectedPeriod = "2025/5", hideSE = true;
     let selectedId = 26, activeTab = "insts", instTypeFilter = "ALL", instOnlyFit = false, detailPeriodFilter = "ALL";
@@ -615,9 +699,17 @@
     // Personal scorer weights (0..10)
     let weights = { soc: 8, rent: 7, trn: 9, safe: 8, fit: 9 };
 
-    let favorites = new Set(JSON.parse(localStorage.getItem("ebe_favs_v2") || "[]"));
-    let myChoices = JSON.parse(localStorage.getItem("ebe_choices_v1") || "[]");
-    let compareIds = JSON.parse(localStorage.getItem("ebe_cmp_v1") || "[26, 55, 17]");
+    let myChoices = [];
+    let choiceStorageBlocked = false;
+    try {
+      const stored = JSON.parse(localStorage.getItem(CHOICE_KEY) || "[]");
+      if (!Array.isArray(stored)) throw new Error("Geçersiz liste");
+      myChoices = stored.map(normalizeChoice).filter(Boolean).slice(0, 30);
+    } catch {
+      choiceStorageBlocked = true;
+    }
+    const savedCompare = readBrowserData("ebe_cmp_v1", []);
+    let compareIds = Array.isArray(savedCompare) ? [...new Set(savedCompare.filter(id => cityById.has(id)))].slice(0, 3) : [];
     let parsedKilavuz = [];
 
     let vb = { x: 0, y: 0, w: 1200, h: 560 }, isPanning = false, startPt = null;
@@ -631,9 +723,80 @@
     function fmtScore(v) { return v == null ? "—" : v.toFixed(2).replace(".", ","); }
     function rentRatio(c) { return Math.round(((c.rentMin + c.rentMax) / 2) / BASE_SALARY * 100); }
 
+    function readBrowserData(key, fallback) {
+      try {
+        return JSON.parse(localStorage.getItem(key) || "null") ?? fallback;
+      } catch {
+        return fallback;
+      }
+    }
+
+    function writeBrowserData(key, value) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+        return true;
+      } catch {
+        return false;
+      }
+    }
+
+    function normalizeChoice(choice) {
+      const city = cityById.get(choice?.pid);
+      if (!city || typeof choice.label !== "string" || !choice.label.trim() || choice.label.length > 500) return null;
+      return {
+        pid: city.id, city: city.name, label: choice.label.trim(),
+        predMin: Number.isFinite(choice.predMin) && choice.predMin >= 0 && choice.predMin <= 100 ? choice.predMin : null,
+        note: typeof choice.note === "string" ? choice.note.slice(0, 500) : "",
+        historyPeriod: ATANALIM_PERIODS.includes(choice.historyPeriod) ? choice.historyPeriod : null,
+      };
+    }
+
     function saveChoices() {
-      localStorage.setItem("ebe_choices_v1", JSON.stringify(myChoices));
+      choiceStorageBlocked = !writeBrowserData(CHOICE_KEY, myChoices);
       renderChoices();
+    }
+
+    function bindChoiceBackup() {
+      const picker = document.getElementById("choice-file");
+      const live = document.getElementById("choice-live");
+      document.getElementById("backup-choices").onclick = () => {
+        const blob = new Blob([JSON.stringify({ schema_version: 1, choices: myChoices }, null, 2)], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = `EbeRadar-tercihler-${istanbulToday()}.json`;
+        link.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      };
+      document.getElementById("restore-choices").onclick = () => picker.click();
+      picker.onchange = async () => {
+        const selected = picker.files[0];
+        if (!selected) return;
+        try {
+          if (selected.size > 100000) throw new Error("Dosya çok büyük");
+          const backup = JSON.parse(await selected.text());
+          if (backup?.schema_version !== 1 || !Array.isArray(backup.choices) ||
+              backup.choices.length < 1 || backup.choices.length > 30) throw new Error("Geçersiz yedek");
+          const restored = backup.choices.map(normalizeChoice);
+          if (restored.some(choice => !choice)) throw new Error("Geçersiz tercih");
+          if (myChoices.length && !confirm("Bu yedek mevcut tercih listesinin yerini alacak. Açılsın mı?")) return;
+          myChoices = restored;
+          saveChoices();
+          live.textContent = "Yedekteki tercihler açıldı.";
+        } catch {
+          live.textContent = "Yedek açılamadı. EbeRadar’dan indirilmiş bir tercih dosyası seç.";
+        } finally {
+          picker.value = "";
+        }
+      };
+      window.addEventListener("storage", event => {
+        if (event.storageArea !== localStorage || (event.key !== CHOICE_KEY && event.key !== null)) return;
+        const stored = readBrowserData(CHOICE_KEY, []);
+        if (!Array.isArray(stored)) return;
+        myChoices = stored.map(normalizeChoice).filter(Boolean).slice(0, 30);
+        choiceStorageBlocked = false;
+        renderChoices();
+      });
     }
     window.addChoice = (pid, label, predMin, note = "", historyPeriod = null, legacyLabel = label) => {
       const existing = myChoices.find(choice => choice.pid === pid && (choice.label === label || choice.label === legacyLabel));
@@ -662,7 +825,7 @@
         if (compareIds.length >= 3) compareIds.shift();
         compareIds.push(pid);
       }
-      localStorage.setItem("ebe_cmp_v1", JSON.stringify(compareIds));
+      writeBrowserData("ebe_cmp_v1", compareIds);
       document.getElementById("cmp-cnt").textContent = compareIds.length;
       renderDetail();
       if (activeTab === "compare") renderBottom();
@@ -682,7 +845,7 @@
       const mins = rows.map(r => r.mn).filter(v => v != null);
       const maxs = rows.map(r => r.mx).filter(v => v != null);
       const kont = rows.reduce((s, r) => s + r.q, 0);
-      const fitCount = rows.filter(r => r.mn != null && r.mn <= userScore).length;
+      const fitCount = userScore === null ? 0 : rows.filter(r => r.mn != null && r.mn <= userScore).length;
       return { count: rows.length, kont, min: mins.length ? Math.min(...mins) : null, max: maxs.length ? Math.max(...maxs) : null, fitCount, rows };
     }
 
@@ -698,12 +861,12 @@
       const baseMin = groupFilter === "1" ? fp.bm1 : (groupFilter === "2" ? fp.bmH : fp.bmA);
       const predMin = baseMin != null ? Math.max(63.0, baseMin + sc.scoreShift) : null;
       let chance = "Düşük", chanceBadge = "b-red";
-      if (predMin != null) {
+      if (predMin != null && userScore !== null) {
         const diff = userScore - predMin;
         if (diff >= 1.5) { chance = "Çok Güçlü"; chanceBadge = "b-green"; }
         else if (diff >= 0.2) { chance = "Güçlü"; chanceBadge = "b-green"; }
         else if (diff >= -0.8) { chance = "Sınırda"; chanceBadge = "b-yellow"; }
-      } else { chance = "Belirsiz"; chanceBadge = "b-gray"; }
+      } else { chance = userScore === null ? "Puanını gir" : "Belirsiz"; chanceBadge = "b-gray"; }
       const topU = fp.topU.filter(u => groupFilter === "ALL" || String(u.g) === String(groupFilter));
       return { est, lo, hi, predMin, chance, chanceBadge, topU };
     }
@@ -714,7 +877,7 @@
       const rentPct = rentRatio(c);
       const rentSc = Math.max(1, Math.min(5, 6 - (rentPct / 10)));
       let fitSc = 2.5;
-      if (fc.predMin != null) {
+      if (fc.predMin != null && userScore !== null) {
         const diff = userScore - fc.predMin;
         fitSc = diff >= 2 ? 5 : (diff >= 0.5 ? 4.3 : (diff >= -0.5 ? 3.2 : (diff >= -1.5 ? 2 : 1)));
       }
@@ -726,7 +889,8 @@
     function getFitInfo(city, stats) {
       if (city.exclude) return { code:"exclude", label:"⛔ Hariç (İstanbul)", badge:"b-gray", fill:"#94a3b8" };
       if (!stats.count || stats.min == null) return { code:"none", label:"⚪ Bu Filtrede Yok", badge:"b-gray", fill:"#e2e8f0" };
-      if (userScore >= stats.max) return { code:"allfit", label:`Puan ≥ taban (${stats.fitCount}/${stats.count})`, badge:"b-green", fill:"#73c7aa" };
+      if (userScore === null) return { code:"unscored", label:"Geçmiş yerleştirme kaydı var", badge:"b-gray", fill:"#b8c6e7" };
+      if (userScore >= Math.max(...stats.rows.map(row => row.mn).filter(Number.isFinite))) return { code:"allfit", label:`Puan ≥ taban (${stats.fitCount}/${stats.count})`, badge:"b-green", fill:"#73c7aa" };
       if (stats.fitCount > 0) return { code:"partial", label:`Kısmi uyum (${stats.fitCount}/${stats.count})`, badge:"b-yellow", fill:"#f4d986" };
       return { code:"hard", label:`Geçmiş taban ≥ ${fmtScore(stats.min)}`, badge:"b-red", fill:"#e9a0a5" };
     }
@@ -746,44 +910,69 @@
       return `<a href="${ATANALIM_HEATMAP_URL}" target="_blank" rel="noopener noreferrer">Atanalım Yığılma Haritası</a> · ${escText(date)}. ${ATANALIM_PERMISSION}`;
     }
 
-    function renderDensityCard(cityId, compact = false) {
-      if (!atanalimHeatmap) return "";
-      const text = densityText(cityId) || "Bu il için oran yayımlanmamış.";
-      return `<div class="atanalim-summary">
-        <h4>Atanalım · Ebe tercih yoğunluğu</h4>
-        <p><strong>${text}</strong></p>
-        ${compact ? "" : `<p>Temsili kılavuz simülasyonu. Atanma olasılığını göstermez.</p><p class="atanalim-note">${densityAttribution()}</p>`}
-      </div>`;
-    }
-
     function atanalimArchiveUrl(period, city) {
       const filters = new URLSearchParams({ period: `KPSS-${period}`, education_level: "lisans", title: "EBE" });
       if (city) filters.set("city", city);
       return `${ATANALIM_ARCHIVE}?${filters}`;
     }
 
+    function formatRankRange(range) {
+      if (!range) return "Tahmin yayımlanmamış";
+      const [year, low, high] = range;
+      const number = value => value.toLocaleString("tr-TR");
+      const ranks = low === high ? number(low) : `${number(low)}–${number(high)}`;
+      return `${year} KPSS · ${ranks}`;
+    }
+
+    function comparisonFacts(city) {
+      const stats = getCityStats(city.id);
+      const chosen = selectedPeriod === "ALL" ? PERIODS[0] : selectedPeriod;
+      const cityKey = city.name.toLocaleUpperCase("tr-TR");
+      const range = atanalimHistory?.[chosen]?.cities[cityKey];
+      const rank = !atanalimHistory ? "Veri alınamadı" : range === undefined ? "İl kaydı yok" : formatRankRange(range);
+      const archive = atanalimArchiveUrl(chosen, range === undefined ? null : cityKey);
+      const density = atanalimHeatmap ? densityText(city.id) || "Oran yayımlanmamış" : "Veri alınamadı";
+      return `<dl class="comparison-facts">
+        <div><dt>ÖSYM · Geçmiş taban ve kontenjan<br>${selectedPeriod === "ALL" ? "Son 6 dönem" : "KPSS-" + selectedPeriod}</dt>
+        <dd>${stats.min === null ? "Taban yok" : fmtScore(stats.min)} · ${stats.kont.toLocaleString("tr-TR")} kontenjan</dd></div>
+        <div><dt>Atanalım · İl geneli tahmini kapanış<br>KPSS-${chosen}</dt>
+        <dd><a href="${escText(archive)}" target="_blank" rel="noopener noreferrer">${rank}</a></dd></div>
+        <div><dt>Atanalım · İl geneli simülasyon yoğunluğu${atanalimHeatmap ? "<br>" + escText(fmtDate(atanalimHeatmap.date)) : ""}</dt>
+        <dd><a href="${ATANALIM_HEATMAP_URL}" target="_blank" rel="noopener noreferrer">${density}</a></dd></div>
+      </dl><p class="atanalim-note">Kapanış sırası geçmişe ait tahmindir. Yoğunluk, temsili Atanalım simülasyonundan gelir.</p>`;
+    }
+
+    function institutionNameKey(name) {
+      return norm(name)
+        .replace(/\s*\/\s*[a-z .-]+\s*\/\s*(?:sb[- ]*)?(?:tasra|merkez)\s*$/, "")
+        .replace(/^(?:t\s*\.\s*c\s*\.\s*)?saglik bakanligi\s+/, "")
+        .replace(/[^a-z0-9]/g, "");
+    }
+
+    function institutionKey(period, city, name, slots, base, upper) {
+      return [period, institutionNameKey(city), institutionNameKey(name), slots, base, upper].join("|");
+    }
+
+    function institutionEstimate(row) {
+      return atanalimInstitutions?.matches.get(institutionKey(row.p, cityById.get(row.pid).name, row.k, row.q, row.mn, row.mx));
+    }
+
+    function institutionSource(entry) {
+      return `<span class="institution-estimate">Atanalım tahmini sıra · <a href="${ATANALIM_ARCHIVE}/kayit/${entry.id}" target="_blank" rel="noopener noreferrer">${formatRankRange(entry.range)}</a></span>`;
+    }
+
     function renderAtanalimHistory(city) {
       if (!atanalimHistory) return "";
       const cityKey = city.name.toLocaleUpperCase("tr-TR");
-      const describe = (range) => {
-        if (range === undefined) return "İl kaydı yok";
-        if (range === null) return "Tahmin yayımlanmamış";
-        const [year, low, high] = range;
-        const number = value => value.toLocaleString("tr-TR");
-        const ranks = low === high ? number(low) : `${number(low)}–${number(high)}`;
-        return `${year} KPSS · ${ranks}`;
-      };
-      const current = selectedPeriod === "ALL"
-        ? "8 atama dönemi"
-        : `KPSS-${selectedPeriod} · ${describe(atanalimHistory[selectedPeriod].cities[cityKey])}`;
+
       const rows = ATANALIM_PERIODS.map(period => {
         const range = atanalimHistory[period].cities[cityKey];
         const url = atanalimArchiveUrl(period, range === undefined ? null : cityKey);
-        return `<tr><td><a href="${escText(url)}" target="_blank" rel="noopener noreferrer">KPSS-${period}</a></td><td>${describe(range)}</td></tr>`;
+        return `<tr><td><a href="${escText(url)}" target="_blank" rel="noopener noreferrer">KPSS-${period}</a></td><td>${range === undefined ? "İl kaydı yok" : formatRankRange(range)}</td></tr>`;
       }).join("");
       const open = document.getElementById("atanalim-city-history")?.open ? "open" : "";
       return `<details class="atanalim-summary" id="atanalim-city-history" ${open}>
-        <summary><strong>Atanalım · Tahmini EBE kapanış sırası</strong><span>${current}</span></summary>
+        <summary><strong>Atanalım · Sekiz dönemin kapanış sıraları</strong></summary>
         <p class="atanalim-note">İl geneline ait geçmiş tahminler. Her aralık, yanında belirtilen KPSS yılına aittir.</p>
         <div class="period-strip"><table>
           <thead><tr><th scope="col">Atama dönemi</th><th scope="col">Tahmini kapanış sırası</th></tr></thead>
@@ -842,7 +1031,10 @@
         ...DENSITY_LEVELS.map(([, color, label]) => [color, label]),
         [DENSITY_NO_DATA, "Veri yok"],
       ] : legends[colorMode] || legends.fit;
-      const legend = entries
+      const displayed = colorMode === "fit" && userScore === null
+        ? [["#b8c6e7", "Geçmiş yerleştirme kaydı var"], ["#e2e8f0", "Dönemde kayıt yok"], ["#94a3b8", "İstanbul (hariç)"]]
+        : entries;
+      const legend = displayed
         .map(([c, t]) => `<span class="legend-item"><span class="swatch" style="background:${c}"></span>${t}</span>`).join("");
       document.getElementById("map-legend").innerHTML = legend + (isDensity
         ? `<div class="atanalim-note">Başvuru/kontenjan · Temsili kılavuz simülasyonu. ${densityAttribution()}</div>`
@@ -932,11 +1124,9 @@
       const c = cityById.get(selectedId);
       const stB1 = getCityStats(c.id, "ALL", "1");
       const stH = getCityStats(c.id, "ALL", "2");
-      const stCur = getCityStats(c.id, selectedPeriod, groupFilter);
-      const fit = getFitInfo(c, stCur);
+
       const fc = getProvForecast(c.id);
       const sc = SCENARIOS[scenarioKey];
-      const ps = getPersonalScore(c);
       const rr = rentRatio(c);
       const isCmp = compareIds.includes(c.id);
 
@@ -975,8 +1165,17 @@
       const instRows = getRowsForCity(c.id, detailPeriodFilter, groupFilter)
         .slice().sort((a, b) => (PERIODS.indexOf(a.p) - PERIODS.indexOf(b.p)) || ((a.mn || 999) - (b.mn || 999)));
 
-      const instHtml = instRows.length ? instRows.map(r => {
-        const ok = r.mn != null && r.mn <= userScore;
+      const olderPeriod = ATANALIM_PERIODS.includes(detailPeriodFilter) && !PERIODS.includes(detailPeriodFilter);
+      const olderRows = olderPeriod ? (atanalimInstitutions?.byCity.get(c.id)?.filter(row => row.p === detailPeriodFilter) || []) : [];
+      const instHtml = olderPeriod ? (olderRows.length ? olderRows.map(entry => `
+        <div class="inst-row">
+          <div class="inst-name">${escText(entry.name)}</div>
+          <div class="inst-meta"><span>Kontenjan <strong>${entry.slots}</strong></span><span>Taban <strong>${fmtScore(entry.base)}</strong></span></div>
+          ${institutionSource(entry)}
+          <button class="btn btn-sm" type="button" data-archive-choice="${entry.id}">Listeme ekle</button>
+        </div>`).join("") : '<p class="record-note">Bu il ve dönem için Atanalım kurum kaydı yok.</p>') : instRows.length ? instRows.map(r => {
+        const ok = userScore !== null && r.mn != null && r.mn <= userScore;
+        const atanalim = institutionEstimate(r);
         return `
           <div class="inst-row">
             <div class="inst-name">${r.k}</div>
@@ -986,9 +1185,10 @@
               <span>Kont: <strong>${r.q}</strong></span>
               <span>Taban: <strong>${fmtScore(r.mn)}</strong></span>
               <span>Tavan: <strong>${fmtScore(r.mx)}</strong></span>
-              <span class="badge ${ok ? "b-green" : "b-gray"}">${r.mn == null ? "Taban yok" : ok ? "Puanın ≥ taban" : "Puanın < taban"}</span>
-              <button class="btn btn-sm" onclick="addHistoricalChoice(${OSYM_ROWS.indexOf(r)})">+Ekle</button>
+              <span class="badge ${ok ? "b-green" : "b-gray"}">${r.mn == null ? "Taban yok" : userScore === null ? "Geçmiş taban" : ok ? "Puanın ≥ taban" : "Puanın < taban"}</span>
+              <button type="button" class="btn btn-sm" onclick="addHistoricalChoice(${OSYM_ROWS.indexOf(r)})">Listeme ekle</button>
             </div>
+            ${atanalim ? institutionSource(atanalim) : ""}
           </div>
         `;
       }).join("") : `<div style="padding:12px;text-align:center;color:var(--muted);font-size:0.8rem;">Bu filtrede kayıt yok.</div>`;
@@ -999,38 +1199,34 @@
             <div class="detail-title">
               <span class="plate">${String(c.id).padStart(2,"0")}</span>
               <h2>${c.name}</h2>
-              <span class="badge b-teal">🏆 ${ps}/100</span>
-            </div>
-            <div style="margin-top:5px;display:flex;gap:5px;flex-wrap:wrap;">
-              <span class="badge ${fit.badge}">${fit.label}</span>
             </div>
           </div>
           <div class="detail-actions">
             <button class="btn btn-sm" onclick="askAboutCity()">Danış</button>
-            <button class="btn btn-sm ${isCmp?'teal-active':''}" onclick="toggleCompare(${c.id})">${isCmp?"Kıyasta":"Kıyasla"}</button>
+            <button type="button" class="btn btn-sm ${isCmp?'teal-active':''}" onclick="toggleCompare(${c.id})" aria-pressed="${isCmp}">${isCmp ? "Karşılaştırmada" : "Karşılaştır"}</button>
+            ${compareIds.length ? `<button type="button" class="btn btn-sm" onclick="showTab('compare', true)">Karşılaştırmayı aç</button>` : ""}
           </div>
         </div>
 
         <div class="detail-body">
-          <div class="kpi-grid">
-            <div class="kpi"><div class="kl">Sitedeki kira tahmini</div><div class="kv">${c.rentMin.toLocaleString("tr-TR")}–${c.rentMax.toLocaleString("tr-TR")} ₺</div><div class="ks">85 bin ₺ maaşın ~<strong>%${rr}</strong>'i kiraya gider</div></div>
-            <div class="kpi"><div class="kl">Yeni Alım Tahmini (${sc.key==="base"?"Baz":sc.key==="low"?"Dar":"Geniş"})</div><div class="kv">${fc.lo}–${fc.hi} kont. (~${fmtScore(fc.predMin)})</div><div class="ks"><span class="badge ${fc.chanceBadge}">${fc.chance}</span></div></div>
-          </div>
-
-          ${renderDensityCard(c.id)}
+          <div>${comparisonFacts(c)}</div>
           ${renderAtanalimHistory(c)}
           <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:5px;">
-              <span class="g-label">${c.name} · Geçmiş ÖSYM kayıtları (${instRows.length})</span>
+              <span class="g-label">${olderPeriod ? "Atanalım kurum arşivi" : "Geçmiş ÖSYM kurumları"} (${olderPeriod ? olderRows.length : instRows.length})</span>
               <select id="detail-period-sel" aria-label="İl kayıtlarının dönemi" class="btn" style="padding:3px 7px;font-size:0.73rem;">
                 <option value="ALL" ${detailPeriodFilter==="ALL"?"selected":""}>Tüm 6 Dönem</option>
-                ${PERIODS.map(p => `<option value="${p}" ${detailPeriodFilter===p?"selected":""}>KPSS-${p}</option>`).join("")}
+                ${ATANALIM_PERIODS.map(p => `<option value="${p}" ${detailPeriodFilter===p?"selected":""}>KPSS-${p}${PERIODS.includes(p) ? "" : " · Atanalım"}</option>`).join("")}
               </select>
             </div>
             <div class="city-inst-list">${instHtml}</div>
           </div>
           <details class="detail-extra" ${document.getElementById("detail-analysis")?.open ? "open" : ""} id="detail-analysis">
-            <summary>Şehir bilgileri ve dönem geçmişi</summary>
+            <summary>Şehir bilgileri ve alım senaryosu</summary>
+            <div class="kpi-grid">
+              <div class="kpi"><div class="kl">Sitedeki kira tahmini</div><div class="kv">${c.rentMin.toLocaleString("tr-TR")}–${c.rentMax.toLocaleString("tr-TR")} ₺</div><div class="ks">85 bin ₺ maaşın yaklaşık %${rr}’i</div></div>
+              <div class="kpi"><div class="kl">Varsayımsal yeni alım · ${sc.name}</div><div class="kv">${fc.lo}–${fc.hi} kontenjan · yaklaşık ${fmtScore(fc.predMin)} taban</div><div class="ks">EbeRadar senaryo hesabı.</div></div>
+            </div>
             <div class="group">
               ${c.yht?'<span class="badge b-blue">🚄 YHT</span>':''}
               ${c.air?'<span class="badge b-blue">✈️ Havalimanı</span>':''}
@@ -1061,12 +1257,32 @@
         </div>
       `;
       document.getElementById("detail-period-sel").onchange = e => { detailPeriodFilter = e.target.value; renderDetail(); };
+      document.querySelectorAll("[data-archive-choice]").forEach(button => {
+        button.onclick = () => {
+          const entry = olderRows.find(row => row.id === Number(button.dataset.archiveChoice));
+          if (entry) addChoice(c.id, entry.name, entry.base, "Atanalım arşivi", entry.p);
+        };
+      });
     }
 
     // Audit & 30-choice builder
+    function estimateForChoice(choice) {
+      if (!atanalimInstitutions || !choice.historyPeriod) return "";
+      const official = choiceResultHistory(choice).find(row => row.p === choice.historyPeriod);
+      const candidateName = institutionNameKey(choice.label);
+      const older = atanalimInstitutions.byCity.get(choice.pid)?.filter(row =>
+        row.p === choice.historyPeriod && institutionNameKey(row.name) === candidateName);
+      const entry = official ? institutionEstimate(official) : older?.length === 1 ? older[0] : null;
+      return entry ? institutionSource(entry) : "";
+    }
+
     function renderChoices() {
       document.getElementById("slot-cnt").textContent = myChoices.length;
       const area = document.getElementById("choice-list");
+      document.getElementById("backup-choices").disabled = myChoices.length === 0;
+      document.getElementById("choice-storage").textContent = choiceStorageBlocked
+        ? "Bu tarayıcıda otomatik kayıt kullanılamıyor. Listeyi korumak için yedek indir."
+        : myChoices.length ? "Bu tarayıcıya kaydedildi. Başka cihazda açmak için yedek indir." : "Eklediğin tercihler bu tarayıcıya kaydedilir.";
       if (!myChoices.length) {
         area.innerHTML = `<div class="choice-empty"><p>Haritadan bir il seçip bir kurumu ekleyerek başla.</p>
           <a href="#records" class="btn" data-open-institutions>Kurumları gör</a></div>
@@ -1078,7 +1294,7 @@
         <div class="slot-list">${myChoices.map((choice, index) => `
           <div class="slot-item">
             <div class="slot-body"><span class="slot-num">${index + 1}</span>
-              <div><strong>${escText(choice.city)}</strong><p>${escText(choice.label)}</p><small>${choice.historyPeriod ? `${escText(choice.historyPeriod)} tabanı` : "Puan referansı"} ${fmtScore(Number.isFinite(choice.predMin) ? choice.predMin : null)}</small></div>
+              <div><strong>${escText(choice.city)}</strong><p>${escText(choice.label)}</p><small>${choice.historyPeriod ? `${escText(choice.historyPeriod)} geçmiş tabanı` : "Puan referansı"} ${fmtScore(Number.isFinite(choice.predMin) ? choice.predMin : null)}</small>${estimateForChoice(choice)}${guideForChoice(choice)}</div>
             </div>
             <div class="slot-buttons">
               <button class="btn btn-sm" onclick="moveChoice(${index},-1)" aria-label="${index + 1}. tercihi yukarı taşı" ${index === 0 ? "disabled" : ""}>↑</button>
@@ -1105,9 +1321,9 @@
     }
 
     window.fillMixedSample = () => {
+      if (myChoices.length) return;
       const sc = SCENARIOS[scenarioKey];
       const favIds = [26, 55, 17, 20, 10, 9, 45, 14, 22, 61, 32, 59, 33, 7, 16];
-      myChoices = [];
       // First ASM/1.Basamak from top comfortable cities, then backup District Hospitals
       favIds.slice(0, 12).forEach(pid => {
         const c = cityById.get(pid);
@@ -1183,6 +1399,10 @@
       if (activeTab === "strategy") {
         wrap.innerHTML = "";
         const sc = SCENARIOS[scenarioKey];
+        if (userRank === null) {
+          custom.innerHTML = '<p class="record-note">Sıralama simülatörünü açmak için <a href="#profilim">ÖSYM branş sıranı gir</a>.</p>';
+          return;
+        }
         const effRank = Math.round(userRank * (1 - studentPct/100) * (1 - nonApplyPct/100));
         custom.innerHTML = `
           <div class="sim-panel">
@@ -1244,27 +1464,22 @@
         wrap.innerHTML = "";
         const items = compareIds.map(id => cityById.get(id)).filter(Boolean);
         custom.innerHTML = `
-          <div style="padding:12px 16px 0;font-size:0.81rem;color:var(--muted);">Haritadan herhangi bir il seçip sağ üstteki <strong>"⚖️ Kıyasla"</strong> butonuna basarak en fazla 3 ili yan yana kıyaslayabilirsiniz.</div>
+          <p class="record-note">${items.length ? "İlleri aynı dönem ve kurum filtresiyle yan yana incele." : "Bir il seçip Karşılaştır düğmesine bas. En fazla üç il ekleyebilirsin."}</p>
           <div class="compare-grid">
             ${items.map(c => {
-              const st1 = getCityStats(c.id, "ALL", "1"), stH = getCityStats(c.id, "ALL", "2");
-              const fc = getProvForecast(c.id), ps = getPersonalScore(c), rr = rentRatio(c);
+
               return `
                 <div class="cmp-card">
                   <div style="display:flex;justify-content:space-between;align-items:center;">
-                    <h3 style="font-size:1.15rem;">${c.name} <span class="badge b-teal">🏆 ${ps}/100</span></h3>
+                    <h3>${c.name}</h3>
                     <button class="btn btn-sm" onclick="toggleCompare(${c.id})" style="color:var(--red);">Çıkar</button>
                   </div>
-                  <div style="font-size:0.81rem;"><strong>🔮 Yeni Alım Tahmini:</strong> ${fc.lo}–${fc.hi} kont. (Taban ~${fmtScore(fc.predMin)})</div>
-                  <div style="font-size:0.81rem;"><strong>🏥 6 Dönem Toplam:</strong> ${st1.kont} 1. Basamak + ${stH.kont} Hastane</div>
-                  ${renderDensityCard(c.id, true)}
-                  <div style="font-size:0.81rem;"><strong>🏠 Kira / Maaş:</strong> ${c.rentMin.toLocaleString("tr-TR")}–${c.rentMax.toLocaleString("tr-TR")} ₺ (<strong>%${rr}</strong>)</div>
-                  <div style="font-size:0.81rem;"><strong>📍 Hizmet Bölgesi:</strong> ${c.region}. Bölge (~${c.hp} puan/yıl)</div>
-                  <div style="font-size:0.81rem;"><strong>🛡️ Güvenlik:</strong> ${"★".repeat(c.safety)} (${c.safetyText})</div>
-                  <div style="font-size:0.81rem;"><strong>🚄 Ulaşım &amp; İklim:</strong> ${c.yht?"YHT, ":""}${c.air?"Havalimanı, ":""}${c.rail?"Raylı Sistem, ":""}${c.clim}</div>
-                  <div style="font-size:0.8rem;color:var(--text-2);"><strong>🚌 Detay:</strong> ${c.transport}</div>
-                  <div style="font-size:0.8rem;color:var(--text-2);"><strong>☕ Sosyal:</strong> ${c.social}</div>
-                  <div style="font-size:0.79rem;color:var(--text-2);"><strong>💬 Hastane Yorumu:</strong> ${c.hComment}</div>
+                  ${comparisonFacts(c)}
+                  <details class="detail-extra"><summary>Yaşam ve ulaşım</summary>
+                    <p>Sitedeki kira tahmini ${c.rentMin.toLocaleString("tr-TR")}–${c.rentMax.toLocaleString("tr-TR")} ₺</p>
+                    <p>${c.transport}</p><p>${c.social}</p>
+                  </details>
+                  <button class="btn btn-sm" type="button" onclick="selectCity(${c.id}); document.getElementById('detail-panel').scrollIntoView({behavior:'smooth'})">Kurumları incele</button>
                 </div>
               `;
             }).join("")}
@@ -1373,17 +1588,18 @@
           <tbody>
             ${rows.length ? rows.slice(0, 400).map(r => {
               const c = cityById.get(r.pid);
-              const ok = r.mn != null && r.mn <= userScore;
+              const atanalim = institutionEstimate(r);
+              const ok = userScore !== null && r.mn != null && r.mn <= userScore;
               return `
                 <tr data-id="${r.pid}">
                   <td><span class="badge b-blue">${r.p}</span></td>
                   <td><strong>${c.name}</strong></td>
-                  <td>${r.k}${r.se?' <span class="badge b-gray">Köy S.Evi</span>':''}</td>
+                  <td>${r.k}${r.se?' <span class="badge b-gray">Köy S.Evi</span>':''}${atanalim ? institutionSource(atanalim) : ""}</td>
                   <td><span class="badge ${r.g===1?'b-teal':'b-purple'}">${r.t}</span></td>
                   <td data-label="Kontenjan"><strong>${r.q}</strong></td>
                   <td data-label="Taban"><strong>${fmtScore(r.mn)}</strong></td>
                   <td data-label="Tavan">${fmtScore(r.mx)}</td>
-                  <td><span class="badge ${ok?'b-green':'b-gray'}">${r.mn == null ? "Taban yok" : ok ? "Puanın ≥ taban" : "Puanın < taban"}</span></td>
+                  <td><span class="badge ${ok?'b-green':'b-gray'}">${r.mn == null ? "Taban yok" : userScore === null ? "Geçmiş taban" : ok ? "Puanın ≥ taban" : "Puanın < taban"}</span></td>
                   <td><button class="btn btn-sm" onclick="event.stopPropagation();addHistoricalChoice(${OSYM_ROWS.indexOf(r)})">+Ekle</button></td>
                 </tr>
               `;
@@ -1478,8 +1694,48 @@
     document.getElementById("scenario-select").onchange = e => { scenarioKey = e.target.value; updateMap(); renderDetail(); renderBottom(); };
     document.getElementById("period-select").onchange = e => { selectedPeriod = e.target.value; detailPeriodFilter = selectedPeriod; updateMap(); renderDetail(); renderBottom(); };
     document.getElementById("chk-hide-se").onchange = e => { hideSE = e.target.checked; updateMap(); renderDetail(); renderBottom(); };
-    document.getElementById("score-input").oninput = e => { const v = parseFloat(e.target.value); if (!isNaN(v)) { userScore = v; document.getElementById("hdr-score").textContent = v.toFixed(5).replace(".",","); updateMap(); renderDetail(); renderBottom(); } };
-    document.getElementById("rank-input").oninput = e => { const v = parseInt(e.target.value,10); if (!isNaN(v)&&v>0) { userRank = v; document.getElementById("hdr-rank").textContent = v.toLocaleString("tr-TR")+". Sıra"; if (activeTab==="strategy") renderBottom(); } };
+    function bindCandidateProfile() {
+      const score = document.getElementById("score-input");
+      const rank = document.getElementById("rank-input");
+      const year = document.getElementById("exam-year");
+      const status = document.getElementById("candidate-status");
+      const fitCheckbox = document.getElementById("chk-inst-fit");
+      for (let value = new Date().getFullYear(); value >= 2000; value--) year.add(new Option(String(value), String(value)));
+      score.value = userScore === null ? "" : String(userScore).replace(".", ",");
+      rank.value = userRank ?? "";
+      year.value = examYear ?? "";
+      fitCheckbox.disabled = userScore === null;
+      let refresh;
+      const save = () => {
+        const scoreText = score.value.trim().replace(",", ".");
+        const points = /^\d{1,3}(?:\.\d{1,5})?$/.test(scoreText) ? Number(scoreText) : null;
+        const rankText = rank.value.trim().replace(/\./g, "");
+        const position = /^[1-9]\d{0,7}$/.test(rankText) ? Number(rankText) : null;
+        score.setAttribute("aria-invalid", String(Boolean(scoreText) && (points === null || points > 100)));
+        rank.setAttribute("aria-invalid", String(Boolean(rankText) && position === null));
+        userScore = points !== null && points <= 100 ? points : null;
+        userRank = position;
+        examYear = year.value ? Number(year.value) : null;
+        if (userScore === null) {
+          instOnlyFit = false;
+          fitCheckbox.checked = false;
+        }
+        fitCheckbox.disabled = userScore === null;
+        const saved = writeBrowserData(PROFILE_KEY, { score: userScore, rank: userRank, year: examYear });
+        status.textContent = score.getAttribute("aria-invalid") === "true" || rank.getAttribute("aria-invalid") === "true"
+          ? "KPSS puanını 0 ile 100 arasında, sıranı pozitif bir tam sayı olarak gir."
+          : saved ? "Bilgilerin bu tarayıcıya kaydedildi." : "Bu tarayıcı bilgileri kaydedemedi.";
+        clearTimeout(refresh);
+        refresh = setTimeout(() => {
+          updateMap();
+          renderDetail();
+          renderBottom();
+        }, 120);
+      };
+      score.addEventListener("input", save);
+      rank.addEventListener("input", save);
+      year.addEventListener("change", save);
+    }
     document.getElementById("global-search").oninput = () => {
       const q = norm(document.getElementById("global-search").value);
       if (q.length >= 2) { const hit = META.find(c => norm(c.name).startsWith(q)); if (hit) { selectedId = hit.id; renderDetail(); updateMap(); } }
@@ -1585,7 +1841,9 @@
     }
     // İstanbul takvim günü farkı: bitiş bugünse 0, dünse -1, yarınsa 1.
     function istanbulToday(now) {
-      return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Istanbul", year: "numeric", month: "2-digit", day: "2-digit" }).format(now || new Date());
+      const parts = new Intl.DateTimeFormat("en", { timeZone: "Europe/Istanbul", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now || new Date());
+      const date = Object.fromEntries(parts.map(({ type, value }) => [type, value]));
+      return `${date.year}-${date.month}-${date.day}`;
     }
     function dayDiff(iso, now) {
       const m = has(iso) ? String(iso).match(/^(\d{4})-(\d{2})-(\d{2})/) : null;
@@ -1659,6 +1917,77 @@
       const txt = await res.text();
       try { return JSON.parse(txt); } catch (e) { throw new Error("Geçersiz JSON"); }
     }
+    async function loadPublishedData(file, validate) {
+      if (location.hostname === "mehmetgulenc.github.io") {
+        try {
+          const live = await loadJson(LIVE_FILES + file);
+          if (validate(live)) return live;
+        } catch {
+          // The last deployed copy is available when GitHub Raw is unreachable.
+        }
+      }
+      const bundled = await loadJson(file);
+      if (!validate(bundled)) throw new Error("Beklenmeyen veri biçimi");
+      return bundled;
+    }
+
+    function currentGuides() {
+      const today = istanbulToday();
+      return liveRecords().filter(record => {
+        const window = record.action_window;
+        return record.verified === true && record.document_type === "tercih_kilavuzu" &&
+          prioOf(record) === "P0" && Number(record.midwife_positions) > 0 && safeGovUrl(record.source_url) &&
+          /^\d{4}-\d{2}-\d{2}$/.test(window?.start) && /^\d{4}-\d{2}-\d{2}$/.test(window?.end) &&
+          window.start <= window.end && window.end >= today;
+      }).sort((a, b) => (a.action_window.start > today) - (b.action_window.start > today) ||
+        a.action_window.end.localeCompare(b.action_window.end));
+    }
+
+    function guideTableUrl(record) {
+      const table = record?.evidence?.find(item => item?.doc_type === "pdf" &&
+        /tablo[ _-]*3/.test(norm(item.doc_title)) && safeGovUrl(item.url));
+      return safeGovUrl(table?.url || record?.source_url);
+    }
+
+    function guideForChoice(choice) {
+      const [record] = currentGuides();
+      const url = guideTableUrl(record);
+      if (!url) return "";
+      return `<a class="btn btn-sm choice-guide-link" href="${escText(url)}" target="_blank" rel="noopener noreferrer" aria-label="${escText(choice.label)} için resmî kurum kodunu ve koşulları kontrol et">Kodu ve koşulları kontrol et ↗</a>`;
+    }
+
+    function renderStartStatus() {
+      const root = document.getElementById("start-status");
+      const links = document.getElementById("start-links");
+      const today = istanbulToday();
+      const guides = currentGuides();
+      const scanDate = radarStatus?.updated_at || radarFeed?.updated_at;
+      const health = radarStatus?.sources?.some(source => source.id === "yhgm_duyurular" && source.state === "ok");
+      const osym = radarStatus?.sources?.some(source => source.id === "osym_kilavuzlar" && source.state === "ok");
+      const age = Date.now() - Date.parse(scanDate);
+      const currentScan = radarStatus?.scan_ok && health && osym && age >= 0 && age < 24 * 60 * 60 * 1000;
+      const guide = guides[0];
+      let headline = currentScan && radarFeed ? "Açık ebelik başvurusu doğrulanmadı" : "Başvuru durumu teyit bekliyor";
+      let detail = scanDate ? `Son kaynak taraması ${fmtDate(scanDate)}.` : "Güncel durum için resmî duyuruları kontrol et.";
+      if (guide) {
+        const { start, end } = guide.action_window;
+        const dateInfo = start > today ? `Başlangıç ${fmtDate(start)}.` : "";
+        headline = start > today ? "Ebelik tercih takvimi yayımlandı" : end === today ? "Ebelik tercihlerinde son gün" : "Ebelik tercihleri başladı";
+        detail = `${dateInfo} Son gün ${fmtDate(end)}. Saati ve koşulları kılavuzdan kontrol et.`.trim();
+      }
+      root.replaceChildren(el("strong", { text: headline }), el("p", { text: detail }));
+      if (guides.length > 1) {
+        root.append(el("p", { text: `Doğrulanmış ${guides.length} tercih duyurusu var.` }));
+      }
+      const officialLinks = guides.map(item => govLink(guideTableUrl(item), item.facts?.period
+        ? `KPSS-${item.facts.period} kılavuzu` : "Resmî kılavuz"));
+      const radar = el("button", { type: "button", class: "btn btn-sm", text: "Son gelişmeler", onclick: () => showTab("radar", true) });
+      const ais = guide?.action_window.start <= today ? govLink("https://ais.osym.gov.tr/", "ÖSYM AİS’e git") : null;
+      links.replaceChildren(...officialLinks.filter(Boolean), ...[ais].filter(Boolean),
+        govLink("https://www.osym.gov.tr/SinavGrubu/Menu/335", "ÖSYM duyuruları"),
+        govLink("https://yhgm.saglik.gov.tr/TR-10084/duyurular.html", "Bakanlık duyuruları"), radar);
+    }
+
     function renderAtanalimBranch(summary) {
       const indicators = [
         ["Atanalım’daki aday", summary?.candidates],
@@ -1705,10 +2034,45 @@
           if (!validAtanalimHistory(data)) continue;
           atanalimHistory = data.periods;
           renderDetail();
+          if (activeTab === "compare") renderBottom();
           return;
         } catch {
           // The bundled copy can serve the same archive if the live file is unavailable.
         }
+      }
+    }
+
+    async function loadAtanalimInstitutions() {
+      try {
+        const data = await loadPublishedData(ATANALIM_INSTITUTION_FILE, payload =>
+          payload?.schema_version === 1 && payload.branch === "EBE" &&
+          payload.source_url === ATANALIM_ARCHIVE + "/brans/ebe" && Array.isArray(payload.rows));
+        const cities = new Map(META.map(city => [norm(city.name), city]));
+        const matches = new Map();
+        const byCity = new Map();
+        for (const row of data.rows) {
+          if (!Array.isArray(row) || row.length !== 8) continue;
+          const [id, p, province, name, slots, base, upper, range] = row;
+          if (typeof province !== "string" || typeof name !== "string" || !name || !Number.isSafeInteger(id) || id < 1 ||
+              !ATANALIM_PERIODS.includes(p) || !Number.isSafeInteger(slots) || slots < 0 ||
+              ![base, upper].every(score => score === null || Number.isFinite(score) && score >= 0 && score <= 100) ||
+              range !== null && (!Array.isArray(range) || range.length !== 3 || !range.every(Number.isSafeInteger) ||
+                range[0] < 2000 || range[0] > Number(p.slice(0, 4)) || range[1] < 1 || range[2] < range[1])) continue;
+          const city = cities.get(norm(province));
+          if (!city) continue;
+          const entry = { id, p, name, slots, base, upper, range };
+          const key = institutionKey(p, city.name, name, slots, base, upper);
+          matches.set(key, matches.has(key) ? null : entry);
+          if (!byCity.has(city.id)) byCity.set(city.id, []);
+          byCity.get(city.id).push(entry);
+        }
+        if (!matches.size) return;
+        atanalimInstitutions = { matches, byCity };
+        renderDetail();
+        renderChoices();
+        if (activeTab === "insts") renderBottom();
+      } catch {
+        // Keep verified ÖSYM records usable when this supplementary archive is unavailable.
       }
     }
 
@@ -1737,8 +2101,13 @@
     }
 
     async function loadRadarData() {
-      const jobs = [["feed", "./data/radar_feed.json"], ["archive", "./data/official_archive.json"], ["status", "./data/source_status.json"], ["hosp", "./data/future_hospitals.json"]];
-      const results = await Promise.allSettled(jobs.map(([, u]) => loadJson(u)));
+      const jobs = [
+        ["feed", "data/radar_feed.json", data => Array.isArray(data?.live_items)],
+        ["archive", "data/official_archive.json", data => Array.isArray(data?.records)],
+        ["status", "data/source_status.json", data => Array.isArray(data?.sources)],
+        ["hosp", "data/future_hospitals.json", data => data && typeof data === "object"],
+      ];
+      const results = await Promise.allSettled(jobs.map(([, file, validate]) => loadPublishedData(file, validate)));
       results.forEach((r, i) => {
         const key = jobs[i][0];
         const val = r.status === "fulfilled" && r.value && typeof r.value === "object" ? r.value : null;
@@ -1748,6 +2117,8 @@
       radarLoaded = true;
       const cnt = document.getElementById("radar-cnt");
       cnt.textContent = radarFeed ? `· ${liveRecords().length}` : "";
+      renderStartStatus();
+      renderChoices();
       if (activeTab === "radar" || activeTab === "hospitals") renderBottom();
     }
 
@@ -2069,7 +2440,14 @@
     }
 
     document.getElementById("jump-radar").onclick = () => showTab("radar", true);
-    buildMap(); updateMap(); renderDetail(); renderChoices(); renderBottom(); renderSummaryModal(); loadRadarData(); loadAtanalimHeatmap(); loadAtanalimHistory();
+    const startHelp = document.getElementById("start-help");
+    const guideButton = document.getElementById("start-guide");
+    guideButton.onclick = () => {
+      startHelp.hidden = !startHelp.hidden;
+      guideButton.setAttribute("aria-expanded", String(!startHelp.hidden));
+    };
+    bindCandidateProfile(); bindChoiceBackup();
+    buildMap(); updateMap(); renderDetail(); renderChoices(); renderBottom(); renderSummaryModal(); loadRadarData(); loadAtanalimHeatmap(); loadAtanalimHistory(); loadAtanalimInstitutions();
 
     // ═══ EbeRadar Danışman ═══
     const EBE_AI_URL = "https://ebe-ai.mehmetgulenc915.workers.dev"; // Deployment URL of the Worker on the Workers Free plan.
@@ -2100,7 +2478,7 @@
     function coachWorkspace(question) {
       const city = cityById.get(selectedId);
       const compared = compareIds.map(id => cityById.get(id)).filter(Boolean);
-      const candidate = `KPSS puanı ${userScore}, sırası ${userRank}. Seçili il ${city.name}. Karşılaştırılan iller: ${compared.map(item => item.name).join(", ") || "yok"}.`;
+      const candidate = `Adayın girdiği KPSS puanı ${userScore ?? "yok"}, sınav yılı ${examYear ?? "bilinmiyor"}, ÖSYM branş sırası ${userRank ?? "yok"}. Seçili il ${city.name}. Karşılaştırılan iller: ${compared.map(item => item.name).join(", ") || "yok"}.`;
       const describeCity = item => `${item.name}: site kira tahmini ${item.rentMin}–${item.rentMax} TL (canlı ilan değil). Ulaşım için site notu: ${item.transport}`;
       const list = myChoices.map((choice, index) => `${index + 1}. ${String(choice.city).slice(0, 60)} — ${String(choice.label).slice(0, 120)}`);
       const focus = new Set((question.match(/\b(?:[1-9]|[12]\d|30)\b/g) || []).map(Number));
@@ -2187,6 +2565,14 @@
       const personalContent = document.getElementById("atanalim-personal-content");
       const personalForm = document.getElementById("atanalim-profile-form");
       const personalCode = document.getElementById("atanalim-profile-code");
+      const personalRank = document.getElementById("candidate-atanalim");
+      const personalOpen = document.getElementById("open-atanalim-profile");
+
+      personalOpen.onclick = () => {
+        personalPanel.open = true;
+        personalPanel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        if (!personalForm.hidden) personalCode.focus({ preventScroll: true });
+      };
 
       function renderPersonalSnapshot(snapshot) {
         const stats = [
@@ -2205,8 +2591,8 @@
             official ? el("div", { class: "atanalim-note", text: `ÖSYM ${official.p} geçmiş yerleştirme tabanı: ${scoreFormat.format(official.mn)}` }) : null));
         }
         const date = fmtDate(snapshot.snapshot_date);
-        const osym = el("a", { target: "_blank", rel: "noopener noreferrer" }, "Resmî ÖSYM branş sıramı aç");
-        osym.href = "https://ais.osym.gov.tr/";
+        personalRank.replaceChildren(el("strong", { text: stats[0][1] }), ` · ${date} kaydı`);
+        personalOpen.textContent = "Simülasyon tercihlerimi gör";
         const dashboard = el("a", { target: "_blank", rel: "noopener noreferrer" }, "Atanalım’da güncel sıram");
         dashboard.href = "https://atanalim.com/dashboard";
         personalContent.replaceChildren(
@@ -2214,7 +2600,7 @@
             el("div", {}, el("dt", { text: name }), el("dd", { text: value }))
           )),
           el("p", { class: "atanalim-note", text: `${date} tarihli kayıt · Atanalım katılımcıları arasındaki sıra. Güncel sıra Atanalım’da, resmî branş sırası ÖSYM AİS’te.` }),
-          el("div", { class: "branch-links" }, osym, dashboard),
+          el("div", { class: "branch-links" }, dashboard),
           el("p", { text: `Temsili simülasyon sonucu: ${snapshot.placed_choice}. tercih.` }),
           list,
           el("p", { class: "atanalim-note", text: ATANALIM_PERMISSION }),
@@ -2222,7 +2608,7 @@
       }
 
       async function loadPersonalSnapshot(code) {
-        if (profileLoading || !personalPanel.open) return;
+        if (profileLoading) return;
         if (!code) {
           personalContent.textContent = "Kişisel Atanalım sırası ve tercih listesi erişim koduyla açılır.";
           personalForm.hidden = false;
@@ -2235,9 +2621,10 @@
           const response = await fetch(new URL("/atanalim-profile", EBE_AI_URL), {
             method: "POST", headers: { "X-Access-Code": code }, cache: "no-store",
           });
-          if (!personalPanel.open) return;
           if (response.status === 401) {
             LS.del("ebeai.code");
+            personalRank.textContent = "Erişim koduyla açılır.";
+            personalOpen.textContent = "Atanalım kaydımı aç";
             personalContent.textContent = "Erişim kodu hatalı. Tekrar dene.";
             personalForm.hidden = false;
             personalCode.focus();
@@ -2245,7 +2632,8 @@
           }
           if (!response.ok) throw new Error("Atanalım özeti alınamadı.");
           const snapshot = await response.json();
-          if (!personalPanel.open) return;
+          if (!Number.isSafeInteger(snapshot?.rank) || !Number.isSafeInteger(snapshot?.cohort) ||
+              !Array.isArray(snapshot?.preferences)) throw new Error("Atanalım kaydı beklenmeyen biçimde.");
           renderPersonalSnapshot(snapshot);
           LS.set("ebeai.code", code);
           personalCode.value = "";
@@ -2260,8 +2648,9 @@
 
       personalPanel.addEventListener("toggle", () => {
         if (personalPanel.open) void loadPersonalSnapshot(LS.get("ebeai.code", ""));
-        else personalContent.replaceChildren();
       });
+      const savedAccessCode = LS.get("ebeai.code", "");
+      if (savedAccessCode) void loadPersonalSnapshot(savedAccessCode);
       personalForm.addEventListener("submit", event => {
         event.preventDefault();
         const code = personalCode.value.trim();
