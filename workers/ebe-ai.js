@@ -109,12 +109,12 @@ function modelError(error) {
   const code = String(error?.code ?? "");
   const message = String(error?.message ?? "");
   if (["3036", "4006"].includes(code) || /3036|4006|daily free allocation/i.test(message)) {
-    return "Bugünkü ücretsiz danışman kotası doldu. Liste özeti ve resmî gelişmeler kullanılabilir.";
+    return { code: "free_quota", text: "Ortak yapay zekâ kotası geçici olarak dolu. Tercih sırası veya il adı vererek site kayıtlarından karşılaştırma yapabilirsin." };
   }
   if (code === "3040" || /3040|capacity/i.test(message)) {
-    return "Danışman şu anda yoğun. Biraz sonra tekrar deneyebilirsin.";
+    return { code: "busy", text: "Danışman şu anda yoğun. Biraz sonra tekrar deneyebilirsin." };
   }
-  return "Danışman yanıt veremedi. Liste özeti ve resmî gelişmeler kullanılabilir.";
+  return { code: "unavailable", text: "Danışman yanıt veremedi. Liste özeti ve resmî gelişmeler kullanılabilir." };
 }
 
 async function answer(body, env, send) {
@@ -194,7 +194,7 @@ export default {
     const send = (event, value) => writer.write(encoder.encode(`event: ${event}\ndata: ${JSON.stringify(value)}\n\n`));
     void answer(body, env, send).catch(async error => {
       console.error("EbeRadar coach request failed", error?.code ?? error?.name ?? "unknown");
-      await send("error", { text: modelError(error) });
+      await send("error", modelError(error));
     }).finally(() => writer.close()).catch(() => {});
 
     return new Response(readable, {

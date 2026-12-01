@@ -1846,6 +1846,23 @@
     // ═══ EbeRadar Danışman ═══
     const EBE_AI_URL = "https://ebe-ai.mehmetgulenc915.workers.dev"; // Deployment URL of the Worker on the Workers Free plan.
 
+    function coachChoiceName(choice) {
+      return norm(String(choice.label).replace(/'/g, "").replace(/ \([^)]*\)$/, ""));
+    }
+
+    function choiceResultHistory(choice) {
+      const name = coachChoiceName(choice);
+      if (name.length <= 3) return [];
+      const label = row => norm(row.k.replace(/'/g, ""));
+      const rows = OSYM_ROWS.filter(row => row.pid === choice.pid);
+      const exact = rows.filter(row => label(row) === name);
+      if (exact.length) return exact.sort((a, b) => PERIODS.indexOf(a.p) - PERIODS.indexOf(b.p));
+      if (name.length !== 48 || choice.historyPeriod) return [];
+      const possible = rows.filter(row => label(row).startsWith(name));
+      if (new Set(possible.map(label)).size !== 1) return [];
+      return possible.sort((a, b) => PERIODS.indexOf(a.p) - PERIODS.indexOf(b.p));
+    }
+
     function coachWorkspace(question) {
       const city = cityById.get(selectedId);
       const compared = compareIds.map(id => cityById.get(id)).filter(Boolean);
@@ -1853,15 +1870,12 @@
       const describeCity = item => `${item.name}: site kira tahmini ${item.rentMin}–${item.rentMax} TL (canlı ilan değil). Ulaşım için site notu: ${item.transport}`;
       const list = myChoices.map((choice, index) => `${index + 1}. ${String(choice.city).slice(0, 60)} — ${String(choice.label).slice(0, 120)}`);
       const focus = new Set((question.match(/\b(?:[1-9]|[12]\d|30)\b/g) || []).map(Number));
-      const labelOf = choice => norm(String(choice.label).replace(/'/g, "").replace(/ \([^)]*\)$/, ""));
       const recent = myChoices.map((choice, index) => ({ choice, index }))
-        .filter(({ choice, index }) => focus.has(index + 1) || (labelOf(choice).length > 3 && norm(question).includes(labelOf(choice))))
+        .filter(({ choice, index }) => focus.has(index + 1) || (coachChoiceName(choice).length > 3 && norm(question).includes(coachChoiceName(choice))))
         .slice(0, 3);
       if (!recent.length) recent.push(...myChoices.slice(0, 3).map((choice, index) => ({ choice, index })));
       const history = recent.map(({ choice, index }) => {
-        const target = labelOf(choice);
-        const rows = OSYM_ROWS.filter(row => row.pid === choice.pid && target.length > 3 && norm(row.k.replace(/'/g, "")).startsWith(target))
-          .sort((a, b) => PERIODS.indexOf(a.p) - PERIODS.indexOf(b.p)).slice(0, 3);
+        const rows = choiceResultHistory(choice).slice(0, 3);
         return rows.length ? `${index + 1}. tercih: ${rows.map(row => `${row.p} ${row.k}, kontenjan ${row.q}, taban ${fmtScore(row.mn)}`).join("; ")}` : "";
       }).filter(Boolean);
       return [
@@ -1870,6 +1884,53 @@
         `Tercih listesi: ${list.length ? "\n" + list.join("\n") : "boş"}`,
         ...(history.length ? ["Sitedeki geçmiş ÖSYM sonuçları:", ...history] : []),
       ].join("\n");
+    }
+
+    function coachSiteComparison(question) {
+      const query = norm(question);
+      const indices = new Set();
+      if (/sira|tercih|kiyas|karsilastir/.test(query)) {
+        for (const match of query.matchAll(/(?:^|\s)([1-9]|[12]\d|30)\s*(?:[.)'’]|(?:n?ci|n?cu)\b|(?=\s*(?:sira|tercih)))/g)) {
+          indices.add(Number(match[1]) - 1);
+        }
+      }
+      if (indices.size === 0 && /ilk iki/.test(query)) [0, 1].forEach(index => indices.add(index));
+
+      if (indices.size === 1 && /sira|kiyas|karsilastir/.test(query)) {
+        const [index] = indices;
+        if (myChoices[index]) {
+          const neighbor = index > 0 ? index - 1 : index + 1;
+          if (myChoices[neighbor]) indices.add(neighbor);
+        }
+      }
+
+      const entries = [...indices].sort((a, b) => a - b).slice(0, 3);
+      if (entries.length) {
+        const lines = entries.map(index => {
+          const choice = myChoices[index];
+          if (!choice) return `- **${index + 1}. sıra** boş.`;
+          const rows = choiceResultHistory(choice).filter(row => row.mn != null);
+          const record = rows.find(row => row.p === choice.historyPeriod) ?? rows[0];
+          const info = record ? `${record.p} tabanı ${fmtScore(record.mn)}, kontenjan ${record.q}.` : "Eşleşen resmî taban kaydı bulunamadı.";
+          return `- **${index + 1}. sıra · ${choice.city}** — ${choice.label}. ${info}`;
+        });
+        const cities = [...new Set(entries.map(index => cityById.get(myChoices[index]?.pid)).filter(Boolean))];
+        for (const city of cities) {
+          lines.push(`- ${city.name} için sitedeki kira tahmini ${city.rentMin.toLocaleString("tr-TR")}–${city.rentMax.toLocaleString("tr-TR")} TL.`);
+        }
+        if (entries.some(index => myChoices[index])) lines.push("Geçmiş taban yeni alımın sonucu değildir. Sıralamada gerçekten daha çok gitmek istediğin kuruma öncelik ver.");
+        return lines.join("\n");
+      }
+
+      const terms = new Set(query.split(/[^a-z]+/));
+      const city = META.find(item => terms.has(norm(item.name)));
+      if (city && /kira|ulasim|tercih|puan/.test(query)) {
+        const period = selectedPeriod;
+        const stats = getCityStats(city.id, period, groupFilter);
+        const score = stats.count && stats.min != null ? `${period === "ALL" ? "Son altı dönemde" : period + " döneminde"} sitedeki en düşük taban ${fmtScore(stats.min)}.` : "Seçili dönemde taban kaydı bulunamadı.";
+        return `**${city.name}**\n\n- ${score}\n- Sitedeki kira tahmini ${city.rentMin.toLocaleString("tr-TR")}–${city.rentMax.toLocaleString("tr-TR")} TL. Güncel ilan fiyatı doğrulanmadı.\n- Sitedeki ulaşım notu: ${city.transport}`;
+      }
+      return "";
     }
 
     (function initAiCoach() {
@@ -1944,6 +2005,7 @@
           </div>
           <div id="ai-quick">
             <button class="btn btn-sm" id="ai-list">Listeyi özetle</button>
+            <button class="btn btn-sm" id="ai-compare">İlk iki tercihi kıyasla</button>
             <button class="btn btn-sm" id="ai-news">Son gelişmeler</button>
           </div>
           <div id="ai-msgs" role="log" aria-label="Danışman sohbeti" aria-live="polite"></div>
@@ -2043,16 +2105,39 @@
         $("ai-code").focus();
       }
 
+      let retryModelAfter = 0;
+      const osymArchive = {
+        url: "https://osym.gov.tr/SinavGrubu/Menu/338",
+        title: "ÖSYM KPSS kılavuz ve yerleştirme arşivi",
+      };
+      function siteAnswer(question) {
+        const comparison = coachSiteComparison(question);
+        return comparison ? {
+          text: "**Sitedeki kayıtlardan karşılaştırma**\n\n" + comparison,
+          sources: [osymArchive],
+        } : null;
+      }
+
       async function send() {
         const q = input.value.trim();
         if (!q || busy) return;
+        if (Date.now() < retryModelAfter) {
+          const answer = siteAnswer(q);
+          const result = bubble("assistant", answer?.text || "Ortak yapay zekâ kotası geçici olarak dolu. Tercih sırası veya il adı yazarsan site kayıtlarından karşılaştırabilirim.");
+          if (answer) {
+            input.value = "";
+            input.style.height = "auto";
+            addSources(result, answer.sources);
+          }
+          return;
+        }
         if (!EBE_AI_URL) {
           bubble("assistant", "Serbest sohbet henüz bağlı değil. Listeyi özetle ve Son gelişmeler seçeneklerini kullanabilirsin.");
           return;
         }
         const code = LS.get("ebeai.code", "");
         if (!code) return askCode();
-        if (!history.length) msgs.innerHTML = "";
+        if (!history.length) msgs.querySelector(".ai-welcome")?.remove();
 
         input.value = ""; input.style.height = "auto";
         bubble("user", q);
@@ -2096,19 +2181,27 @@
               else if (ev === "text") { text += d.t; setBody(b, text, false); msgs.scrollTop = msgs.scrollHeight; }
               else if (ev === "sources") { sources = d.items || []; addSources(b, sources); }
               else if (ev === "done") completed = true;
-              else if (ev === "error") throw new Error(d.text);
+              else if (ev === "error") throw Object.assign(new Error(d.text), { serviceCode: d.code });
             }
           }
           if (!text.trim() || !completed) throw new Error("Yanıt tamamlanamadı, tekrar deneyebilirsin.");
         } catch (err) {
           failed = true;
-          text = (text ? text + "\n\n" : "") + "⚠️ " + (err.message || "Bağlantı hatası");
+          const quota = err.serviceCode === "free_quota" || err.message?.startsWith("Bugünkü ücretsiz danışman kotası doldu");
+          const answer = quota ? siteAnswer(q) : null;
+          if (quota) retryModelAfter = Date.now() + 5 * 60 * 1000;
+          if (answer) {
+            text = "Ortak yapay zekâ kotası geçici olarak dolu.\n\n" + answer.text;
+            addSources(b, answer.sources);
+          } else {
+            text = (text ? text + "\n\n" : "") + (err.message || "Bağlantı hatası");
+            if (!input.value) input.value = q;
+          }
         } finally {
           status.remove();
           setBody(b, text, true);
           if (failed) {
             history.pop();
-            if (!input.value) input.value = q;
           } else {
             history.push({ role: "assistant", content: text, sources });
             history = history.slice(-40);
@@ -2143,6 +2236,12 @@
         if (!myChoices.length) return bubble("assistant", "Listen boş. Kurumlar tablosundan veya il kartından bir kurum ekleyebilirsin.");
         const lines = myChoices.map((choice, index) => `${index + 1}. ${choice.city} — ${choice.label}`);
         bubble("assistant", `**${myChoices.length} tercihin var.**\n\n` + lines.join("\n"));
+      };
+      $("ai-compare").onclick = () => {
+        if (myChoices.length < 2) return bubble("assistant", "Karşılaştırmak için listene en az iki kurum ekle.");
+        const answer = siteAnswer("İlk iki tercihi kıyasla.");
+        const item = bubble("assistant", answer.text);
+        addSources(item, answer.sources);
       };
       $("ai-news").onclick = () => {
         if (!radarLoaded) return bubble("assistant", "Resmî gelişmeler yükleniyor. Biraz sonra tekrar bakabilirsin.");
