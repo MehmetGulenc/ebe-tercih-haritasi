@@ -152,6 +152,10 @@ async function answer(body, env, send) {
     title: `[${id}] ${source.title}`,
   }));
 
+  if (workspace.includes("[A1] Atanalım yığılma görüntüsü.") && content.includes("[A1]")) {
+    items.push({ url: "https://atanalim.com/heatmap", title: "[A1] Atanalım Yığılma Haritası" });
+  }
+
   await send("text", { t: content });
   if (items.length) await send("sources", { items });
   await send("done", {});

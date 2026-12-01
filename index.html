@@ -261,6 +261,11 @@
     .top-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 330px); gap: 12px; align-items: stretch; }
     .map-card { display: flex; flex-direction: column; }
     .map-card .card-head { align-items: center; background: #fff; min-height: 47px; }
+    .atanalim-note { flex-basis: 100%; color: var(--muted); line-height: 1.45; font-size: .76rem; }
+    .atanalim-note a, .atanalim-summary a { color: var(--brand); }
+    .atanalim-summary { padding: 9px 10px; border: 1px solid #ded7f1; border-radius: 10px; background: #f8f5ff; font-size: .8rem; }
+    .atanalim-summary h4 { color: #523877; font-size: .82rem; margin-bottom: 3px; }
+    .atanalim-summary p + p { margin-top: 5px; }
     .map-wrap { flex: 1; display: grid; align-content: center; min-height: 242px; padding: 6px; }
     .legend { min-height: 45px; gap: 8px; }
     .detail-panel { max-height: 440px; }
@@ -422,6 +427,7 @@
           <div class="card map-card">
             <div class="card-head">
               <h3 id="map-title">Türkiye haritası</h3>
+              <button type="button" class="btn btn-sm" data-mode="density" aria-pressed="false" hidden>Atanalım yığılma</button>
             </div>
             <div class="map-wrap">
               <div class="zoom-controls">
@@ -544,6 +550,16 @@
     };
 
     const cityById = new Map(META.map(c => [c.id, c]));
+    const ATANALIM_HEATMAP_URL = "https://atanalim.com/heatmap";
+    const ATANALIM_PERMISSION = "Atanalım verileri, Atanalım’ın izniyle kullanılmaktadır.";
+    const DENSITY_LEVELS = [
+      [40, "#a58bdb", "40 kat ve üzeri"],
+      [30, "#c5b1ee", "30–39,9 kat"],
+      [20, "#dfcff6", "20–29,9 kat"],
+      [0, "#f0e7fb", "20 katın altı"],
+    ];
+    const DENSITY_NO_DATA = "#e2e8f0";
+    let atanalimHeatmap = null;
     let userScore = 78.52611, userRank = 3183, studentPct = 15, nonApplyPct = 12;
     let groupFilter = "ALL"; // "ALL", "1" (1.Basamak), "2" (Hastane)
     let colorMode = "fit", scenarioKey = "base", selectedPeriod = "2025/5", hideSE = true;
@@ -668,7 +684,37 @@
       return { code:"hard", label:`Geçmiş taban ≥ ${fmtScore(stats.min)}`, badge:"b-red", fill:"#e9a0a5" };
     }
 
+    function formatDensity(value) {
+      return value.toLocaleString("tr-TR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    }
+
+    function densityText(cityId) {
+      const row = atanalimHeatmap?.rows.get(cityId);
+      if (!row || row.ratio === null) return "";
+      return `${row.applications.toLocaleString("tr-TR")} başvuru kaydı · ${formatDensity(row.ratio)} kat (başvuru/kontenjan)`;
+    }
+
+    function densityAttribution() {
+      const date = fmtDate(atanalimHeatmap.date);
+      return `<a href="${ATANALIM_HEATMAP_URL}" target="_blank" rel="noopener noreferrer">Atanalım Yığılma Haritası</a> · ${escText(date)}. ${ATANALIM_PERMISSION}`;
+    }
+
+    function renderDensityCard(cityId, compact = false) {
+      if (!atanalimHeatmap) return "";
+      const text = densityText(cityId) || "Bu il için oran yayımlanmamış.";
+      return `<div class="atanalim-summary">
+        <h4>Atanalım · Ebe tercih yoğunluğu</h4>
+        <p><strong>${text}</strong></p>
+        ${compact ? "" : `<p>Temsili kılavuz simülasyonu. Atanma olasılığını göstermez.</p><p class="atanalim-note">${densityAttribution()}</p>`}
+      </div>`;
+    }
+
     function getFillColor(city) {
+      if (colorMode === "density") {
+        const entry = atanalimHeatmap?.rows.get(city.id);
+        if (entry?.ratio == null) return DENSITY_NO_DATA;
+        return DENSITY_LEVELS.find(([minimum]) => entry.ratio >= minimum)[1];
+      }
       const stats = getCityStats(city.id);
       if (colorMode === "fit") return getFitInfo(city, stats).fill;
       if (colorMode === "personal") {
@@ -707,8 +753,16 @@
         safety: [["#22c55e","Zirve / Çok Yüksek"],["#86efac","Yüksek"],["#fde047","İyi"],["#fca5a5","Orta"]],
         region: [["#7dd3fc","1. Bölge"],["#86efac","2. Bölge"],["#bef264","3. Bölge"],["#fde047","4. Bölge"],["#fdba74","5. Bölge"],["#d8b4fe","6. Bölge"]]
       };
-      document.getElementById("map-legend").innerHTML = legends[colorMode]
+      const isDensity = colorMode === "density" && atanalimHeatmap;
+      const entries = isDensity ? [
+        ...DENSITY_LEVELS.map(([, color, label]) => [color, label]),
+        [DENSITY_NO_DATA, "Veri yok"],
+      ] : legends[colorMode] || legends.fit;
+      const legend = entries
         .map(([c, t]) => `<span class="legend-item"><span class="swatch" style="background:${c}"></span>${t}</span>`).join("");
+      document.getElementById("map-legend").innerHTML = legend + (isDensity
+        ? `<div class="atanalim-note">Başvuru/kontenjan · Temsili kılavuz simülasyonu. ${densityAttribution()}</div>`
+        : "");
     }
 
     function buildMap() {
@@ -728,7 +782,9 @@
           const st = getCityStats(city.id);
           const ps = getPersonalScore(city);
           const rr = rentRatio(city);
-          tooltip.innerHTML = `
+          tooltip.innerHTML = colorMode === "density"
+            ? `<h4>${city.name}</h4><div class="t-row">${densityText(city.id) || "Veri yok"}</div><div class="t-row">Atanalım · Temsili kılavuz simülasyonu</div>`
+            : `
             <h4>${String(city.id).padStart(2,"0")} ${city.name} ${city.top15 ? "⭐" : ""} • 🏆 ${ps}/100</h4>
             <div class="t-row">📊 ${selectedPeriod==="ALL"?"6 Dönem":"KPSS-"+selectedPeriod}: <strong>${st.count} kurum (${st.kont} kont.)</strong></div>
             <div class="t-row">🎯 Taban–Tavan: <strong>${st.min != null ? fmtScore(st.min)+" – "+fmtScore(st.max) : "Yok"}</strong></div>
@@ -771,7 +827,8 @@
 
     function updateMap() {
       const gLbl = groupFilter === "ALL" ? "ASM + Hastaneler" : (groupFilter === "1" ? "Sadece 1. Basamak" : "Sadece Hastaneler");
-      document.getElementById("map-title").textContent = `Türkiye haritası · ${gLbl}`;
+      document.getElementById("map-title").textContent = colorMode === "density"
+        ? "Atanalım · Ebe yığılma haritası" : `Türkiye haritası · ${gLbl}`;
       document.querySelectorAll(".prov-path").forEach(p => {
         const c = cityById.get(Number(p.dataset.id));
         p.setAttribute("fill", getFillColor(c));
@@ -876,6 +933,7 @@
             <div class="kpi"><div class="kl">Yeni Alım Tahmini (${sc.key==="base"?"Baz":sc.key==="low"?"Dar":"Geniş"})</div><div class="kv">${fc.lo}–${fc.hi} kont. (~${fmtScore(fc.predMin)})</div><div class="ks"><span class="badge ${fc.chanceBadge}">${fc.chance}</span></div></div>
           </div>
 
+          ${renderDensityCard(c.id)}
           <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:5px;">
               <span class="g-label">${c.name} · Geçmiş ÖSYM kayıtları (${instRows.length})</span>
@@ -1114,6 +1172,7 @@
                   </div>
                   <div style="font-size:0.81rem;"><strong>🔮 Yeni Alım Tahmini:</strong> ${fc.lo}–${fc.hi} kont. (Taban ~${fmtScore(fc.predMin)})</div>
                   <div style="font-size:0.81rem;"><strong>🏥 6 Dönem Toplam:</strong> ${st1.kont} 1. Basamak + ${stH.kont} Hastane</div>
+                  ${renderDensityCard(c.id, true)}
                   <div style="font-size:0.81rem;"><strong>🏠 Kira / Maaş:</strong> ${c.rentMin.toLocaleString("tr-TR")}–${c.rentMax.toLocaleString("tr-TR")} ₺ (<strong>%${rr}</strong>)</div>
                   <div style="font-size:0.81rem;"><strong>📍 Hizmet Bölgesi:</strong> ${c.region}. Bölge (~${c.hp} puan/yıl)</div>
                   <div style="font-size:0.81rem;"><strong>🛡️ Güvenlik:</strong> ${"★".repeat(c.safety)} (${c.safetyText})</div>
@@ -1125,6 +1184,7 @@
               `;
             }).join("")}
           </div>
+          ${atanalimHeatmap && items.length ? `<p class="record-note">Temsili kılavuz simülasyonu. ${densityAttribution()}</p>` : ""}
         `;
         return;
       }
@@ -1298,9 +1358,15 @@
       document.querySelectorAll("[data-grp]").forEach(x => x.classList.remove("active"));
       b.classList.add("active"); groupFilter = b.dataset.grp; updateMap(); renderDetail(); renderBottom();
     });
-    document.querySelectorAll("[data-mode]").forEach(b => b.onclick = () => {
-      document.querySelectorAll("[data-mode]").forEach(x => x.classList.remove("active"));
-      b.classList.add("active"); colorMode = b.dataset.mode; updateMap();
+    document.querySelectorAll("[data-mode]").forEach(button => button.onclick = () => {
+      const mode = button.dataset.mode;
+      colorMode = mode === "density" && colorMode === "density" ? "fit" : mode;
+      document.querySelectorAll("[data-mode]").forEach(control => {
+        const active = control.dataset.mode === colorMode;
+        control.classList.toggle("active", active);
+        control.setAttribute("aria-pressed", String(active));
+      });
+      updateMap();
     });
     function showTab(tab, scroll = false) {
       document.querySelectorAll("[data-tab]").forEach(button => {
@@ -1508,6 +1574,29 @@
       const txt = await res.text();
       try { return JSON.parse(txt); } catch (e) { throw new Error("Geçersiz JSON"); }
     }
+    async function loadAtanalimHeatmap() {
+      try {
+        const data = await loadJson("./data/atanalim_ebe_heatmap.json");
+        if (data?.schema_version !== 1 || data.source_url !== ATANALIM_HEATMAP_URL ||
+            data.branch !== "EBE" || data.kind !== "representative_simulation" ||
+            !/^\d{4}-\d{2}-\d{2}$/.test(data.snapshot_date) || !Array.isArray(data.rows)) return;
+        const rows = new Map();
+        for (const [id, ratio, applications] of data.rows) {
+          if (!cityById.has(id) || rows.has(id)) return;
+          const missing = ratio === null && applications === null;
+          if (!missing && (!Number.isFinite(ratio) || ratio < 0 || !Number.isInteger(applications) || applications < 0)) return;
+          rows.set(id, { ratio, applications });
+        }
+        if (rows.size !== cityById.size) return;
+        atanalimHeatmap = { date: data.snapshot_date, rows };
+        document.querySelector('[data-mode="density"]').hidden = false;
+        renderDetail();
+        if (activeTab === "compare") renderBottom();
+      } catch {
+        // The official radar and preference tools are independent of this snapshot.
+      }
+    }
+
     async function loadRadarData() {
       const jobs = [["feed", "./data/radar_feed.json"], ["archive", "./data/official_archive.json"], ["status", "./data/source_status.json"], ["hosp", "./data/future_hospitals.json"]];
       const results = await Promise.allSettled(jobs.map(([, u]) => loadJson(u)));
@@ -1841,7 +1930,7 @@
     }
 
     document.getElementById("jump-radar").onclick = () => showTab("radar", true);
-    buildMap(); updateMap(); renderDetail(); renderChoices(); renderBottom(); renderSummaryModal(); loadRadarData();
+    buildMap(); updateMap(); renderDetail(); renderChoices(); renderBottom(); renderSummaryModal(); loadRadarData(); loadAtanalimHeatmap();
 
     // ═══ EbeRadar Danışman ═══
     const EBE_AI_URL = "https://ebe-ai.mehmetgulenc915.workers.dev"; // Deployment URL of the Worker on the Workers Free plan.
@@ -1863,6 +1952,12 @@
       return possible.sort((a, b) => PERIODS.indexOf(a.p) - PERIODS.indexOf(b.p));
     }
 
+    function coachDensityLine(city) {
+      const density = densityText(city.id);
+      if (!density) return "";
+      return `${city.name} · Atanalım, ${fmtDate(atanalimHeatmap.date)}: ${density}. Temsili kılavuz simülasyonu.`;
+    }
+
     function coachWorkspace(question) {
       const city = cityById.get(selectedId);
       const compared = compareIds.map(id => cityById.get(id)).filter(Boolean);
@@ -1878,9 +1973,12 @@
         const rows = choiceResultHistory(choice).slice(0, 3);
         return rows.length ? `${index + 1}. tercih: ${rows.map(row => `${row.p} ${row.k}, kontenjan ${row.q}, taban ${fmtScore(row.mn)}`).join("; ")}` : "";
       }).filter(Boolean);
+      const cities = [...new Set([city, ...compared, ...recent.map(({ choice }) => cityById.get(choice.pid))].filter(Boolean))];
+      const density = cities.map(coachDensityLine).filter(Boolean);
       return [
         candidate,
         ...[...new Set([city, ...compared])].map(describeCity),
+        ...(density.length ? ["[A1] Atanalım yığılma görüntüsü. Temsili kılavuz; il düzeyi, resmî istatistik veya atanma ihtimali değil.", ...density] : []),
         `Tercih listesi: ${list.length ? "\n" + list.join("\n") : "boş"}`,
         ...(history.length ? ["Sitedeki geçmiş ÖSYM sonuçları:", ...history] : []),
       ].join("\n");
@@ -1917,6 +2015,8 @@
         const cities = [...new Set(entries.map(index => cityById.get(myChoices[index]?.pid)).filter(Boolean))];
         for (const city of cities) {
           lines.push(`- ${city.name} için sitedeki kira tahmini ${city.rentMin.toLocaleString("tr-TR")}–${city.rentMax.toLocaleString("tr-TR")} TL.`);
+          const density = coachDensityLine(city);
+          if (density) lines.push(`- ${density}`);
         }
         if (entries.some(index => myChoices[index])) lines.push("Geçmiş taban yeni alımın sonucu değildir. Sıralamada gerçekten daha çok gitmek istediğin kuruma öncelik ver.");
         return lines.join("\n");
@@ -1924,11 +2024,12 @@
 
       const terms = new Set(query.split(/[^a-z]+/));
       const city = META.find(item => terms.has(norm(item.name)));
-      if (city && /kira|ulasim|tercih|puan/.test(query)) {
+      if (city && /kira|ulasim|tercih|puan|yigilma|yogunluk/.test(query)) {
         const period = selectedPeriod;
         const stats = getCityStats(city.id, period, groupFilter);
         const score = stats.count && stats.min != null ? `${period === "ALL" ? "Son altı dönemde" : period + " döneminde"} sitedeki en düşük taban ${fmtScore(stats.min)}.` : "Seçili dönemde taban kaydı bulunamadı.";
-        return `**${city.name}**\n\n- ${score}\n- Sitedeki kira tahmini ${city.rentMin.toLocaleString("tr-TR")}–${city.rentMax.toLocaleString("tr-TR")} TL. Güncel ilan fiyatı doğrulanmadı.\n- Sitedeki ulaşım notu: ${city.transport}`;
+        const density = coachDensityLine(city);
+        return `**${city.name}**\n\n- ${score}\n- Sitedeki kira tahmini ${city.rentMin.toLocaleString("tr-TR")}–${city.rentMax.toLocaleString("tr-TR")} TL. Güncel ilan fiyatı doğrulanmadı.\n- Sitedeki ulaşım notu: ${city.transport}${density ? "\n- " + density : ""}`;
       }
       return "";
     }
@@ -2066,10 +2167,17 @@
         if (done) b.querySelector(".ai-tools").hidden = false;
       }
       function addSources(b, items) {
-        const links = (Array.isArray(items) ? items : []).filter(item => safeGovUrl(item?.url));
+        const links = (Array.isArray(items) ? items : []).map(item => {
+          if (item?.url === ATANALIM_HEATMAP_URL) {
+            const link = el("a", { class: "btn btn-sm", target: "_blank", rel: "noopener noreferrer" }, "Atanalım Yığılma Haritası");
+            link.href = ATANALIM_HEATMAP_URL;
+            return link;
+          }
+          return safeGovUrl(item?.url) ? govLink(item.url, item.title || item.url) : null;
+        }).filter(Boolean);
         if (!links.length) return;
         const sourceArea = b.querySelector(".ai-src");
-        sourceArea.replaceChildren(el("b", {}, "Kaynaklar"), ...links.map(item => govLink(item.url, item.title || item.url)));
+        sourceArea.replaceChildren(el("b", {}, "Kaynaklar"), ...links);
         sourceArea.hidden = false;
       }
 
@@ -2114,7 +2222,9 @@
         const comparison = coachSiteComparison(question);
         return comparison ? {
           text: "**Sitedeki kayıtlardan karşılaştırma**\n\n" + comparison,
-          sources: [osymArchive],
+          sources: comparison.includes("Atanalım, ")
+            ? [osymArchive, { url: ATANALIM_HEATMAP_URL }]
+            : [osymArchive],
         } : null;
       }
 
