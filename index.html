@@ -673,6 +673,9 @@
     const ATANALIM_HISTORY_URL = LIVE_FILES + ATANALIM_HISTORY_FILE;
     const ATANALIM_ARCHIVE = "https://atanalim.com/saglik-bakanligi-atama-puanlari";
     const ATANALIM_INSTITUTION_FILE = "data/atanalim_ebe_institutions.json";
+    const EBE_SOURCE_CHECK_FILE = "data/ebe_source_check.json";
+    const SAGLIKSEN_ARCHIVE = "https://tercihrobotu.sagliksen.org.tr/";
+    const ULUSALSEN_ARCHIVE = "https://www.ulusalsendika.org/tercih-robotu/puanlar/ebe";
     const ATANALIM_PERIODS = [...PERIODS, "2021/10", "2020/14"];
     const ATANALIM_PERMISSION = "Atanalım verileri, Atanalım’ın izniyle kullanılmaktadır.";
     const DENSITY_LEVELS = [
@@ -685,6 +688,7 @@
     let atanalimHeatmap = null;
     let atanalimHistory = null;
     let atanalimInstitutions = null;
+    let ebeSourceCheck = null;
     const CHOICE_KEY = "ebe_choices_v1";
     const PROFILE_KEY = "ebe_candidate_v1";
     const candidateProfile = readBrowserData(PROFILE_KEY, {});
@@ -932,6 +936,10 @@
       const rank = !atanalimHistory ? "Veri alınamadı" : range === undefined ? "İl kaydı yok" : formatRankRange(range);
       const archive = atanalimArchiveUrl(chosen, range === undefined ? null : cityKey);
       const density = atanalimHeatmap ? densityText(city.id) || "Oran yayımlanmamış" : "Veri alınamadı";
+      const checked = ebeSourceCheck?.verified_provinces[cityKey];
+      const auditLink = Array.isArray(checked) && checked.includes(chosen)
+        ? ` <a href="${ULUSALSEN_ARCHIVE}" target="_blank" rel="noopener noreferrer">İl geneli taban/tavan karşılaştırması · Ulusal Sağlık-Sen</a>`
+        : "";
       return `<dl class="comparison-facts">
         <div><dt>ÖSYM · Geçmiş taban ve kontenjan<br>${selectedPeriod === "ALL" ? "Son 6 dönem" : "KPSS-" + selectedPeriod}</dt>
         <dd>${stats.min === null ? "Taban yok" : fmtScore(stats.min)} · ${stats.kont.toLocaleString("tr-TR")} kontenjan</dd></div>
@@ -939,7 +947,7 @@
         <dd><a href="${escText(archive)}" target="_blank" rel="noopener noreferrer">${rank}</a></dd></div>
         <div><dt>Atanalım · İl geneli simülasyon yoğunluğu${atanalimHeatmap ? "<br>" + escText(fmtDate(atanalimHeatmap.date)) : ""}</dt>
         <dd><a href="${ATANALIM_HEATMAP_URL}" target="_blank" rel="noopener noreferrer">${density}</a></dd></div>
-      </dl><p class="atanalim-note">Kapanış sırası geçmişe ait tahmindir. Yoğunluk, temsili Atanalım simülasyonundan gelir.</p>`;
+      </dl><p class="atanalim-note">Kapanış sırası geçmişe ait tahmindir. Yoğunluk, temsili Atanalım simülasyonundan gelir.${auditLink}</p>`;
     }
 
     function institutionNameKey(name) {
@@ -958,7 +966,16 @@
     }
 
     function institutionSource(entry) {
-      return `<span class="institution-estimate">Atanalım tahmini sıra · <a href="${ATANALIM_ARCHIVE}/kayit/${entry.id}" target="_blank" rel="noopener noreferrer">${formatRankRange(entry.range)}</a></span>`;
+      const rankLink = `<span class="institution-estimate">Atanalım tahmini sıra · <a href="${ATANALIM_ARCHIVE}/kayit/${entry.id}" target="_blank" rel="noopener noreferrer">${formatRankRange(entry.range)}</a></span>`;
+      const historical = ebeSourceCheck?.records[entry.id];
+      if (!Array.isArray(historical) || historical.length !== 2) return rankLink;
+      const [code, vacancies] = historical;
+      if (!/^\d{9}$/.test(code) || !Number.isSafeInteger(vacancies) || vacancies < 0 || vacancies > entry.slots) return rankLink;
+      const query = new URLSearchParams({ yil: entry.p.split("/")[0], unvan: "EBE", "sehir[]": entry.city.toLocaleUpperCase("tr-TR"),
+        mezuniyet: "Lisans", min: "", max: "", listele: "1" });
+      return rankLink + `<span class="institution-estimate">
+        <a href="${escText(SAGLIKSEN_ARCHIVE + "?" + query)}" target="_blank" rel="noopener noreferrer">Geçmiş tercih kodu ${code} · KPSS-${entry.p}</a>
+        · ${vacancies ? `${vacancies} boş kontenjan` : "Boş kontenjan kalmadı"}</span>`;
     }
 
     function renderAtanalimHistory(city) {
@@ -2060,7 +2077,7 @@
                 range[0] < 2000 || range[0] > Number(p.slice(0, 4)) || range[1] < 1 || range[2] < range[1])) continue;
           const city = cities.get(norm(province));
           if (!city) continue;
-          const entry = { id, p, name, slots, base, upper, range };
+          const entry = { id, p, city: city.name, name, slots, base, upper, range };
           const key = institutionKey(p, city.name, name, slots, base, upper);
           matches.set(key, matches.has(key) ? null : entry);
           if (!byCity.has(city.id)) byCity.set(city.id, []);
@@ -2073,6 +2090,21 @@
         if (activeTab === "insts") renderBottom();
       } catch {
         // Keep verified ÖSYM records usable when this supplementary archive is unavailable.
+      }
+    }
+
+    async function loadEbeSourceCheck() {
+      try {
+        const data = await loadPublishedData(EBE_SOURCE_CHECK_FILE, payload =>
+          payload?.schema_version === 1 && payload.branch === "EBE" &&
+          payload.sagliksen === SAGLIKSEN_ARCHIVE && payload.ulusal === ULUSALSEN_ARCHIVE &&
+          payload.records && payload.verified_provinces);
+        ebeSourceCheck = data;
+        renderDetail();
+        renderChoices();
+        if (activeTab === "insts" || activeTab === "compare") renderBottom();
+      } catch {
+        // The main archive renders independently from supplemental records.
       }
     }
 
@@ -2447,7 +2479,7 @@
       guideButton.setAttribute("aria-expanded", String(!startHelp.hidden));
     };
     bindCandidateProfile(); bindChoiceBackup();
-    buildMap(); updateMap(); renderDetail(); renderChoices(); renderBottom(); renderSummaryModal(); loadRadarData(); loadAtanalimHeatmap(); loadAtanalimHistory(); loadAtanalimInstitutions();
+    buildMap(); updateMap(); renderDetail(); renderChoices(); renderBottom(); renderSummaryModal(); loadRadarData(); loadAtanalimHeatmap(); loadAtanalimHistory(); loadAtanalimInstitutions(); loadEbeSourceCheck();
 
     // ═══ EbeRadar Danışman ═══
     const EBE_AI_URL = "https://ebe-ai.mehmetgulenc915.workers.dev"; // Deployment URL of the Worker on the Workers Free plan.

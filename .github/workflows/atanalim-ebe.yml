@@ -42,9 +42,13 @@ jobs:
           python -m pip install --disable-pip-version-check -r requirements.txt
           python -B -m scraper.atanalim_institutions
 
+      - name: Sağlık-Sen kaynaklarıyla eşleştir
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '27 4 1 * *'
+        run: python -B scraper/ebe_source_check.py
+
       - name: Kapanış verisi değiştiyse yayımla
         run: |
-          git add -- data/atanalim_ebe_history.json data/atanalim_ebe_institutions.json
+          git add -- data/atanalim_ebe_history.json data/atanalim_ebe_institutions.json data/ebe_source_check.json
           if ! git diff --cached --quiet; then
             git -c user.name="EbeRadar Bot" -c user.email="eberadar-bot@users.noreply.github.com" commit -m "EbeRadar: Atanalım EBE geçmişi"
             git pull --rebase
