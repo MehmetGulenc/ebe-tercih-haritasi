@@ -1,0 +1,14 @@
+name = "ebe-ai"
+main = "ebe-ai.js"
+compatibility_date = "2025-06-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+ALLOWED_ORIGINS = "https://mehmetgulenc.github.io"
+
+# Secrets (kodda tutulmaz):
+#   npx wrangler secret put ANTHROPIC_API_KEY
+#   npx wrangler secret put ACCESS_CODE
+
+[observability]
+enabled = true
