@@ -1,8 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-30T00:22:00Z",
+  "updated_at": "2026-12-02T11:24:48Z",
   "discover": true,
   "scan_ok": true,
+  "last_discovery_at": "2026-12-02T11:24:48Z",
   "critical_failure": false,
   "sources": [
     {
@@ -64,7 +65,7 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 89
+        "known_skipped": 124
       },
       "detail": {
         "attempted": 20,
@@ -77,7 +78,7 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 2,
+        "skipped_old": 1,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -87,11 +88,11 @@
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 7,
-        "P3": 40,
-        "duplicate": 12,
-        "new": 25,
-        "changed": 11
+        "P2": 6,
+        "P3": 66,
+        "duplicate": 14,
+        "new": 47,
+        "changed": 14
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -110,7 +111,7 @@
         "filtered": 17,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 31
+        "known_skipped": 56
       },
       "detail": {
         "attempted": 20,
@@ -120,28 +121,44 @@
       },
       "attachment": {
         "attempted": 3,
-        "ok": 3,
+        "ok": 0,
         "blocked": 0,
-        "failed": 0,
-        "skipped_old": 101,
+        "failed": 3,
+        "skipped_old": 142,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 23,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 6,
-        "P3": 19,
+        "P2": 9,
+        "P3": 15,
         "duplicate": 0,
-        "new": 25,
+        "new": 24,
         "changed": 0
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [],
-      "state": "ok"
+      "errors": [
+        {
+          "stage": "attachment",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2020/KPSS/TERCIH14/tablo301122020.pdf",
+          "error": "resmî olmayan veya https olmayan adres"
+        },
+        {
+          "stage": "attachment",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2020/KPSS/TERCIH14/niteliklisans_01122020.pdf",
+          "error": "resmî olmayan veya https olmayan adres"
+        },
+        {
+          "stage": "attachment",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2020/KPSS/TERCIH14/kilavuz_01122020.pdf",
+          "error": "resmî olmayan veya https olmayan adres"
+        }
+      ],
+      "state": "partial"
     },
     {
       "id": "osym_sayisal",
@@ -156,7 +173,7 @@
         "filtered": 1,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 26
+        "known_skipped": 48
       },
       "detail": {
         "attempted": 20,
@@ -169,7 +186,7 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 63,
+        "skipped_old": 69,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -180,10 +197,10 @@
         "P0": 0,
         "P1": 0,
         "P2": 20,
-        "P3": 2,
-        "duplicate": 0,
+        "P3": 1,
+        "duplicate": 1,
         "new": 20,
-        "changed": 2
+        "changed": 1
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -197,16 +214,16 @@
       "critical": true,
       "discovery": {
         "ok": true,
-        "links": 499,
-        "candidates": 156,
-        "filtered": 343,
+        "links": 505,
+        "candidates": 157,
+        "filtered": 348,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 131
+        "known_skipped": 133
       },
       "detail": {
-        "attempted": 1,
-        "ok": 1,
+        "attempted": 2,
+        "ok": 2,
         "failed": 0,
         "blocked": 0
       },
@@ -219,17 +236,17 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 1,
+        "ok": 2,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 25,
+        "P3": 24,
         "duplicate": 14,
-        "new": 0,
-        "changed": 11
+        "new": 1,
+        "changed": 9
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -248,7 +265,7 @@
         "filtered": 12,
         "error": null,
         "pages_ok": 6,
-        "known_skipped": 71
+        "known_skipped": 58
       },
       "detail": {
         "attempted": 7,
@@ -272,9 +289,9 @@
         "P0": 0,
         "P1": 0,
         "P2": 1,
-        "P3": 6,
-        "duplicate": 0,
-        "new": 0,
+        "P3": 19,
+        "duplicate": 2,
+        "new": 11,
         "changed": 7
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
@@ -294,7 +311,7 @@
         "filtered": 451,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 57
+        "known_skipped": 48
       },
       "detail": {
         "attempted": 20,
@@ -318,10 +335,10 @@
         "P0": 0,
         "P1": 0,
         "P2": 15,
-        "P3": 5,
-        "duplicate": 3,
-        "new": 0,
-        "changed": 17
+        "P3": 14,
+        "duplicate": 4,
+        "new": 9,
+        "changed": 16
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -340,11 +357,11 @@
         "filtered": 451,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 60
+        "known_skipped": 44
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 13,
+        "ok": 13,
         "failed": 0,
         "blocked": 0
       },
@@ -357,20 +374,27 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 20,
+        "ok": 13,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 15,
-        "P3": 7,
-        "duplicate": 19,
-        "new": 3,
+        "P2": 8,
+        "P3": 5,
+        "duplicate": 13,
+        "new": 0,
         "changed": 0
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [],
+      "errors": [
+        {
+          "stage": "budget",
+          "url": "https://www.saglik.gov.tr/",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
       "state": "ok"
     },
     {
@@ -380,17 +404,15 @@
       "scope": "Sağlık yatırımları (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": true,
-        "links": 56,
-        "candidates": 37,
-        "filtered": 19,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 31
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 6,
-        "ok": 6,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
@@ -403,21 +425,21 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 6,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 2,
-        "P2": 3,
-        "P3": 1,
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
         "duplicate": 0,
         "new": 0,
-        "changed": 6
+        "changed": 0
       },
-      "zero_reason": null,
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
       "errors": [],
-      "state": "ok"
+      "state": "error"
     },
     {
       "id": "khgm",
@@ -426,44 +448,42 @@
       "scope": "Kamu hastaneleri (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": true,
-        "links": 573,
-        "candidates": 190,
-        "filtered": 383,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 24
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 1,
-        "ok": 1,
+        "attempted": 0,
+        "ok": 0,
         "blocked": 0,
         "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 21,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 20,
-        "P3": 27,
-        "duplicate": 1,
-        "new": 38,
-        "changed": 8
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
       },
-      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
       "errors": [],
-      "state": "ok"
+      "state": "error"
     },
     {
       "id": "resmigazete_refs",
@@ -554,14 +574,5 @@
       "state": null
     }
   ],
-  "hospital_changes": [
-    {
-      "change_id": "d417983270e1191d",
-      "type": "rejected",
-      "priority": null,
-      "notify_eligible": false,
-      "hospital_id": null,
-      "reason": "unmatched_project"
-    }
-  ]
+  "hospital_changes": []
 }
