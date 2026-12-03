@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-02T11:24:48Z",
+  "updated_at": "2026-12-03T13:38:36Z",
   "date_fields": [
     "published_at",
     "event_date",
@@ -14,25 +14,25 @@
   "counts": {
     "P0": 0,
     "P1": 3,
-    "P2": 179,
-    "P3": 488
+    "P2": 212,
+    "P3": 514
   },
   "verified_count": 3,
-  "rejected_total": 488,
+  "rejected_total": 514,
   "rejection_breakdown": {
     "hastane_routine_progress": 1,
     "vatandas_hizmeti_istihdam_degil": 5,
     "yururlukten_kaldirilmis": 1,
-    "saglik_disi_yerlestirme": 61,
-    "ebe_istihdamiyla_ilgisiz": 212,
+    "hekim_eczaci_surecleri": 60,
+    "saglik_disi_yerlestirme": 78,
+    "ebe_istihdamiyla_ilgisiz": 219,
     "ebe_unvani_bulunmadi": 7,
     "rutin_insaat_ilerlemesi": 1,
     "diger_sinav": 24,
-    "hekim_eczaci_surecleri": 74,
-    "nakil_veya_kurum_ici": 7,
-    "form_veya_tanitim": 11,
+    "nakil_veya_kurum_ici": 4,
+    "form_veya_tanitim": 5,
     "ana_sayfa_belge_degil": 1,
-    "isci_alimi": 2
+    "isci_alimi": 1
   },
   "live_items": [
     {
