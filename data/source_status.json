@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-06T12:42:52Z",
+  "updated_at": "2026-12-06T20:59:37Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-06T12:42:52Z",
+  "last_discovery_at": "2026-12-06T20:59:37Z",
   "critical_failure": false,
   "sources": [
     {
@@ -59,15 +59,17 @@
       "scope": "KPSS duyuru arşivi",
       "critical": true,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "ağ hatası: TimeoutError"
+        "ok": true,
+        "links": 783,
+        "candidates": 752,
+        "filtered": 31,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 323
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
@@ -80,21 +82,21 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "P2": 1,
+        "P3": 69,
+        "duplicate": 14,
+        "new": 55,
+        "changed": 4
       },
-      "zero_reason": "kesif_hatasi: ağ hatası: TimeoutError",
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "osym_kilavuzlar",
@@ -113,8 +115,8 @@
       },
       "detail": {
         "attempted": 20,
-        "ok": 18,
-        "failed": 2,
+        "ok": 20,
+        "failed": 0,
         "blocked": 0
       },
       "attachment": {
@@ -122,36 +124,25 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 101,
+        "skipped_old": 113,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 18,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 31,
-        "duplicate": 0,
-        "new": 31,
-        "changed": 0
+        "P3": 33,
+        "duplicate": 7,
+        "new": 26,
+        "changed": 7
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "detail",
-          "url": "https://www.osym.gov.tr/kpss20131-tercih-kilavuzu-ve-tablo",
-          "error": "ağ hatası: TimeoutError"
-        },
-        {
-          "stage": "detail",
-          "url": "https://www.osym.gov.tr/kpss20179-spor-genel-mudurlugunun-muhendis-ve-tekniker-unvanli-kadrolarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
-          "error": "ağ hatası: TimeoutError"
-        }
-      ],
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "osym_sayisal",
@@ -300,15 +291,15 @@
       "discovery": {
         "ok": true,
         "links": 1018,
-        "candidates": 565,
-        "filtered": 453,
+        "candidates": 566,
+        "filtered": 452,
         "error": null,
         "pages_ok": 1,
         "known_skipped": 4
       },
       "detail": {
-        "attempted": 18,
-        "ok": 18,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
@@ -321,27 +312,20 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 18,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 13,
-        "P3": 56,
+        "P2": 15,
+        "P3": 57,
         "duplicate": 5,
-        "new": 51,
-        "changed": 13
+        "new": 52,
+        "changed": 15
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "budget",
-          "url": "https://www.saglik.gov.tr/is-ilanlari/",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
+      "errors": [],
       "state": "ok"
     },
     {
@@ -351,15 +335,17 @@
       "scope": "Bakanlık ana sayfa bağlantıları (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        "ok": true,
+        "links": 1018,
+        "candidates": 566,
+        "filtered": 452,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 58
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
@@ -372,21 +358,21 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "P2": 15,
+        "P3": 8,
+        "duplicate": 19,
+        "new": 3,
+        "changed": 1
       },
-      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "sygm",
@@ -395,16 +381,18 @@
       "scope": "Sağlık yatırımları (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        "ok": true,
+        "links": 52,
+        "candidates": 36,
+        "filtered": 16,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 2
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
-        "failed": 0,
+        "attempted": 5,
+        "ok": 4,
+        "failed": 1,
         "blocked": 0
       },
       "attachment": {
@@ -416,21 +404,27 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 4,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "P1": 1,
+        "P2": 2,
+        "P3": 30,
+        "duplicate": 1,
+        "new": 28,
+        "changed": 4
       },
-      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
-      "errors": [],
-      "state": "error"
+      "zero_reason": null,
+      "errors": [
+        {
+          "stage": "detail",
+          "url": "https://sygm.saglik.gov.tr/TR-33027/saglik-yatirimlari-atlasi.html",
+          "error": "ağ hatası: TimeoutError"
+        }
+      ],
+      "state": "partial"
     },
     {
       "id": "khgm",
@@ -439,15 +433,17 @@
       "scope": "Kamu hastaneleri (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        "ok": true,
+        "links": 577,
+        "candidates": 192,
+        "filtered": 385,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 2
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 3,
+        "ok": 3,
         "failed": 0,
         "blocked": 0
       },
@@ -460,21 +456,28 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 3,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
-        "new": 0,
+        "P2": 3,
+        "P3": 3,
+        "duplicate": 1,
+        "new": 5,
         "changed": 0
       },
-      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
-      "errors": [],
-      "state": "error"
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "errors": [
+        {
+          "stage": "budget",
+          "url": "https://khgm.saglik.gov.tr/",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
+      "state": "ok"
     },
     {
       "id": "resmigazete_refs",
@@ -565,5 +568,14 @@
       "state": null
     }
   ],
-  "hospital_changes": []
+  "hospital_changes": [
+    {
+      "change_id": "d417983270e1191d",
+      "type": "rejected",
+      "priority": null,
+      "notify_eligible": false,
+      "hospital_id": null,
+      "reason": "unmatched_project"
+    }
+  ]
 }
