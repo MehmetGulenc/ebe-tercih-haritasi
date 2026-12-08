@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-08T00:53:48Z",
+  "updated_at": "2026-12-08T11:25:42Z",
   "date_fields": [
     "published_at",
     "event_date",
@@ -15,10 +15,10 @@
     "P0": 0,
     "P1": 3,
     "P2": 334,
-    "P3": 618
+    "P3": 661
   },
   "verified_count": 3,
-  "rejected_total": 618,
+  "rejected_total": 661,
   "rejection_breakdown": {
     "hastane_routine_progress": 1,
     "vatandas_hizmeti_istihdam_degil": 5,
@@ -101,9 +101,9 @@
       "legacy_ids": [
         "c49f2980b1dd"
       ],
-      "content_hash": "2c4389721ef9002c",
+      "content_hash": "5793ea492674a413",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-08T00:53:48Z",
+      "last_checked_at": "2026-12-08T11:25:42Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P1",
@@ -370,9 +370,9 @@
       "legacy_ids": [
         "c49f2980b1dd"
       ],
-      "content_hash": "2c4389721ef9002c",
+      "content_hash": "5793ea492674a413",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-08T00:53:48Z",
+      "last_checked_at": "2026-12-08T11:25:42Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P1",
