@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-10T10:55:58Z",
+  "updated_at": "2026-12-11T03:59:20Z",
   "records": [
     {
       "id": "ev-ef59d4639fd7",
@@ -53,9 +53,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "e62f2d18ea398649",
+      "content_hash": "ffceb16d68c8f9f7",
       "first_seen_at": "2026-12-03T13:38:36Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-03T13:38:36Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -286,9 +286,9 @@
       "missing_evidence_reason": "Belge metni yalnız başlıktan ibaret.",
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "f196f087889ba59e",
+      "content_hash": "69a726fa71513fd3",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -10428,10 +10428,10 @@
       "id": "ev-b2d84a373f2f",
       "event_key": "kpss:2020/2:genel:tercih",
       "schema_version": 2,
-      "title": "KPSS-2020/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS 2020/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss20202-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss-20202-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss-20202-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
         "https://www.osym.gov.tr/kpss20202-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -10467,15 +10467,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss20202-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2020/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2020-12-23",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, KPSS-2020/2 Tercih Kılavuzuna saat 11.45’ten itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss-20202-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
           "doc_title": "KPSS 2020/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
           "doc_date": "2020-12-23",
@@ -10483,16 +10474,29 @@
           "quote": "KPSS-2020/2 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss20202-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2020/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2020-12-23",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, KPSS-2020/2 Tercih Kılavuzuna saat 11.45’ten itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "6b4a72f2104bf153",
+      "content_hash": "3c1d95ef72c7beb9",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
       "change": "Değişti: event_date: None → 2020-12-30; action_window: None → {'start': '2020-12-30', 'end': '2021-01-07'}",
+      "previous_values": {
+        "event_date": null,
+        "action_window": null
+      },
       "priority": "P2",
       "decision": "archive",
       "reason": "eski_genel_yerlestirme",
@@ -10516,11 +10520,7 @@
       "candidate_effect": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "why": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "action": "İşlem gerekmez; arşiv belgesi olarak inceleyebilirsiniz.",
-      "notify_key": null,
-      "previous_values": {
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-5fc34ca29fde",
@@ -10689,10 +10689,10 @@
       "id": "ev-bc4fddc30373",
       "event_key": "kpss:2020/14:sb:tercih",
       "schema_version": 2,
-      "title": "KPSS-2020/14 Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2020/14: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss202014-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss202014-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss202014-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
         "https://www.osym.gov.tr/kpss202014-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -10728,15 +10728,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss202014-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2020/14 Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2020-11-27",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, Sağlık Bakanlığı KPSS-2020/14 Tercih Kılavuzuna saat 11.00'den itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss202014-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
           "doc_title": "KPSS-2020/14: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
           "doc_date": "2020-11-27",
@@ -10744,16 +10735,29 @@
           "quote": "SAĞLIK BAKANLIĞI KPSS 2020/14 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss202014-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2020/14 Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2020-11-27",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, Sağlık Bakanlığı KPSS-2020/14 Tercih Kılavuzuna saat 11.00'den itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "cb77c1708ef7dd6f",
+      "content_hash": "cc82ee31f58b81ec",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
       "change": "Değişti: event_date: None → 2020-12-01; action_window: None → {'start': '2020-12-01', 'end': '2020-12-07'}",
+      "previous_values": {
+        "event_date": null,
+        "action_window": null
+      },
       "priority": "P2",
       "decision": "archive",
       "reason": "suresi_gecmis_yerlestirme_sureci",
@@ -10777,11 +10781,7 @@
       "candidate_effect": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "why": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "action": "İşlem gerekmez; arşiv belgesi olarak inceleyebilirsiniz.",
-      "notify_key": null,
-      "previous_values": {
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-047f163f4b41",
@@ -11106,10 +11106,10 @@
       "id": "ev-5cca8130b1e7",
       "event_key": "kpss:2020/11:sb:tercih",
       "schema_version": 2,
-      "title": "KPSS-2020/11 Sağlık Bakanlığı Kadrolarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2020/11: Sağlık Bakanlığı Kadrolarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss202011-saglik-bakanligi-kadrolarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss202011-saglik-bakanligi-kadrolarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss202011-saglik-bakanligi-kadrolarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
         "https://www.osym.gov.tr/kpss202011-saglik-bakanligi-kadrolarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -11145,15 +11145,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss202011-saglik-bakanligi-kadrolarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2020/11 Sağlık Bakanlığı Kadrolarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2020-09-09",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, Sağlık Bakanlığı KPSS-2020/11 Tercih Kılavuzuna saat 10.30'dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss202011-saglik-bakanligi-kadrolarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
           "doc_title": "KPSS-2020/11: Sağlık Bakanlığı Kadrolarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
           "doc_date": "2020-09-09",
@@ -11161,16 +11152,29 @@
           "quote": "SAĞLIK BAKANLIĞI KPSS-2020/11 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss202011-saglik-bakanligi-kadrolarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2020/11 Sağlık Bakanlığı Kadrolarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2020-09-09",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, Sağlık Bakanlığı KPSS-2020/11 Tercih Kılavuzuna saat 10.30'dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "38fe77a95ddc1582",
+      "content_hash": "f10e877379b9fd66",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
       "change": "Değişti: event_date: None → 2020-09-10; action_window: None → {'start': '2020-09-10', 'end': '2020-09-16'}",
+      "previous_values": {
+        "event_date": null,
+        "action_window": null
+      },
       "priority": "P2",
       "decision": "archive",
       "reason": "suresi_gecmis_yerlestirme_sureci",
@@ -11194,11 +11198,7 @@
       "candidate_effect": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "why": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "action": "İşlem gerekmez; arşiv belgesi olarak inceleyebilirsiniz.",
-      "notify_key": null,
-      "previous_values": {
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-6aa091badc81",
@@ -11445,10 +11445,10 @@
       "id": "ev-36875a4ee977",
       "event_key": "kpss:2020/1:genel:tercih",
       "schema_version": 2,
-      "title": "KPSS-2020/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS 2020/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss20201-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss-20201-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss-20201-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
         "https://www.osym.gov.tr/kpss20201-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -11484,15 +11484,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss20201-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2020/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2020-07-22",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, KPSS-2020/1 Tercih Kılavuzuna saat 10.00’dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss-20201-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
           "doc_title": "KPSS 2020/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme İçin Tercih Kılavuzu ve Tablolar",
           "doc_date": "2020-07-22",
@@ -11500,16 +11491,29 @@
           "quote": "KPSS-2020/1 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss20201-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2020/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2020-07-22",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, KPSS-2020/1 Tercih Kılavuzuna saat 10.00’dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "97be49168cb082b7",
+      "content_hash": "3bc449440a52eec7",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
       "change": "Değişti: event_date: None → 2020-07-23; action_window: None → {'start': '2020-07-23', 'end': '2020-08-04'}",
+      "previous_values": {
+        "event_date": null,
+        "action_window": null
+      },
       "priority": "P2",
       "decision": "archive",
       "reason": "eski_genel_yerlestirme",
@@ -11533,11 +11537,7 @@
       "candidate_effect": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "why": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "action": "İşlem gerekmez; arşiv belgesi olarak inceleyebilirsiniz.",
-      "notify_key": null,
-      "previous_values": {
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-c99f7d0b19e3",
@@ -11784,10 +11784,10 @@
       "id": "ev-642c5129c193",
       "event_key": "kpss:2020/8:sb:tercih",
       "schema_version": 2,
-      "title": "KPSS-2020/8 Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2020/8 Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss20208-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss20208-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss20208-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
         "https://www.osym.gov.tr/kpss20208-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -11809,7 +11809,7 @@
         "legal_status": null,
         "noise_reason": null,
         "first_appointment_eligible": null,
-        "published_at": "2020-06-09",
+        "published_at": "2020-06-12",
         "event_date": "2020-06-16",
         "effective_date": null,
         "repealed_at": null,
@@ -11823,15 +11823,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss20208-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2020/8 Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2020-06-09",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, Sağlık Bakanlığı KPSS-2020/8 Tercih Kılavuzuna saat 14.30'dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss20208-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
           "doc_title": "KPSS-2020/8 Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
           "doc_date": "2020-06-12",
@@ -11839,16 +11830,28 @@
           "quote": "SAĞLIK BAKANLIĞI KPSS 2020/8 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss20208-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2020/8 Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2020-06-09",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, Sağlık Bakanlığı KPSS-2020/8 Tercih Kılavuzuna saat 14.30'dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "8230bdd5f68fa142",
+      "content_hash": "748276b50c3327de",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T23:59:33Z",
-      "last_changed_at": "2026-12-04T23:59:33Z",
-      "change": "Değişti: published_at: 2020-06-12 → 2020-06-09; event_date: None → 2020-06-16; action_window: None → {'start': '2020-06-16', 'end': '2020-06-22'}",
+      "last_checked_at": "2026-12-11T03:59:20Z",
+      "last_changed_at": "2026-12-11T03:59:20Z",
+      "change": "Değişti: published_at: 2020-06-09 → 2020-06-12",
+      "previous_values": {
+        "published_at": "2020-06-09"
+      },
       "priority": "P2",
       "decision": "archive",
       "reason": "suresi_gecmis_yerlestirme_sureci",
@@ -11861,7 +11864,7 @@
         "start": "2020-06-16",
         "end": "2020-06-22"
       },
-      "published_at": "2020-06-09",
+      "published_at": "2020-06-12",
       "event_date": "2020-06-16",
       "effective_date": null,
       "repealed_at": null,
@@ -11872,12 +11875,7 @@
       "candidate_effect": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "why": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "action": "İşlem gerekmez; arşiv belgesi olarak inceleyebilirsiniz.",
-      "notify_key": null,
-      "previous_values": {
-        "published_at": "2020-06-12",
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-cc9aa52e9a33",
@@ -12124,10 +12122,10 @@
       "id": "ev-8cb8fcd8c58f",
       "event_key": "kpss:2020/5:sb:tercih",
       "schema_version": 2,
-      "title": "KPSS-2020/5 Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2020/5: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss20205-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss20205-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss20205-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
         "https://www.osym.gov.tr/kpss20205-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -12163,15 +12161,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss20205-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2020/5 Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2020-03-24",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, Sağlık Bakanlığı KPSS-2020/5 Tercih Kılavuzuna saat 10.00'dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss20205-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
           "doc_title": "KPSS-2020/5: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
           "doc_date": "2020-03-24",
@@ -12179,16 +12168,29 @@
           "quote": "SAĞLIK BAKANLIĞI KPSS 2020/5 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss20205-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2020/5 Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2020-03-24",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, Sağlık Bakanlığı KPSS-2020/5 Tercih Kılavuzuna saat 10.00'dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "dde52fce01c0cdb0",
+      "content_hash": "fb65112fe6cca004",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T23:59:33Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T23:59:33Z",
       "change": "Değişti: event_date: None → 2020-03-26; action_window: None → {'start': '2020-03-26', 'end': '2020-04-01'}",
+      "previous_values": {
+        "event_date": null,
+        "action_window": null
+      },
       "priority": "P2",
       "decision": "archive",
       "reason": "suresi_gecmis_yerlestirme_sureci",
@@ -12212,11 +12214,7 @@
       "candidate_effect": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "why": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "action": "İşlem gerekmez; arşiv belgesi olarak inceleyebilirsiniz.",
-      "notify_key": null,
-      "previous_values": {
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-591dc68c598d",
@@ -12385,10 +12383,10 @@
       "id": "ev-6e6a5df3c3eb",
       "event_key": "kpss:2020/4:sb:tercih",
       "schema_version": 2,
-      "title": "KPSS-2020/4 Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2020/4: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss20204-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss20204-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss20204-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
         "https://www.osym.gov.tr/kpss20204-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -12424,15 +12422,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss20204-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2020/4 Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2020-02-12",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar Sağlık Bakanlığı KPSS-2020/4 Tercih Kılavuzuna saat 13.30'dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss20204-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
           "doc_title": "KPSS-2020/4: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
           "doc_date": "2020-02-12",
@@ -12440,16 +12429,29 @@
           "quote": "SAĞLIK BAKANLIĞI KPSS 2020/4 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss20204-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2020/4 Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2020-02-12",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar Sağlık Bakanlığı KPSS-2020/4 Tercih Kılavuzuna saat 13.30'dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "ecb865a42bb8ad46",
+      "content_hash": "a8c15cbea881076e",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T23:59:33Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T23:59:33Z",
       "change": "Değişti: event_date: None → 2020-02-14; action_window: None → {'start': '2020-02-14', 'end': '2020-02-20'}",
+      "previous_values": {
+        "event_date": null,
+        "action_window": null
+      },
       "priority": "P2",
       "decision": "archive",
       "reason": "suresi_gecmis_yerlestirme_sureci",
@@ -12473,11 +12475,7 @@
       "candidate_effect": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "why": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "action": "İşlem gerekmez; arşiv belgesi olarak inceleyebilirsiniz.",
-      "notify_key": null,
-      "previous_values": {
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-5618abadfbf9",
@@ -12965,10 +12963,10 @@
       "id": "ev-fb4ccaa39e6e",
       "event_key": "kpss:2019/7:sb:tercih",
       "schema_version": 2,
-      "title": "KPSS-2019/7: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2019/7: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss20197-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss20197-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss20197-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
         "https://www.osym.gov.tr/kpss20197-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -13004,15 +13002,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss20197-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2019/7: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2019-12-11",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar Sağlık Bakanlığı KPSS-2019/7 Tercih Kılavuzuna aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss20197-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
           "doc_title": "KPSS-2019/7: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
           "doc_date": "2019-12-11",
@@ -13020,16 +13009,29 @@
           "quote": "SAĞLIK BAKANLIĞI KPSS 2019/7 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss20197-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2019/7: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2019-12-11",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar Sağlık Bakanlığı KPSS-2019/7 Tercih Kılavuzuna aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "9d0e59363fc64e8a",
+      "content_hash": "8a531e7dcc65e7e4",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T23:59:33Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T23:59:33Z",
       "change": "Değişti: event_date: None → 2019-12-13; action_window: None → {'start': '2019-12-13', 'end': '2019-12-19'}",
+      "previous_values": {
+        "event_date": null,
+        "action_window": null
+      },
       "priority": "P2",
       "decision": "archive",
       "reason": "suresi_gecmis_yerlestirme_sureci",
@@ -13053,11 +13055,7 @@
       "candidate_effect": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "why": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "action": "İşlem gerekmez; arşiv belgesi olarak inceleyebilirsiniz.",
-      "notify_key": null,
-      "previous_values": {
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-30d418944ebd",
@@ -15234,6 +15232,97 @@
       }
     },
     {
+      "id": "ev-dbaec6a2667e",
+      "event_key": "kpss:2013/1:diger:puan",
+      "schema_version": 2,
+      "title": "KPSS-2013/1 Yeni Yerleştirme Sonuçlarına Göre En Küçük ve En Büyük Puanlar (Önlisans)",
+      "publisher": "ÖSYM",
+      "source_id": "osym_sayisal",
+      "source_url": "https://www.osym.gov.tr/kpss20131-yeni-yerlestirme-sonuclarina-gore-en-kucuk-ve-en-buyuk-puanlar-onlisans",
+      "urls": [
+        "https://www.osym.gov.tr/kpss20131-yeni-yerlestirme-sonuclarina-gore-en-kucuk-ve-en-buyuk-puanlar-onlisans",
+        "https://www.osym.gov.tr/kpss20131-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler"
+      ],
+      "facts": {
+        "kind": "kpss_numeric",
+        "period": "2013/1",
+        "health_specific": false,
+        "general_placement": false,
+        "midwife_positions": null,
+        "ebe_mentioned": false,
+        "table_parsed": false,
+        "attachment_blocked": false,
+        "action_window": null,
+        "hiring_total": null,
+        "legal_status": null,
+        "noise_reason": null,
+        "first_appointment_eligible": null,
+        "published_at": "2018-02-02",
+        "event_date": null,
+        "effective_date": null,
+        "repealed_at": null,
+        "target_date": null,
+        "hospital": null,
+        "document_type": "sayisal_bilgi",
+        "previous_target": null,
+        "verified_source": true,
+        "legacy": false,
+        "rows_sample": []
+      },
+      "evidence": [
+        {
+          "url": "https://www.osym.gov.tr/kpss20131-yeni-yerlestirme-sonuclarina-gore-en-kucuk-ve-en-buyuk-puanlar-onlisans",
+          "doc_title": "KPSS-2013/1 Yeni Yerleştirme Sonuçlarına Göre En Küçük ve En Büyük Puanlar (Önlisans)",
+          "doc_date": "2018-02-02",
+          "locator": "HTML içerik ¶1",
+          "quote": "KPSS-2013/1 Yeni Yerleştirme Sonuçlarına Göre En Küçük ve En Büyük Puanlar (Önlisans)",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss20131-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
+          "doc_title": "KPSS-2013/1 Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
+          "doc_date": "2013-07-04",
+          "locator": "HTML içerik ¶1",
+          "quote": "KPSS 2013/1 Yerleştirme Sonuçlarına Sayısal Bilgiler",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        }
+      ],
+      "missing_evidence_reason": null,
+      "hospital_ids": [],
+      "legacy_ids": [],
+      "content_hash": "9d3a9ce4c0cf9b85",
+      "first_seen_at": "2026-12-03T13:38:36Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
+      "last_changed_at": "2026-12-11T03:59:20Z",
+      "change": "Değişti: published_at: 2013-07-04 → 2018-02-02",
+      "previous_values": {
+        "published_at": "2013-07-04"
+      },
+      "priority": "P2",
+      "decision": "archive",
+      "reason": "yerlestirme_puan_arsivi",
+      "midwife_share": "unknown",
+      "midwife_positions": null,
+      "document_type": "sayisal_bilgi",
+      "legal_status": null,
+      "first_appointment_eligible": null,
+      "action_window": null,
+      "published_at": "2018-02-02",
+      "event_date": null,
+      "effective_date": null,
+      "repealed_at": null,
+      "target_date": null,
+      "verified": true,
+      "notify_eligible": false,
+      "summary": "KPSS-2013/1 kurum; ebe pozisyon sayısı doğrulanamadı.",
+      "candidate_effect": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
+      "why": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
+      "action": "İşlem gerekmez; arşiv belgesi olarak inceleyebilirsiniz.",
+      "notify_key": null
+    },
+    {
       "id": "ev-dd96c70d891e",
       "event_key": "kpss:2017/9:diger:puan",
       "schema_version": 2,
@@ -16582,11 +16671,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "0127673e865a3b54",
+      "content_hash": "7c1cfcd2f750e7c1",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -16740,11 +16828,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "fd3194ccdbc23bfb",
+      "content_hash": "c9c93c003813f99c",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -16763,6 +16850,88 @@
       "verified": true,
       "notify_eligible": false,
       "summary": "KPSS-2016/2 kurum; ebe pozisyon sayısı doğrulanamadı.",
+      "candidate_effect": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
+      "why": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
+      "action": "İşlem gerekmez; arşiv belgesi olarak inceleyebilirsiniz.",
+      "notify_key": null
+    },
+    {
+      "id": "ev-5fd078927aea",
+      "event_key": "kpss:2012/5:diger:puan",
+      "schema_version": 2,
+      "title": "KPSS-2012/5 Yerleştirme Sonuçlarına İlişkin En Küçük ve En Büyük Puanlar",
+      "publisher": "ÖSYM",
+      "source_id": "osym_sayisal",
+      "source_url": "https://www.osym.gov.tr/kpss20125-yerlestirme-sonuclarina-iliskin-en-kucuk-ve-en-buyuk-puanlar",
+      "urls": [
+        "https://www.osym.gov.tr/kpss20125-yerlestirme-sonuclarina-iliskin-en-kucuk-ve-en-buyuk-puanlar",
+        "https://www.osym.gov.tr/kpss20125-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler"
+      ],
+      "facts": {
+        "kind": "kpss_numeric",
+        "period": "2012/5",
+        "health_specific": false,
+        "general_placement": false,
+        "midwife_positions": null,
+        "ebe_mentioned": false,
+        "table_parsed": false,
+        "attachment_blocked": false,
+        "action_window": null,
+        "hiring_total": null,
+        "legal_status": null,
+        "noise_reason": null,
+        "first_appointment_eligible": null,
+        "published_at": "2016-11-17",
+        "event_date": null,
+        "effective_date": null,
+        "repealed_at": null,
+        "target_date": null,
+        "hospital": null,
+        "document_type": "sayisal_bilgi",
+        "previous_target": null,
+        "verified_source": true,
+        "legacy": false,
+        "rows_sample": []
+      },
+      "evidence": [
+        {
+          "url": "https://www.osym.gov.tr/kpss20125-yerlestirme-sonuclarina-iliskin-en-kucuk-ve-en-buyuk-puanlar",
+          "doc_title": "KPSS-2012/5 Yerleştirme Sonuçlarına İlişkin En Küçük ve En Büyük Puanlar",
+          "doc_date": "2016-11-17",
+          "locator": "HTML içerik ¶1",
+          "quote": "KPSS-2012/5 Yerleştirme Sonuçlarına İlişkin En Küçük ve En Büyük Puanlar (Ön Lisans)",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        }
+      ],
+      "missing_evidence_reason": null,
+      "hospital_ids": [],
+      "legacy_ids": [],
+      "content_hash": "1a62a00a3dfc9c75",
+      "first_seen_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
+      "last_changed_at": "2026-12-11T03:59:20Z",
+      "change": "Değişti: published_at: 2012-12-24 → 2016-11-17",
+      "previous_values": {
+        "published_at": "2012-12-24"
+      },
+      "priority": "P2",
+      "decision": "archive",
+      "reason": "yerlestirme_puan_arsivi",
+      "midwife_share": "unknown",
+      "midwife_positions": null,
+      "document_type": "sayisal_bilgi",
+      "legal_status": null,
+      "first_appointment_eligible": null,
+      "action_window": null,
+      "published_at": "2016-11-17",
+      "event_date": null,
+      "effective_date": null,
+      "repealed_at": null,
+      "target_date": null,
+      "verified": true,
+      "notify_eligible": false,
+      "summary": "KPSS-2012/5 kurum; ebe pozisyon sayısı doğrulanamadı.",
       "candidate_effect": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "why": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "action": "İşlem gerekmez; arşiv belgesi olarak inceleyebilirsiniz.",
@@ -16819,11 +16988,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "3979937020aa61f7",
+      "content_hash": "fe1fda919b557e3c",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -16898,11 +17066,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "1d33cb4b6c0b7848",
+      "content_hash": "5db1823934031c87",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -17056,11 +17223,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "39e28c657cfd3dc4",
+      "content_hash": "78bc3ca25fb006ce",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -17135,11 +17301,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "6c7a7b2184fcf620",
+      "content_hash": "a1ba9d1b33257e96",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -17293,11 +17458,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "442d86e615ce5fce",
+      "content_hash": "d0eb8e221987b630",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -17372,11 +17536,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "fbf181b55f53e91e",
+      "content_hash": "d6d6a2bdd1b92247",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -17530,11 +17693,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "7509c0f39c571001",
+      "content_hash": "3583304925bfd822",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -17688,11 +17850,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "da5b781cb980c5d7",
+      "content_hash": "a20b3df68c1a572a",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -17846,11 +18007,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "4b57e984da8e24b1",
+      "content_hash": "51ce61f53bdab61c",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -18004,11 +18164,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "a4ff13bd852dcdc9",
+      "content_hash": "1c7d3feb8e8e68b0",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -18162,11 +18321,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "8f05d1c2bc49baaf",
+      "content_hash": "cdb02b9c2a6af2c9",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -18241,11 +18399,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "748a0298cf4db8fe",
+      "content_hash": "16d1c3ec94e850a2",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -18399,11 +18556,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "9db85f7d65d392e6",
+      "content_hash": "d11f8f6786c7d588",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -18557,11 +18713,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "5258bf72ecc71f1e",
+      "content_hash": "86734027126aea73",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -18636,11 +18791,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "dd0501711481fe7a",
+      "content_hash": "1effcc8a0de74599",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -18715,11 +18869,10 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "235deacbf32e7128",
+      "content_hash": "a60fa9bbc7c81b52",
       "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
       "decision": "archive",
@@ -18742,97 +18895,6 @@
       "why": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "action": "İşlem gerekmez; arşiv belgesi olarak inceleyebilirsiniz.",
       "notify_key": null
-    },
-    {
-      "id": "ev-dbaec6a2667e",
-      "event_key": "kpss:2013/1:diger:puan",
-      "schema_version": 2,
-      "title": "KPSS-2013/1 Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
-      "publisher": "ÖSYM",
-      "source_id": "osym_sayisal",
-      "source_url": "https://www.osym.gov.tr/kpss20131-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
-      "urls": [
-        "https://www.osym.gov.tr/kpss20131-yeni-yerlestirme-sonuclarina-gore-en-kucuk-ve-en-buyuk-puanlar-onlisans",
-        "https://www.osym.gov.tr/kpss20131-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler"
-      ],
-      "facts": {
-        "kind": "kpss_numeric",
-        "period": "2013/1",
-        "health_specific": false,
-        "general_placement": false,
-        "midwife_positions": null,
-        "ebe_mentioned": false,
-        "table_parsed": false,
-        "attachment_blocked": false,
-        "action_window": null,
-        "hiring_total": null,
-        "legal_status": null,
-        "noise_reason": null,
-        "first_appointment_eligible": null,
-        "published_at": "2013-07-04",
-        "event_date": null,
-        "effective_date": null,
-        "repealed_at": null,
-        "target_date": null,
-        "hospital": null,
-        "document_type": "sayisal_bilgi",
-        "previous_target": null,
-        "verified_source": true,
-        "legacy": false,
-        "rows_sample": []
-      },
-      "evidence": [
-        {
-          "url": "https://www.osym.gov.tr/kpss20131-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
-          "doc_title": "KPSS-2013/1 Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
-          "doc_date": "2013-07-04",
-          "locator": "HTML içerik ¶1",
-          "quote": "KPSS 2013/1 Yerleştirme Sonuçlarına Sayısal Bilgiler",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
-          "url": "https://www.osym.gov.tr/kpss20131-yeni-yerlestirme-sonuclarina-gore-en-kucuk-ve-en-buyuk-puanlar-onlisans",
-          "doc_title": "KPSS-2013/1 Yeni Yerleştirme Sonuçlarına Göre En Küçük ve En Büyük Puanlar (Önlisans)",
-          "doc_date": "2018-02-02",
-          "locator": "HTML içerik ¶1",
-          "quote": "KPSS-2013/1 Yeni Yerleştirme Sonuçlarına Göre En Küçük ve En Büyük Puanlar (Önlisans)",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        }
-      ],
-      "missing_evidence_reason": null,
-      "hospital_ids": [],
-      "legacy_ids": [],
-      "content_hash": "1a927c8a8f611cf0",
-      "first_seen_at": "2026-12-03T13:38:36Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
-      "last_changed_at": "2026-12-04T08:26:37Z",
-      "change": "Değişti: published_at: 2018-02-02 → 2013-07-04",
-      "priority": "P2",
-      "decision": "archive",
-      "reason": "yerlestirme_puan_arsivi",
-      "midwife_share": "unknown",
-      "midwife_positions": null,
-      "document_type": "sayisal_bilgi",
-      "legal_status": null,
-      "first_appointment_eligible": null,
-      "action_window": null,
-      "published_at": "2013-07-04",
-      "event_date": null,
-      "effective_date": null,
-      "repealed_at": null,
-      "target_date": null,
-      "verified": true,
-      "notify_eligible": false,
-      "summary": "KPSS-2013/1 kurum; ebe pozisyon sayısı doğrulanamadı.",
-      "candidate_effect": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
-      "why": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
-      "action": "İşlem gerekmez; arşiv belgesi olarak inceleyebilirsiniz.",
-      "notify_key": null,
-      "previous_values": {
-        "published_at": "2018-02-02"
-      }
     },
     {
       "id": "ev-2fa811d1defb",
@@ -18991,88 +19053,6 @@
       "why": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "action": "İşlem gerekmez; arşiv belgesi olarak inceleyebilirsiniz.",
       "notify_key": null
-    },
-    {
-      "id": "ev-5fd078927aea",
-      "event_key": "kpss:2012/5:diger:puan",
-      "schema_version": 2,
-      "title": "KPSS-2012/5 Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
-      "publisher": "ÖSYM",
-      "source_id": "osym_sayisal",
-      "source_url": "https://www.osym.gov.tr/kpss20125-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
-      "urls": [
-        "https://www.osym.gov.tr/kpss20125-yerlestirme-sonuclarina-iliskin-en-kucuk-ve-en-buyuk-puanlar",
-        "https://www.osym.gov.tr/kpss20125-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler"
-      ],
-      "facts": {
-        "kind": "kpss_numeric",
-        "period": "2012/5",
-        "health_specific": false,
-        "general_placement": false,
-        "midwife_positions": null,
-        "ebe_mentioned": false,
-        "table_parsed": false,
-        "attachment_blocked": false,
-        "action_window": null,
-        "hiring_total": null,
-        "legal_status": null,
-        "noise_reason": null,
-        "first_appointment_eligible": null,
-        "published_at": "2012-12-24",
-        "event_date": null,
-        "effective_date": null,
-        "repealed_at": null,
-        "target_date": null,
-        "hospital": null,
-        "document_type": "sayisal_bilgi",
-        "previous_target": null,
-        "verified_source": true,
-        "legacy": false,
-        "rows_sample": []
-      },
-      "evidence": [
-        {
-          "url": "https://www.osym.gov.tr/kpss20125-yerlestirme-sonuclarina-iliskin-en-kucuk-ve-en-buyuk-puanlar",
-          "doc_title": "KPSS-2012/5 Yerleştirme Sonuçlarına İlişkin En Küçük ve En Büyük Puanlar",
-          "doc_date": "2016-11-17",
-          "locator": "HTML içerik ¶1",
-          "quote": "KPSS-2012/5 Yerleştirme Sonuçlarına İlişkin En Küçük ve En Büyük Puanlar (Ön Lisans)",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        }
-      ],
-      "missing_evidence_reason": "Detay metninde alıntılanabilir bölüm bulunamadı.",
-      "hospital_ids": [],
-      "legacy_ids": [],
-      "content_hash": "08a327b80282ac95",
-      "first_seen_at": "2026-12-04T08:26:37Z",
-      "last_checked_at": "2026-12-04T17:12:43Z",
-      "last_changed_at": "2026-12-04T17:12:43Z",
-      "change": "Değişti: published_at: 2016-11-17 → 2012-12-24",
-      "priority": "P2",
-      "decision": "archive",
-      "reason": "yerlestirme_puan_arsivi",
-      "midwife_share": "unknown",
-      "midwife_positions": null,
-      "document_type": "sayisal_bilgi",
-      "legal_status": null,
-      "first_appointment_eligible": null,
-      "action_window": null,
-      "published_at": "2012-12-24",
-      "event_date": null,
-      "effective_date": null,
-      "repealed_at": null,
-      "target_date": null,
-      "verified": true,
-      "notify_eligible": false,
-      "summary": "KPSS-2012/5 kurum; ebe pozisyon sayısı doğrulanamadı.",
-      "candidate_effect": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
-      "why": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
-      "action": "İşlem gerekmez; arşiv belgesi olarak inceleyebilirsiniz.",
-      "notify_key": null,
-      "previous_values": {
-        "published_at": "2016-11-17"
-      }
     },
     {
       "id": "ev-891e48f3c81b",
@@ -24818,7 +24798,7 @@
       "schema_version": 2,
       "title": "Halk Sağlığı Alanında Haşerelere Karşı İlaçlama Usul ve Esasları Hakkında Yönetmelik",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik",
+      "source_id": "saglik_is_ilanlari",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/185/0/ythaseremucadeledoc.doc?_tag1=7E2CB5B577CEE182BF88656345C97F5DD779DBC3",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/185/0/ythaseremucadeledoc.doc?_tag1=7E2CB5B577CEE182BF88656345C97F5DD779DBC3"
@@ -24855,7 +24835,7 @@
       "legacy_ids": [],
       "content_hash": "7e2cb5b577cee182",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -25259,7 +25239,7 @@
       "schema_version": 2,
       "title": "Kanser Erken Teşhis ve Tarama Merkezleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik",
+      "source_id": "saglik_is_ilanlari",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/257/0/kansererkenteshisvetaramamerkeziyonetmelikdegisikligizip.zip?_tag1=364FDAE2D8B6CD7707334108EDB116B93652F208",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/257/0/kansererkenteshisvetaramamerkeziyonetmelikdegisikligizip.zip?_tag1=364FDAE2D8B6CD7707334108EDB116B93652F208"
@@ -25296,7 +25276,7 @@
       "legacy_ids": [],
       "content_hash": "364fdae2d8b6cd77",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -25868,7 +25848,7 @@
       "schema_version": 2,
       "title": "Sağlik Bakanlıgı Teftiş Kurulu Yönetmeliği (23 Ağustos 2022 tarih ve 31932 sayılı Resmi Gazete)",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik",
+      "source_id": "saglik_is_ilanlari",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/43885/0/saglik-bakanligi-teftis-kurulu-baskanligi-yonetmelikpdf.pdf?_tag1=79377CCBB54D6C8502490ED65039F9C4ACC7F806",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/43885/0/saglik-bakanligi-teftis-kurulu-baskanligi-yonetmelikpdf.pdf?_tag1=79377CCBB54D6C8502490ED65039F9C4ACC7F806"
@@ -25915,7 +25895,7 @@
       "legacy_ids": [],
       "content_hash": "79377ccbb54d6c85",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -26067,7 +26047,7 @@
       "legacy_ids": [],
       "content_hash": "da2529b03c57723d",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -26176,7 +26156,7 @@
       "schema_version": 2,
       "title": "Sağlık Bakanlığı Hizmetiçi Eğitim Yönetmeliği",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik",
+      "source_id": "saglik_is_ilanlari",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/214/0/saglik-bakanligi-hizmet-ici-egitim-yonetmeligi-son-degisiklik-31122012-36239pdf.pdf?_tag1=8C2B4F9B68735D459BBA309A11D9028C42AC85E9",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/214/0/saglik-bakanligi-hizmet-ici-egitim-yonetmeligi-son-degisiklik-31122012-36239pdf.pdf?_tag1=8C2B4F9B68735D459BBA309A11D9028C42AC85E9"
@@ -26223,7 +26203,7 @@
       "legacy_ids": [],
       "content_hash": "8c2b4f9b68735d45",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -26446,7 +26426,7 @@
       "legacy_ids": [],
       "content_hash": "65f736cd63e01888",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -26564,7 +26544,7 @@
       "schema_version": 2,
       "title": "Sağlık Bakanlığı Sicil Amirleri Yönetmeliği",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik",
+      "source_id": "saglik_is_ilanlari",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/211/0/1626pdf.pdf?_tag1=7C4353BD5B2A68E21DF9108D41951E8147F2264C",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/167/0/ytsicilpdf.pdf?_tag1=64F572D07D63545B45D5992453935C14159A8B8E",
@@ -26621,7 +26601,7 @@
       "legacy_ids": [],
       "content_hash": "7c4353bd5b2a68e2",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -26921,7 +26901,7 @@
       "legacy_ids": [],
       "content_hash": "550eeca704d37a58",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -27339,7 +27319,7 @@
       "schema_version": 2,
       "title": "Sağlık Bakanlığı Trafik Hizmetleri Döner Sermaye İşletme Yönetmeliği",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik",
+      "source_id": "saglik_is_ilanlari",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4817&MevzuatTur=7&MevzuatTertip=5",
       "urls": [
         "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4817&MevzuatTur=7&MevzuatTertip=5"
@@ -27374,9 +27354,9 @@
       "missing_evidence_reason": "Belge metni yalnız başlıktan ibaret.",
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "7445726628bc10d8",
+      "content_hash": "3b1ba00fa3bf57a5",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -28087,7 +28067,7 @@
       "legacy_ids": [],
       "content_hash": "c339ab31601f8788",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -28320,7 +28300,7 @@
       "legacy_ids": [],
       "content_hash": "23815b2b7b36770f",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -28813,7 +28793,7 @@
       "legacy_ids": [],
       "content_hash": "c78da52f67fab342",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -28990,7 +28970,7 @@
       "schema_version": 2,
       "title": "Sağlık Bakanlığına Bağlı Eğitim Kurumlarını Hizmete Açma , Kapatma ve Bunlara Ad Verme Usul ve Esaslarına ...",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik",
+      "source_id": "saglik_is_ilanlari",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/164/0/ytacmakapamapdf.pdf?_tag1=C5A37C811D5D404E8B9DCE5D5FD2D18BBDC3AF95",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/164/0/ytacmakapamapdf.pdf?_tag1=C5A37C811D5D404E8B9DCE5D5FD2D18BBDC3AF95"
@@ -29037,7 +29017,7 @@
       "legacy_ids": [],
       "content_hash": "c5a37c811d5d404e",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -29476,7 +29456,7 @@
       "schema_version": 2,
       "title": "Sözleşmeli Sağlık Personeli Atama ve Nakil Yönetmeliği",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik",
+      "source_id": "saglik_is_ilanlari",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/223/0/1631pdf.pdf?_tag1=31740D45EB8ADCE2EC916C7DD484C2A3BC0CDA01",
       "urls": [
         "https://www.saglik.gov.tr/TR-10455/sozlesmeli-saglik-personeli-atama-ve-nakil-yonetmeligi.html",
@@ -29536,7 +29516,7 @@
       ],
       "content_hash": "31740d45eb8adce2",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -29675,7 +29655,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-12-03T13:38:36Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-03T13:38:36Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -29743,7 +29723,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-12-03T13:38:36Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-03T13:38:36Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -29821,7 +29801,7 @@
       "legacy_ids": [],
       "content_hash": "16ddc8e844a3928c",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-02T11:24:48Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -29889,7 +29869,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -29975,9 +29955,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "701a594a2aab330d",
+      "content_hash": "91625095e84a4eec",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -30053,9 +30033,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "cef2b1293121ec9e",
+      "content_hash": "d2473580883b6130",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -30123,7 +30103,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -30191,7 +30171,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -30259,7 +30239,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -30473,7 +30453,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -30541,7 +30521,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -30609,7 +30589,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -30677,7 +30657,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -30745,7 +30725,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -30813,7 +30793,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -30881,7 +30861,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -30949,7 +30929,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -31017,7 +30997,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -31085,7 +31065,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -31153,7 +31133,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -31234,7 +31214,7 @@
       "legacy_ids": [],
       "content_hash": "bd670c5de498816e",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -31305,7 +31285,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -31373,7 +31353,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -31441,7 +31421,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -34633,9 +34613,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "1b4bdd23e8142807",
+      "content_hash": "412a264bb09767f5",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -36207,9 +36187,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "699f288f8a5ece54",
+      "content_hash": "48e8a0bbfc3f7cfa",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -38542,9 +38522,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "cf44133f0bc300e7",
+      "content_hash": "ea480f67fe7bb073",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -40438,9 +40418,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "dc8c5add8a0b415f",
+      "content_hash": "e5fa70b44703b8c8",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-10T10:55:58Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -52712,6 +52692,103 @@
       "notify_key": null
     },
     {
+      "id": "ev-ee9fb60a5e5a",
+      "event_key": "kpss:2021/4:diger:tercih",
+      "schema_version": 2,
+      "title": "KPSS-2021/4: Ulaştırma ve Altyapı Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu",
+      "publisher": "ÖSYM",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss20214-ulastirma-ve-altyapi-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu",
+      "urls": [
+        "https://www.osym.gov.tr/kpss20214-ulastirma-ve-altyapi-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu",
+        "https://www.osym.gov.tr/kpss20214-ulastirma-ve-altyapi-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
+      ],
+      "facts": {
+        "kind": "kpss_guide",
+        "period": "2021/4",
+        "health_specific": false,
+        "general_placement": false,
+        "midwife_positions": null,
+        "ebe_mentioned": false,
+        "table_parsed": false,
+        "attachment_blocked": false,
+        "action_window": {
+          "start": "2021-03-16",
+          "end": "2021-03-23"
+        },
+        "hiring_total": null,
+        "legal_status": null,
+        "noise_reason": null,
+        "first_appointment_eligible": null,
+        "published_at": "2021-05-27",
+        "event_date": "2021-03-16",
+        "effective_date": null,
+        "repealed_at": null,
+        "target_date": null,
+        "hospital": null,
+        "document_type": "tercih_kilavuzu",
+        "previous_target": null,
+        "verified_source": true,
+        "legacy": false,
+        "rows_sample": []
+      },
+      "evidence": [
+        {
+          "url": "https://www.osym.gov.tr/kpss20214-ulastirma-ve-altyapi-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu",
+          "doc_title": "KPSS-2021/4: Ulaştırma ve Altyapı Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu",
+          "doc_date": "2021-05-27",
+          "locator": "HTML içerik ¶1",
+          "quote": "Ulaştırma ve Altyapı Bakanlığı KPSS-2021/4 Tercih Kılavuzu",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss20214-ulastirma-ve-altyapi-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2021/4: Ulaştırma ve Altyapı Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2021-03-15",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, KPSS-2021/4 Tercih Kılavuzuna saat 10.00’dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        }
+      ],
+      "missing_evidence_reason": null,
+      "hospital_ids": [],
+      "legacy_ids": [],
+      "content_hash": "86371885c3ed7a5c",
+      "first_seen_at": "2026-11-30T00:22:00Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
+      "last_changed_at": "2026-12-11T03:59:20Z",
+      "change": "Değişti: published_at: 2021-03-15 → 2021-05-27",
+      "previous_values": {
+        "published_at": "2021-03-15"
+      },
+      "priority": "P3",
+      "decision": "reject",
+      "reason": "saglik_disi_yerlestirme",
+      "midwife_share": null,
+      "midwife_positions": null,
+      "document_type": "tercih_kilavuzu",
+      "legal_status": null,
+      "first_appointment_eligible": null,
+      "action_window": {
+        "start": "2021-03-16",
+        "end": "2021-03-23"
+      },
+      "published_at": "2021-05-27",
+      "event_date": "2021-03-16",
+      "effective_date": null,
+      "repealed_at": null,
+      "target_date": null,
+      "verified": true,
+      "notify_eligible": false,
+      "summary": "KPSS-2021/4 kurum; süre 16 Mart 2021–23 Mart 2021.",
+      "candidate_effect": "Lisans ebe ilk atamasını kapsamıyor.",
+      "why": "Lisans ebe ilk atamasını kapsamıyor.",
+      "action": "İşlem gerekmez.",
+      "notify_key": null
+    },
+    {
       "id": "ev-042e298aa1b4",
       "event_key": "doc:54b417f6b116",
       "schema_version": 2,
@@ -53238,10 +53315,10 @@
       "id": "ev-1ebb70b4adfd",
       "event_key": "kpss:2021/5:diger:tercih",
       "schema_version": 2,
-      "title": "KPSS-2021/5: Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2021/5 Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss20215-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss20215-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss20215-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
         "https://www.osym.gov.tr/kpss20215-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -53277,15 +53354,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss20215-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2021/5: Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2021-04-13",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, KPSS-2021/5 Tercih Kılavuzuna saat 10.45’ten itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss20215-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
           "doc_title": "KPSS-2021/5 Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
           "doc_date": "2021-04-13",
@@ -53293,16 +53361,29 @@
           "quote": "ÇEVRE ve ŞEHİRCİLİK BAKANLIĞI KPSS 2021/5 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss20215-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2021/5: Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2021-04-13",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, KPSS-2021/5 Tercih Kılavuzuna saat 10.45’ten itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "245b38f87741edf0",
+      "content_hash": "b1e79a3501c7769b",
       "first_seen_at": "2026-11-30T00:22:00Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
       "change": "Değişti: event_date: None → 2021-04-15; action_window: None → {'start': '2021-04-15', 'end': '2021-04-21'}",
+      "previous_values": {
+        "event_date": null,
+        "action_window": null
+      },
       "priority": "P3",
       "decision": "reject",
       "reason": "saglik_disi_yerlestirme",
@@ -53326,11 +53407,7 @@
       "candidate_effect": "Lisans ebe ilk atamasını kapsamıyor.",
       "why": "Lisans ebe ilk atamasını kapsamıyor.",
       "action": "İşlem gerekmez.",
-      "notify_key": null,
-      "previous_values": {
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-2d21087b2b59",
@@ -53416,105 +53493,6 @@
       "why": "Lisans ebe ilk atamasını kapsamıyor.",
       "action": "İşlem gerekmez.",
       "notify_key": null
-    },
-    {
-      "id": "ev-ee9fb60a5e5a",
-      "event_key": "kpss:2021/4:diger:tercih",
-      "schema_version": 2,
-      "title": "KPSS-2021/4: Ulaştırma ve Altyapı Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-      "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss20214-ulastirma-ve-altyapi-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-      "urls": [
-        "https://www.osym.gov.tr/kpss20214-ulastirma-ve-altyapi-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu",
-        "https://www.osym.gov.tr/kpss20214-ulastirma-ve-altyapi-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
-      ],
-      "facts": {
-        "kind": "kpss_guide",
-        "period": "2021/4",
-        "health_specific": false,
-        "general_placement": false,
-        "midwife_positions": null,
-        "ebe_mentioned": false,
-        "table_parsed": false,
-        "attachment_blocked": false,
-        "action_window": {
-          "start": "2021-03-16",
-          "end": "2021-03-23"
-        },
-        "hiring_total": null,
-        "legal_status": null,
-        "noise_reason": null,
-        "first_appointment_eligible": null,
-        "published_at": "2021-03-15",
-        "event_date": "2021-03-16",
-        "effective_date": null,
-        "repealed_at": null,
-        "target_date": null,
-        "hospital": null,
-        "document_type": "tercih_kilavuzu",
-        "previous_target": null,
-        "verified_source": true,
-        "legacy": false,
-        "rows_sample": []
-      },
-      "evidence": [
-        {
-          "url": "https://www.osym.gov.tr/kpss20214-ulastirma-ve-altyapi-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2021/4: Ulaştırma ve Altyapı Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2021-03-15",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, KPSS-2021/4 Tercih Kılavuzuna saat 10.00’dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
-          "url": "https://www.osym.gov.tr/kpss20214-ulastirma-ve-altyapi-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu",
-          "doc_title": "KPSS-2021/4: Ulaştırma ve Altyapı Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu",
-          "doc_date": "2021-05-27",
-          "locator": "HTML içerik ¶1",
-          "quote": "Ulaştırma ve Altyapı Bakanlığı KPSS-2021/4 Tercih Kılavuzu",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        }
-      ],
-      "missing_evidence_reason": null,
-      "hospital_ids": [],
-      "legacy_ids": [],
-      "content_hash": "103bdc663840cc33",
-      "first_seen_at": "2026-11-30T00:22:00Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
-      "last_changed_at": "2026-12-04T08:26:37Z",
-      "change": "Değişti: published_at: 2021-05-27 → 2021-03-15; event_date: None → 2021-03-16; action_window: None → {'start': '2021-03-16', 'end': '2021-03-23'}",
-      "priority": "P3",
-      "decision": "reject",
-      "reason": "saglik_disi_yerlestirme",
-      "midwife_share": null,
-      "midwife_positions": null,
-      "document_type": "tercih_kilavuzu",
-      "legal_status": null,
-      "first_appointment_eligible": null,
-      "action_window": {
-        "start": "2021-03-16",
-        "end": "2021-03-23"
-      },
-      "published_at": "2021-03-15",
-      "event_date": "2021-03-16",
-      "effective_date": null,
-      "repealed_at": null,
-      "target_date": null,
-      "verified": true,
-      "notify_eligible": false,
-      "summary": "KPSS-2021/4 kurum; süre 16 Mart 2021–23 Mart 2021.",
-      "candidate_effect": "Lisans ebe ilk atamasını kapsamıyor.",
-      "why": "Lisans ebe ilk atamasını kapsamıyor.",
-      "action": "İşlem gerekmez.",
-      "notify_key": null,
-      "previous_values": {
-        "published_at": "2021-05-27",
-        "event_date": null,
-        "action_window": null
-      }
     },
     {
       "id": "ev-d6c7a162be1e",
@@ -53605,10 +53583,10 @@
       "id": "ev-146c62f5d1f7",
       "event_key": "kpss:2021/3:diger:tercih",
       "schema_version": 2,
-      "title": "KPSS-2021/3: Tarım ve Orman Bakanlığı Meteoroloji Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2021/3: Tarım ve Orman Bakanlığı Meteoroloji Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme İçin Tercih Kılavuzu",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss20213-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss20213-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu",
       "urls": [
         "https://www.osym.gov.tr/kpss20213-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu",
         "https://www.osym.gov.tr/kpss20213-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -53644,15 +53622,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss20213-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2021/3: Tarım ve Orman Bakanlığı Meteoroloji Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2021-01-27",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, KPSS-2021/3 Tercih Kılavuzuna saat 10.00'dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss20213-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu",
           "doc_title": "KPSS-2021/3: Tarım ve Orman Bakanlığı Meteoroloji Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme İçin Tercih Kılavuzu",
           "doc_date": "2021-01-27",
@@ -53660,16 +53629,29 @@
           "quote": "TARIM VE ORMAN BAKANLIĞI METEOROLOJİ GENEL MÜDÜRLÜĞÜ KPSS 2021/3 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss20213-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2021/3: Tarım ve Orman Bakanlığı Meteoroloji Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2021-01-27",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, KPSS-2021/3 Tercih Kılavuzuna saat 10.00'dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "b8fda7cd5836e689",
+      "content_hash": "3fe8fbcc505b5aff",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
       "change": "Değişti: event_date: None → 2021-01-28; action_window: None → {'start': '2021-01-28', 'end': '2021-02-03'}",
+      "previous_values": {
+        "event_date": null,
+        "action_window": null
+      },
       "priority": "P3",
       "decision": "reject",
       "reason": "saglik_disi_yerlestirme",
@@ -53693,11 +53675,7 @@
       "candidate_effect": "Lisans ebe ilk atamasını kapsamıyor.",
       "why": "Lisans ebe ilk atamasını kapsamıyor.",
       "action": "İşlem gerekmez.",
-      "notify_key": null,
-      "previous_values": {
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-9475f6772837",
@@ -53769,6 +53747,123 @@
       "summary": "2020 KPSS- Lisans, Ön Lisans ve Ortaöğretim: Branş Bazında Sıralamaların Güncellenmesi",
       "candidate_effect": "Lisans ebe adaylarının istihdamını etkilemiyor.",
       "why": "Lisans ebe adaylarının istihdamını etkilemiyor.",
+      "action": "İşlem gerekmez.",
+      "notify_key": null
+    },
+    {
+      "id": "ev-fc54c9cbb555",
+      "event_key": "kpss:2020/7:diger:tercih",
+      "schema_version": 2,
+      "title": "KPSS-2020/7: Tarım ve Orman Bakanlığının Sözleşmeli Pozisyonlarına Yeniden Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+      "publisher": "ÖSYM",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss20207-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yeniden-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+      "urls": [
+        "https://www.osym.gov.tr/kpss20207-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yeniden-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+        "https://www.osym.gov.tr/tarim-ve-orman-bakanliginin-kpss20207-tercih-kilavuzunda-yer-alan-sozlesmeli-pozisyonlarina-mahkeme-karari-geregi-yapilan-yeni-yerlestirme-sonuclari-aciklandi",
+        "https://www.osym.gov.tr/tarim-ve-orman-bakanliginin-kpss20207-tercih-kilavuzunda-yer-alan-sozlesmeli-pozisyonlarina-yeniden-yerlestirme-yapilmasi",
+        "https://www.osym.gov.tr/kpss20207-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
+      ],
+      "facts": {
+        "kind": "kpss_guide",
+        "period": "2020/7",
+        "health_specific": false,
+        "general_placement": false,
+        "midwife_positions": null,
+        "ebe_mentioned": false,
+        "table_parsed": false,
+        "attachment_blocked": false,
+        "action_window": {
+          "start": "2020-05-15",
+          "end": "2020-05-28"
+        },
+        "hiring_total": null,
+        "legal_status": null,
+        "noise_reason": null,
+        "first_appointment_eligible": null,
+        "published_at": "2021-01-13",
+        "event_date": "2020-05-15",
+        "effective_date": null,
+        "repealed_at": null,
+        "target_date": null,
+        "hospital": null,
+        "document_type": "tercih_kilavuzu",
+        "previous_target": null,
+        "verified_source": true,
+        "legacy": false,
+        "rows_sample": []
+      },
+      "evidence": [
+        {
+          "url": "https://www.osym.gov.tr/kpss20207-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yeniden-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+          "doc_title": "KPSS-2020/7: Tarım ve Orman Bakanlığının Sözleşmeli Pozisyonlarına Yeniden Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+          "doc_date": "2021-01-13",
+          "locator": "HTML içerik ¶1",
+          "quote": "TARIM VE ORMAN BAKANLIĞI KPSS 2020/7 TERCİH KILAVUZU",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss20207-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2020/7: Tarım ve Orman Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2020-05-14",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, Tarım ve Orman Bakanlığı KPSS-2020/7 Tercih Kılavuzuna saat 10.00’dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/tarim-ve-orman-bakanliginin-kpss20207-tercih-kilavuzunda-yer-alan-sozlesmeli-pozisyonlarina-yeniden-yerlestirme-yapilmasi",
+          "doc_title": "Tarım ve Orman Bakanlığının KPSS-2020/7 Tercih Kılavuzunda Yer Alan Sözleşmeli Pozisyonlarına Yeniden Yerleştirme Yapılması",
+          "doc_date": "2021-01-22",
+          "locator": "HTML içerik ¶3",
+          "quote": "Yürütmenin durdurulması kararı gereğince, ilgili tarihte kamu kurum ve kuruluşlarında görev yapmakta olmaları nedeniyle KPSS-2020/7 yerleştirme işlemlerinde Tarım ve Orman Bakanlığının sözleşmeli pozisyonları için 15-28 Mayıs 2020 tarihleri arasında tercih yapamayan adaylar, 21-27 Ocak 2021 tarihler",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/tarim-ve-orman-bakanliginin-kpss20207-tercih-kilavuzunda-yer-alan-sozlesmeli-pozisyonlarina-mahkeme-karari-geregi-yapilan-yeni-yerlestirme-sonuclari-aciklandi",
+          "doc_title": "Tarım ve Orman Bakanlığının KPSS-2020/7 Tercih Kılavuzunda Yer Alan Sözleşmeli Pozisyonlarına Mahkeme Kararı Gereği Yapılan Yeni Yerleştirme Sonuçları Açıklandı",
+          "doc_date": "2021-04-27",
+          "locator": "HTML içerik ¶3",
+          "quote": "Maddesi ile söz konusu hüküm doğrultusunda ilgili tarihte kamu kurum ve kuruluşlarında görev yapmakta olanların tercihte bulunmasının engellenmesine yönelik KPSS-2020/7 Tercih Kılavuzu hükmünün yürütmesi durdurulmuştur.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        }
+      ],
+      "missing_evidence_reason": null,
+      "hospital_ids": [],
+      "legacy_ids": [],
+      "content_hash": "a2478d5f9e7a404a",
+      "first_seen_at": "2026-12-02T11:24:48Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
+      "last_changed_at": "2026-12-11T03:59:20Z",
+      "change": "Değişti: published_at: 2020-05-14 → 2021-01-13",
+      "previous_values": {
+        "published_at": "2020-05-14"
+      },
+      "priority": "P3",
+      "decision": "reject",
+      "reason": "saglik_disi_yerlestirme",
+      "midwife_share": null,
+      "midwife_positions": null,
+      "document_type": "tercih_kilavuzu",
+      "legal_status": null,
+      "first_appointment_eligible": null,
+      "action_window": {
+        "start": "2020-05-15",
+        "end": "2020-05-28"
+      },
+      "published_at": "2021-01-13",
+      "event_date": "2020-05-15",
+      "effective_date": null,
+      "repealed_at": null,
+      "target_date": null,
+      "verified": true,
+      "notify_eligible": false,
+      "summary": "KPSS-2020/7 kurum; süre 15 Mayıs 2020–28 Mayıs 2020.",
+      "candidate_effect": "Lisans ebe ilk atamasını kapsamıyor.",
+      "why": "Lisans ebe ilk atamasını kapsamıyor.",
       "action": "İşlem gerekmez.",
       "notify_key": null
     },
@@ -55186,10 +55281,10 @@
       "id": "ev-5cdf5a5d263f",
       "event_key": "kpss:2020/13:diger:tercih",
       "schema_version": 2,
-      "title": "KPSS-2020/13 Karayolları Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2020/13: Karayolları Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss202013-karayollari-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss202013-karayollari-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss202013-karayollari-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
         "https://www.osym.gov.tr/kpss202013-karayollari-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -55225,15 +55320,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss202013-karayollari-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2020/13 Karayolları Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2020-10-06",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, Karayolları Genel Müdürlüğü KPSS-2020/13 Tercih Kılavuzuna saat 10.00’dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss202013-karayollari-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
           "doc_title": "KPSS-2020/13: Karayolları Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
           "doc_date": "2020-10-06",
@@ -55241,16 +55327,29 @@
           "quote": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ KPSS 2020/13 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss202013-karayollari-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2020/13 Karayolları Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2020-10-06",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, Karayolları Genel Müdürlüğü KPSS-2020/13 Tercih Kılavuzuna saat 10.00’dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "b097fc657e056304",
+      "content_hash": "1164db79ae1636ee",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
       "change": "Değişti: event_date: None → 2020-10-07; action_window: None → {'start': '2020-10-07', 'end': '2020-10-12'}",
+      "previous_values": {
+        "event_date": null,
+        "action_window": null
+      },
       "priority": "P3",
       "decision": "reject",
       "reason": "saglik_disi_yerlestirme",
@@ -55274,20 +55373,16 @@
       "candidate_effect": "Lisans ebe ilk atamasını kapsamıyor.",
       "why": "Lisans ebe ilk atamasını kapsamıyor.",
       "action": "İşlem gerekmez.",
-      "notify_key": null,
-      "previous_values": {
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-af84ffc99d33",
       "event_key": "kpss:2020/12:diger:tercih",
       "schema_version": 2,
-      "title": "KPSS-2020/12 Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2020/12: Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss202012-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss202012-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss202012-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
         "https://www.osym.gov.tr/kpss202012-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -55323,15 +55418,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss202012-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2020/12 Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2020-09-30",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, Çevre ve Şehircilik Bakanlığı KPSS-2020/12 Tercih Kılavuzuna saat 11.00’den itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss202012-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
           "doc_title": "KPSS-2020/12: Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
           "doc_date": "2020-09-30",
@@ -55339,16 +55425,29 @@
           "quote": "ÇEVRE ve ŞEHİRCİLİK BAKANLIĞI KPSS 2020/12 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss202012-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2020/12 Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2020-09-30",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, Çevre ve Şehircilik Bakanlığı KPSS-2020/12 Tercih Kılavuzuna saat 11.00’den itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "15ae2b5f74ec4fe2",
+      "content_hash": "dd487f63b59c674a",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T08:26:37Z",
       "change": "Değişti: event_date: None → 2020-10-02; action_window: None → {'start': '2020-10-02', 'end': '2020-10-07'}",
+      "previous_values": {
+        "event_date": null,
+        "action_window": null
+      },
       "priority": "P3",
       "decision": "reject",
       "reason": "saglik_disi_yerlestirme",
@@ -55372,11 +55471,7 @@
       "candidate_effect": "Lisans ebe ilk atamasını kapsamıyor.",
       "why": "Lisans ebe ilk atamasını kapsamıyor.",
       "action": "İşlem gerekmez.",
-      "notify_key": null,
-      "previous_values": {
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-adb8bd06cde1",
@@ -56156,10 +56251,10 @@
       "id": "ev-a4a322789d76",
       "event_key": "kpss:2020/10:diger:tercih",
       "schema_version": 2,
-      "title": "KPSS-2020/10 Tarım ve Orman Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2020/10: Tarım ve Orman Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss202010-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss202010-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss202010-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
         "https://www.osym.gov.tr/kpss202010-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -56181,7 +56276,7 @@
         "legal_status": null,
         "noise_reason": null,
         "first_appointment_eligible": null,
-        "published_at": "2020-08-27",
+        "published_at": "2020-08-28",
         "event_date": "2020-08-31",
         "effective_date": null,
         "repealed_at": null,
@@ -56195,15 +56290,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss202010-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2020/10 Tarım ve Orman Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2020-08-27",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, Tarım ve Orman Bakanlığı KPSS-2020/10 Tercih Kılavuzuna saat 10.00’dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss202010-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
           "doc_title": "KPSS-2020/10: Tarım ve Orman Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
           "doc_date": "2020-08-28",
@@ -56211,16 +56297,28 @@
           "quote": "TARIM VE ORMAN BAKANLIĞI KPSS 2020/10 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss202010-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2020/10 Tarım ve Orman Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2020-08-27",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, Tarım ve Orman Bakanlığı KPSS-2020/10 Tercih Kılavuzuna saat 10.00’dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "063eda668d3c30d6",
+      "content_hash": "4eaee2e8165c827a",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T08:26:37Z",
-      "last_changed_at": "2026-12-04T08:26:37Z",
-      "change": "Değişti: published_at: 2020-08-28 → 2020-08-27; event_date: None → 2020-08-31; action_window: None → {'start': '2020-08-31', 'end': '2020-09-03'}",
+      "last_checked_at": "2026-12-11T03:59:20Z",
+      "last_changed_at": "2026-12-11T03:59:20Z",
+      "change": "Değişti: published_at: 2020-08-27 → 2020-08-28",
+      "previous_values": {
+        "published_at": "2020-08-27"
+      },
       "priority": "P3",
       "decision": "reject",
       "reason": "saglik_disi_yerlestirme",
@@ -56233,7 +56331,7 @@
         "start": "2020-08-31",
         "end": "2020-09-03"
       },
-      "published_at": "2020-08-27",
+      "published_at": "2020-08-28",
       "event_date": "2020-08-31",
       "effective_date": null,
       "repealed_at": null,
@@ -56244,12 +56342,7 @@
       "candidate_effect": "Lisans ebe ilk atamasını kapsamıyor.",
       "why": "Lisans ebe ilk atamasını kapsamıyor.",
       "action": "İşlem gerekmez.",
-      "notify_key": null,
-      "previous_values": {
-        "published_at": "2020-08-28",
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-9e0f4fec1ce8",
@@ -56615,10 +56708,10 @@
       "id": "ev-598c44d44e2d",
       "event_key": "kpss:2020/9:diger:tercih",
       "schema_version": 2,
-      "title": "KPSS-2020/9 Tarım ve Orman Bakanlığı Meteoroloji Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2020/9: Tarım ve Orman Bakanlığı Meteoroloji Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme İçin Tercih Kılavuzu",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss20209-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss20209-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu",
       "urls": [
         "https://www.osym.gov.tr/kpss20209-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu",
         "https://www.osym.gov.tr/kpss20209-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -56654,15 +56747,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss20209-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2020/9 Tarım ve Orman Bakanlığı Meteoroloji Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2020-07-07",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, Tarım ve Orman Bakanlığı Meteoroloji Genel Müdürlüğü KPSS-2020/9 Tercih Kılavuzuna saat 10.00’dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss20209-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu",
           "doc_title": "KPSS-2020/9: Tarım ve Orman Bakanlığı Meteoroloji Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme İçin Tercih Kılavuzu",
           "doc_date": "2020-07-07",
@@ -56670,16 +56754,29 @@
           "quote": "- TARIM VE ORMAN BAKANLIĞI METEOROLOJİ GENEL MÜDÜRLÜĞÜ KPSS 2020/9 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss20209-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2020/9 Tarım ve Orman Bakanlığı Meteoroloji Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2020-07-07",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, Tarım ve Orman Bakanlığı Meteoroloji Genel Müdürlüğü KPSS-2020/9 Tercih Kılavuzuna saat 10.00’dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "29fe1dfcf62d99e2",
+      "content_hash": "1da811dd9a774484",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T23:59:33Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T23:59:33Z",
       "change": "Değişti: event_date: None → 2020-07-08; action_window: None → {'start': '2020-07-08', 'end': '2020-07-13'}",
+      "previous_values": {
+        "event_date": null,
+        "action_window": null
+      },
       "priority": "P3",
       "decision": "reject",
       "reason": "saglik_disi_yerlestirme",
@@ -56703,11 +56800,7 @@
       "candidate_effect": "Lisans ebe ilk atamasını kapsamıyor.",
       "why": "Lisans ebe ilk atamasını kapsamıyor.",
       "action": "İşlem gerekmez.",
-      "notify_key": null,
-      "previous_values": {
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-690f453848e7",
@@ -56932,123 +57025,6 @@
       "notify_key": null
     },
     {
-      "id": "ev-fc54c9cbb555",
-      "event_key": "kpss:2020/7:diger:tercih",
-      "schema_version": 2,
-      "title": "KPSS-2020/7: Tarım ve Orman Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-      "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss20207-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-      "urls": [
-        "https://www.osym.gov.tr/kpss20207-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yeniden-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
-        "https://www.osym.gov.tr/tarim-ve-orman-bakanliginin-kpss20207-tercih-kilavuzunda-yer-alan-sozlesmeli-pozisyonlarina-mahkeme-karari-geregi-yapilan-yeni-yerlestirme-sonuclari-aciklandi",
-        "https://www.osym.gov.tr/tarim-ve-orman-bakanliginin-kpss20207-tercih-kilavuzunda-yer-alan-sozlesmeli-pozisyonlarina-yeniden-yerlestirme-yapilmasi",
-        "https://www.osym.gov.tr/kpss20207-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
-      ],
-      "facts": {
-        "kind": "kpss_guide",
-        "period": "2020/7",
-        "health_specific": false,
-        "general_placement": false,
-        "midwife_positions": null,
-        "ebe_mentioned": false,
-        "table_parsed": false,
-        "attachment_blocked": false,
-        "action_window": {
-          "start": "2020-05-15",
-          "end": "2020-05-28"
-        },
-        "hiring_total": null,
-        "legal_status": null,
-        "noise_reason": null,
-        "first_appointment_eligible": null,
-        "published_at": "2020-05-14",
-        "event_date": "2020-05-15",
-        "effective_date": null,
-        "repealed_at": null,
-        "target_date": null,
-        "hospital": null,
-        "document_type": "tercih_kilavuzu",
-        "previous_target": null,
-        "verified_source": true,
-        "legacy": false,
-        "rows_sample": []
-      },
-      "evidence": [
-        {
-          "url": "https://www.osym.gov.tr/kpss20207-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2020/7: Tarım ve Orman Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2020-05-14",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, Tarım ve Orman Bakanlığı KPSS-2020/7 Tercih Kılavuzuna saat 10.00’dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
-          "url": "https://www.osym.gov.tr/tarim-ve-orman-bakanliginin-kpss20207-tercih-kilavuzunda-yer-alan-sozlesmeli-pozisyonlarina-yeniden-yerlestirme-yapilmasi",
-          "doc_title": "Tarım ve Orman Bakanlığının KPSS-2020/7 Tercih Kılavuzunda Yer Alan Sözleşmeli Pozisyonlarına Yeniden Yerleştirme Yapılması",
-          "doc_date": "2021-01-22",
-          "locator": "HTML içerik ¶3",
-          "quote": "Yürütmenin durdurulması kararı gereğince, ilgili tarihte kamu kurum ve kuruluşlarında görev yapmakta olmaları nedeniyle KPSS-2020/7 yerleştirme işlemlerinde Tarım ve Orman Bakanlığının sözleşmeli pozisyonları için 15-28 Mayıs 2020 tarihleri arasında tercih yapamayan adaylar, 21-27 Ocak 2021 tarihler",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
-          "url": "https://www.osym.gov.tr/tarim-ve-orman-bakanliginin-kpss20207-tercih-kilavuzunda-yer-alan-sozlesmeli-pozisyonlarina-mahkeme-karari-geregi-yapilan-yeni-yerlestirme-sonuclari-aciklandi",
-          "doc_title": "Tarım ve Orman Bakanlığının KPSS-2020/7 Tercih Kılavuzunda Yer Alan Sözleşmeli Pozisyonlarına Mahkeme Kararı Gereği Yapılan Yeni Yerleştirme Sonuçları Açıklandı",
-          "doc_date": "2021-04-27",
-          "locator": "HTML içerik ¶3",
-          "quote": "Maddesi ile söz konusu hüküm doğrultusunda ilgili tarihte kamu kurum ve kuruluşlarında görev yapmakta olanların tercihte bulunmasının engellenmesine yönelik KPSS-2020/7 Tercih Kılavuzu hükmünün yürütmesi durdurulmuştur.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
-          "url": "https://www.osym.gov.tr/kpss20207-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yeniden-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
-          "doc_title": "KPSS-2020/7: Tarım ve Orman Bakanlığının Sözleşmeli Pozisyonlarına Yeniden Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
-          "doc_date": "2021-01-13",
-          "locator": "HTML içerik ¶1",
-          "quote": "TARIM VE ORMAN BAKANLIĞI KPSS 2020/7 TERCİH KILAVUZU",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        }
-      ],
-      "missing_evidence_reason": null,
-      "hospital_ids": [],
-      "legacy_ids": [],
-      "content_hash": "6a166bc105009477",
-      "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T23:59:33Z",
-      "last_changed_at": "2026-12-04T23:59:33Z",
-      "change": "Değişti: published_at: 2021-01-22 → 2020-05-14",
-      "previous_values": {
-        "published_at": "2021-01-22"
-      },
-      "priority": "P3",
-      "decision": "reject",
-      "reason": "saglik_disi_yerlestirme",
-      "midwife_share": null,
-      "midwife_positions": null,
-      "document_type": "tercih_kilavuzu",
-      "legal_status": null,
-      "first_appointment_eligible": null,
-      "action_window": {
-        "start": "2020-05-15",
-        "end": "2020-05-28"
-      },
-      "published_at": "2020-05-14",
-      "event_date": "2020-05-15",
-      "effective_date": null,
-      "repealed_at": null,
-      "target_date": null,
-      "verified": true,
-      "notify_eligible": false,
-      "summary": "KPSS-2020/7 kurum; süre 15 Mayıs 2020–28 Mayıs 2020.",
-      "candidate_effect": "Lisans ebe ilk atamasını kapsamıyor.",
-      "why": "Lisans ebe ilk atamasını kapsamıyor.",
-      "action": "İşlem gerekmez.",
-      "notify_key": null
-    },
-    {
       "id": "ev-fffe1cd07e3f",
       "event_key": "kpss:2020/6:diger:sonuc",
       "schema_version": 2,
@@ -57137,10 +57113,10 @@
       "id": "ev-90f7e9221fd1",
       "event_key": "kpss:2020/6:diger:tercih",
       "schema_version": 2,
-      "title": "KPSS-2020/6 Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2020/6: Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss20206-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss20206-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss20206-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
         "https://www.osym.gov.tr/kpss20206-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -57162,7 +57138,7 @@
         "legal_status": null,
         "noise_reason": null,
         "first_appointment_eligible": null,
-        "published_at": "2020-04-17",
+        "published_at": "2020-04-20",
         "event_date": "2020-04-22",
         "effective_date": null,
         "repealed_at": null,
@@ -57176,15 +57152,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss20206-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2020/6 Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2020-04-17",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, Çevre ve Şehircilik Bakanlığı KPSS-2020/6 Tercih Kılavuzuna saat 10.00'dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss20206-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
           "doc_title": "KPSS-2020/6: Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
           "doc_date": "2020-04-20",
@@ -57192,16 +57159,28 @@
           "quote": "ÇEVRE ve ŞEHİRCİLİK BAKANLIĞI KPSS 2020/6 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss20206-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2020/6 Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2020-04-17",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, Çevre ve Şehircilik Bakanlığı KPSS-2020/6 Tercih Kılavuzuna saat 10.00'dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "f6151bf6a9a0987e",
+      "content_hash": "c9d7c49288173ff0",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T23:59:33Z",
-      "last_changed_at": "2026-12-04T23:59:33Z",
-      "change": "Değişti: published_at: 2020-04-20 → 2020-04-17; event_date: None → 2020-04-22; action_window: None → {'start': '2020-04-22', 'end': '2020-04-29'}",
+      "last_checked_at": "2026-12-11T03:59:20Z",
+      "last_changed_at": "2026-12-11T03:59:20Z",
+      "change": "Değişti: published_at: 2020-04-17 → 2020-04-20",
+      "previous_values": {
+        "published_at": "2020-04-17"
+      },
       "priority": "P3",
       "decision": "reject",
       "reason": "saglik_disi_yerlestirme",
@@ -57214,7 +57193,7 @@
         "start": "2020-04-22",
         "end": "2020-04-29"
       },
-      "published_at": "2020-04-17",
+      "published_at": "2020-04-20",
       "event_date": "2020-04-22",
       "effective_date": null,
       "repealed_at": null,
@@ -57225,12 +57204,7 @@
       "candidate_effect": "Lisans ebe ilk atamasını kapsamıyor.",
       "why": "Lisans ebe ilk atamasını kapsamıyor.",
       "action": "İşlem gerekmez.",
-      "notify_key": null,
-      "previous_values": {
-        "published_at": "2020-04-20",
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-10783f6e25dd",
@@ -57406,10 +57380,10 @@
       "id": "ev-3804a0f82c5f",
       "event_key": "kpss:2020/3:diger:tercih",
       "schema_version": 2,
-      "title": "KPSS-2020/3 Çevre ve Şehircilik Bakanlığı Tapu ve Kadastro Genel Müdürlüğü Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2020/3: Çevre ve Şehircilik Bakanlığı Tapu ve Kadastro Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme İçin Tercih Kılavuzu ve Tablo",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss20203-cevre-ve-sehircilik-bakanligi-tapu-ve-kadastro-genel-mudurlugu-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss20203-cevre-ve-sehircilik-bakanligi-tapu-ve-kadastro-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablo",
       "urls": [
         "https://www.osym.gov.tr/kpss20203-cevre-ve-sehircilik-bakanligi-tapu-ve-kadastro-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablo",
         "https://www.osym.gov.tr/kpss20203-cevre-ve-sehircilik-bakanligi-tapu-ve-kadastro-genel-mudurlugu-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -57445,15 +57419,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss20203-cevre-ve-sehircilik-bakanligi-tapu-ve-kadastro-genel-mudurlugu-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2020/3 Çevre ve Şehircilik Bakanlığı Tapu ve Kadastro Genel Müdürlüğü Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2019-12-31",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, Çevre ve Şehircilik Bakanlığı Tapu ve Kadastro Genel Müdürlüğü KPSS-2020/3 Tercih Kılavuzuna saat 10.00'dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss20203-cevre-ve-sehircilik-bakanligi-tapu-ve-kadastro-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablo",
           "doc_title": "KPSS-2020/3: Çevre ve Şehircilik Bakanlığı Tapu ve Kadastro Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme İçin Tercih Kılavuzu ve Tablo",
           "doc_date": "2019-12-31",
@@ -57461,16 +57426,29 @@
           "quote": "ÇEVRE ve ŞEHİRCİLİK BAKANLIĞI TAPU ve KADASTRO GENEL MÜDÜRLÜĞÜ KPSS 2020/3 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss20203-cevre-ve-sehircilik-bakanligi-tapu-ve-kadastro-genel-mudurlugu-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2020/3 Çevre ve Şehircilik Bakanlığı Tapu ve Kadastro Genel Müdürlüğü Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2019-12-31",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, Çevre ve Şehircilik Bakanlığı Tapu ve Kadastro Genel Müdürlüğü KPSS-2020/3 Tercih Kılavuzuna saat 10.00'dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "0173b7ad7a9e5d1c",
+      "content_hash": "d6432492a1ae35be",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T23:59:33Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T23:59:33Z",
       "change": "Değişti: event_date: None → 2020-01-08; action_window: None → {'start': '2020-01-08', 'end': '2020-01-15'}",
+      "previous_values": {
+        "event_date": null,
+        "action_window": null
+      },
       "priority": "P3",
       "decision": "reject",
       "reason": "saglik_disi_yerlestirme",
@@ -57494,20 +57472,16 @@
       "candidate_effect": "Lisans ebe ilk atamasını kapsamıyor.",
       "why": "Lisans ebe ilk atamasını kapsamıyor.",
       "action": "İşlem gerekmez.",
-      "notify_key": null,
-      "previous_values": {
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-1675a3977534",
       "event_key": "kpss:2019/8:diger:tercih",
       "schema_version": 2,
-      "title": "KPSS-2019/8 Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2019/8: Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss20198-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss20198-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss20198-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
         "https://www.osym.gov.tr/kpss20198-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
@@ -57543,15 +57517,6 @@
       },
       "evidence": [
         {
-          "url": "https://www.osym.gov.tr/kpss20198-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2019/8 Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2019-12-17",
-          "locator": "HTML içerik ¶3",
-          "quote": "Adaylar, Çevre ve Şehircilik Bakanlığı KPSS-2019/8 Tercih Kılavuzuna saat 10.00'dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss20198-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
           "doc_title": "KPSS-2019/8: Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme İçin Tercih Kılavuzu ve Tablolar",
           "doc_date": "2019-12-17",
@@ -57559,16 +57524,29 @@
           "quote": "ÇEVRE ve ŞEHİRCİLİK BAKANLIĞI KPSS 2019/8 TERCİH KILAVUZU",
           "doc_type": "html",
           "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss20198-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2019/8 Çevre ve Şehircilik Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2019-12-17",
+          "locator": "HTML içerik ¶3",
+          "quote": "Adaylar, Çevre ve Şehircilik Bakanlığı KPSS-2019/8 Tercih Kılavuzuna saat 10.00'dan itibaren aşağıdaki bağlantıdan erişebileceklerdir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "b1f631106ea0f238",
+      "content_hash": "e45591953d7db15a",
       "first_seen_at": "2026-12-02T11:24:48Z",
-      "last_checked_at": "2026-12-04T23:59:33Z",
+      "last_checked_at": "2026-12-11T03:59:20Z",
       "last_changed_at": "2026-12-04T23:59:33Z",
       "change": "Değişti: event_date: None → 2019-12-18; action_window: None → {'start': '2019-12-18', 'end': '2019-12-25'}",
+      "previous_values": {
+        "event_date": null,
+        "action_window": null
+      },
       "priority": "P3",
       "decision": "reject",
       "reason": "saglik_disi_yerlestirme",
@@ -57592,11 +57570,7 @@
       "candidate_effect": "Lisans ebe ilk atamasını kapsamıyor.",
       "why": "Lisans ebe ilk atamasını kapsamıyor.",
       "action": "İşlem gerekmez.",
-      "notify_key": null,
-      "previous_values": {
-        "event_date": null,
-        "action_window": null
-      }
+      "notify_key": null
     },
     {
       "id": "ev-0bc93bb2fa1c",
@@ -59006,7 +58980,7 @@
         "doc_type": "html"
       },
       "seed": false,
-      "verified_at": "2026-12-10T10:55:58Z",
+      "verified_at": "2026-12-11T03:59:20Z",
       "status": "verified"
     },
     {
@@ -59023,7 +58997,7 @@
         "doc_type": "html"
       },
       "seed": false,
-      "verified_at": "2026-12-10T10:55:58Z",
+      "verified_at": "2026-12-11T03:59:20Z",
       "status": "verified"
     }
   ]
