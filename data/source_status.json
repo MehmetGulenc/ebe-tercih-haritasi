@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T03:59:20Z",
+  "updated_at": "2026-12-11T20:29:02Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-11T03:59:20Z",
+  "last_discovery_at": "2026-12-11T20:29:02Z",
   "critical_failure": false,
   "sources": [
     {
@@ -59,15 +59,17 @@
       "scope": "KPSS duyuru arşivi",
       "critical": true,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "ağ hatası: TimeoutError"
+        "ok": true,
+        "links": 783,
+        "candidates": 752,
+        "filtered": 31,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 244
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
@@ -76,25 +78,25 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 0,
+        "skipped_old": 9,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
+        "P2": 9,
+        "P3": 51,
+        "duplicate": 9,
         "new": 0,
-        "changed": 0
+        "changed": 51
       },
-      "zero_reason": "kesif_hatasi: ağ hatası: TimeoutError",
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "osym_kilavuzlar",
@@ -109,7 +111,7 @@
         "filtered": 17,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 64
+        "known_skipped": 90
       },
       "detail": {
         "attempted": 20,
@@ -122,7 +124,7 @@
         "ok": 0,
         "blocked": 0,
         "failed": 3,
-        "skipped_old": 132,
+        "skipped_old": 178,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -132,27 +134,27 @@
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 8,
-        "P3": 13,
+        "P2": 6,
+        "P3": 23,
         "duplicate": 0,
-        "new": 2,
-        "changed": 19
+        "new": 23,
+        "changed": 6
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [
         {
           "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2020/KPSS/TERCIH14/tablo301122020.pdf",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2017/KPSS/TERCIH3/Tablo-3_02032017.pdf",
           "error": "resmî olmayan veya https olmayan adres"
         },
         {
           "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2020/KPSS/TERCIH14/niteliklisans_01122020.pdf",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2017/KPSS/TERCIH3/Nitelik_Lisans02032017.pdf",
           "error": "resmî olmayan veya https olmayan adres"
         },
         {
           "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2020/KPSS/TERCIH14/kilavuz_01122020.pdf",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2017/KPSS/TERCIH3/TERCIHKILAVUZU02032017.pdf",
           "error": "resmî olmayan veya https olmayan adres"
         }
       ],
@@ -171,7 +173,7 @@
         "filtered": 1,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 89
+        "known_skipped": 114
       },
       "detail": {
         "attempted": 20,
@@ -184,7 +186,7 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 64,
+        "skipped_old": 56,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -195,9 +197,9 @@
         "P0": 0,
         "P1": 0,
         "P2": 20,
-        "P3": 15,
+        "P3": 19,
         "duplicate": 0,
-        "new": 15,
+        "new": 19,
         "changed": 20
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
@@ -212,8 +214,8 @@
       "critical": true,
       "discovery": {
         "ok": true,
-        "links": 516,
-        "candidates": 159,
+        "links": 520,
+        "candidates": 163,
         "filtered": 357,
         "error": null,
         "pages_ok": 1,
@@ -241,9 +243,9 @@
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 22,
+        "P3": 26,
         "duplicate": 10,
-        "new": 0,
+        "new": 4,
         "changed": 12
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
@@ -305,8 +307,8 @@
       "discovery": {
         "ok": true,
         "links": 1018,
-        "candidates": 565,
-        "filtered": 453,
+        "candidates": 567,
+        "filtered": 451,
         "error": null,
         "pages_ok": 1,
         "known_skipped": 4
@@ -333,10 +335,10 @@
         "P0": 0,
         "P1": 0,
         "P2": 15,
-        "P3": 58,
+        "P3": 59,
         "duplicate": 5,
-        "new": 53,
-        "changed": 15
+        "new": 55,
+        "changed": 14
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -351,15 +353,15 @@
       "discovery": {
         "ok": true,
         "links": 1018,
-        "candidates": 565,
-        "filtered": 453,
+        "candidates": 567,
+        "filtered": 451,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 9
+        "known_skipped": 11
       },
       "detail": {
-        "attempted": 4,
-        "ok": 4,
+        "attempted": 3,
+        "ok": 3,
         "failed": 0,
         "blocked": 0
       },
@@ -372,15 +374,15 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 4,
+        "ok": 3,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 4,
-        "duplicate": 4,
+        "P3": 3,
+        "duplicate": 3,
         "new": 0,
         "changed": 0
       },
