@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-12T10:41:16Z",
+  "updated_at": "2026-12-13T02:27:54Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-12T10:41:16Z",
+  "last_discovery_at": "2026-12-13T02:27:54Z",
   "critical_failure": false,
   "sources": [
     {
@@ -19,7 +19,7 @@
         "filtered": 0,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 36
+        "known_skipped": 34
       },
       "detail": {
         "attempted": 0,
@@ -43,10 +43,10 @@
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 10,
+        "P3": 12,
         "duplicate": 0,
         "new": 0,
-        "changed": 10
+        "changed": 12
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -59,15 +59,17 @@
       "scope": "KPSS duyuru arşivi",
       "critical": true,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "ağ hatası: TimeoutError"
+        "ok": true,
+        "links": 783,
+        "candidates": 752,
+        "filtered": 31,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 302
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
@@ -76,25 +78,25 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 0,
+        "skipped_old": 7,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "P2": 7,
+        "P3": 68,
+        "duplicate": 9,
+        "new": 51,
+        "changed": 15
       },
-      "zero_reason": "kesif_hatasi: ağ hatası: TimeoutError",
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "osym_kilavuzlar",
@@ -109,7 +111,7 @@
         "filtered": 17,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 82
+        "known_skipped": 95
       },
       "detail": {
         "attempted": 20,
@@ -122,7 +124,7 @@
         "ok": 0,
         "blocked": 0,
         "failed": 3,
-        "skipped_old": 163,
+        "skipped_old": 142,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -132,27 +134,27 @@
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 7,
-        "P3": 19,
-        "duplicate": 0,
-        "new": 17,
+        "P2": 5,
+        "P3": 27,
+        "duplicate": 4,
+        "new": 23,
         "changed": 9
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [
         {
           "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2019/KPSS/TERCIH4/tablo3_31072019.pdf",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2017/KPSS/TERCIH8/TABLO-1_21072017.pdf",
           "error": "resmî olmayan veya https olmayan adres"
         },
         {
           "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2019/KPSS/TERCIH4/niteliklisans31072019.pdf",
+          "url": " http://dokuman.osym.gov.tr/pdfdokuman/2017/KPSS/TERCIH8/KILAVUZ21072017.pdf",
           "error": "resmî olmayan veya https olmayan adres"
         },
         {
           "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2019/KPSS/TERCIH4/sagliktkilavuz31072019.pdf",
+          "url": " http://dokuman.osym.gov.tr/pdfdokuman/2017/KPSS/TERCIH8/dilekce21072017.pdf",
           "error": "resmî olmayan veya https olmayan adres"
         }
       ],
@@ -171,7 +173,7 @@
         "filtered": 1,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 144
+        "known_skipped": 173
       },
       "detail": {
         "attempted": 20,
@@ -184,7 +186,7 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 40,
+        "skipped_old": 20,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -195,9 +197,9 @@
         "P0": 0,
         "P1": 0,
         "P2": 20,
-        "P3": 24,
+        "P3": 28,
         "duplicate": 0,
-        "new": 24,
+        "new": 28,
         "changed": 20
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
@@ -217,11 +219,11 @@
         "filtered": 357,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 137
+        "known_skipped": 141
       },
       "detail": {
-        "attempted": 2,
-        "ok": 2,
+        "attempted": 1,
+        "ok": 1,
         "failed": 0,
         "blocked": 0
       },
@@ -234,17 +236,17 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 2,
+        "ok": 1,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 26,
+        "P3": 22,
         "duplicate": 10,
         "new": 0,
-        "changed": 16
+        "changed": 12
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -427,8 +429,8 @@
         "P2": 2,
         "P3": 30,
         "duplicate": 1,
-        "new": 29,
-        "changed": 3
+        "new": 28,
+        "changed": 4
       },
       "zero_reason": null,
       "errors": [
@@ -452,34 +454,35 @@
         "candidates": 192,
         "filtered": 389,
         "error": null,
-        "pages_ok": 1
+        "pages_ok": 1,
+        "known_skipped": 11
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 10,
+        "ok": 10,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 1,
+        "ok": 1,
         "blocked": 0,
         "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 11,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "P2": 10,
+        "P3": 6,
+        "duplicate": 1,
+        "new": 5,
+        "changed": 10
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [
