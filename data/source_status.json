@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-13T02:27:54Z",
+  "updated_at": "2026-12-13T16:23:02Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-13T02:27:54Z",
+  "last_discovery_at": "2026-12-13T16:23:02Z",
   "critical_failure": false,
   "sources": [
     {
@@ -19,7 +19,7 @@
         "filtered": 0,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 34
+        "known_skipped": 36
       },
       "detail": {
         "attempted": 0,
@@ -43,10 +43,10 @@
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 12,
+        "P3": 10,
         "duplicate": 0,
         "new": 0,
-        "changed": 12
+        "changed": 10
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -65,7 +65,7 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 302
+        "known_skipped": 317
       },
       "detail": {
         "attempted": 20,
@@ -78,7 +78,7 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 7,
+        "skipped_old": 2,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -88,11 +88,11 @@
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 7,
-        "P3": 68,
-        "duplicate": 9,
-        "new": 51,
-        "changed": 15
+        "P2": 3,
+        "P3": 69,
+        "duplicate": 12,
+        "new": 56,
+        "changed": 7
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -111,7 +111,7 @@
         "filtered": 17,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 95
+        "known_skipped": 100
       },
       "detail": {
         "attempted": 20,
@@ -120,11 +120,11 @@
         "blocked": 0
       },
       "attachment": {
-        "attempted": 3,
+        "attempted": 0,
         "ok": 0,
         "blocked": 0,
-        "failed": 3,
-        "skipped_old": 142,
+        "failed": 0,
+        "skipped_old": 113,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -134,31 +134,15 @@
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 5,
-        "P3": 27,
-        "duplicate": 4,
-        "new": 23,
-        "changed": 9
+        "P2": 0,
+        "P3": 33,
+        "duplicate": 7,
+        "new": 26,
+        "changed": 7
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2017/KPSS/TERCIH8/TABLO-1_21072017.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        },
-        {
-          "stage": "attachment",
-          "url": " http://dokuman.osym.gov.tr/pdfdokuman/2017/KPSS/TERCIH8/KILAVUZ21072017.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        },
-        {
-          "stage": "attachment",
-          "url": " http://dokuman.osym.gov.tr/pdfdokuman/2017/KPSS/TERCIH8/dilekce21072017.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        }
-      ],
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "osym_sayisal",
@@ -173,11 +157,11 @@
         "filtered": 1,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 173
+        "known_skipped": 193
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 5,
+        "ok": 5,
         "failed": 0,
         "blocked": 0
       },
@@ -186,21 +170,21 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 20,
+        "skipped_old": 1,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 20,
+        "ok": 5,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 20,
-        "P3": 28,
+        "P2": 4,
+        "P3": 33,
         "duplicate": 0,
-        "new": 28,
-        "changed": 20
+        "new": 33,
+        "changed": 4
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -455,11 +439,11 @@
         "filtered": 389,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 11
+        "known_skipped": 18
       },
       "detail": {
-        "attempted": 10,
-        "ok": 10,
+        "attempted": 8,
+        "ok": 8,
         "failed": 0,
         "blocked": 0
       },
@@ -472,17 +456,17 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 11,
+        "ok": 9,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 10,
+        "P2": 8,
         "P3": 6,
         "duplicate": 1,
-        "new": 5,
-        "changed": 10
+        "new": 6,
+        "changed": 7
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [
