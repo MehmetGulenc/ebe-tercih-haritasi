@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T09:54:49Z",
+  "updated_at": "2026-12-16T19:42:43Z",
   "date_fields": [
     "published_at",
     "event_date",
@@ -14,11 +14,11 @@
   "counts": {
     "P0": 0,
     "P1": 3,
-    "P2": 337,
-    "P3": 635
+    "P2": 339,
+    "P3": 623
   },
   "verified_count": 3,
-  "rejected_total": 635,
+  "rejected_total": 623,
   "rejection_breakdown": {
     "hastane_routine_progress": 1,
     "vatandas_hizmeti_istihdam_degil": 5,
@@ -35,9 +35,9 @@
       "id": "ev-bf7a1b03fb25",
       "event_key": "hiring:38000",
       "schema_version": 2,
-      "title": "38.000 Personel İstihdamına İlişkin Duyuru",
-      "publisher": "Sağlık Bakanlığı YHGM",
-      "source_id": "yhgm_duyurular",
+      "title": "38.000 Personel İstihdamına İlişkin Duyuru.",
+      "publisher": "T.C. Sağlık Bakanlığı",
+      "source_id": "saglik",
       "source_url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
       "urls": [
         "https://www.saglik.gov.tr/TR-127107/saglik-bakanliginin-2027-yili-butcesi-tbmm-plan-ve-butce-komisyonunda-kabul-edildi.html",
@@ -72,12 +72,12 @@
       "evidence": [
         {
           "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
-          "doc_title": "38.000 Personel İstihdamına İlişkin Duyuru",
+          "doc_title": "38.000 Personel İstihdamına İlişkin Duyuru.",
           "doc_date": "2026-12-16",
           "locator": "HTML içerik ¶1",
           "quote": "38.000 Personel İstihdamına İlişkin Duyuru",
           "doc_type": "html",
-          "publisher": "Sağlık Bakanlığı YHGM"
+          "publisher": "T.C. Sağlık Bakanlığı"
         },
         {
           "url": "https://www.saglik.gov.tr/TR-127107/saglik-bakanliginin-2027-yili-butcesi-tbmm-plan-ve-butce-komisyonunda-kabul-edildi.html",
@@ -94,11 +94,15 @@
       "legacy_ids": [
         "arch-2026-38bin"
       ],
-      "content_hash": "d859d09bcfbcd428",
+      "content_hash": "c82b21a61222bb2f",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-16T09:54:49Z",
+      "last_checked_at": "2026-12-16T19:42:43Z",
       "last_changed_at": "2026-12-16T09:54:49Z",
       "change": "Değişti: published_at: None → 2026-12-16; event_date: None → 2026-12-16",
+      "previous_values": {
+        "published_at": null,
+        "event_date": null
+      },
       "priority": "P1",
       "decision": "live",
       "reason": "genel_alim_ebe_payi_bilinmiyor",
@@ -119,11 +123,7 @@
       "candidate_effect": "Toplam alım duyuruldu; ebe kontenjanı, başvuru tarihi ve il dağılımı henüz bilinmiyor.",
       "why": "Toplam alım duyuruldu; ebe kontenjanı, başvuru tarihi ve il dağılımı henüz bilinmiyor.",
       "action": "Şimdilik başvuru yok; ÖSYM tercih kılavuzu yayımlandığında Tablo-3 EBE satırlarını kontrol edin.",
-      "notify_key": "hiring:38000",
-      "previous_values": {
-        "published_at": null,
-        "event_date": null
-      }
+      "notify_key": "hiring:38000"
     },
     {
       "id": "ev-4e5ab8a64165",
@@ -195,9 +195,9 @@
       "legacy_ids": [
         "c49f2980b1dd"
       ],
-      "content_hash": "9703db774a392f20",
+      "content_hash": "6a9c8a7f0de2cdd9",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-15T22:25:26Z",
+      "last_checked_at": "2026-12-16T19:42:43Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P1",
@@ -317,9 +317,9 @@
       "id": "ev-bf7a1b03fb25",
       "event_key": "hiring:38000",
       "schema_version": 2,
-      "title": "38.000 Personel İstihdamına İlişkin Duyuru",
-      "publisher": "Sağlık Bakanlığı YHGM",
-      "source_id": "yhgm_duyurular",
+      "title": "38.000 Personel İstihdamına İlişkin Duyuru.",
+      "publisher": "T.C. Sağlık Bakanlığı",
+      "source_id": "saglik",
       "source_url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
       "urls": [
         "https://www.saglik.gov.tr/TR-127107/saglik-bakanliginin-2027-yili-butcesi-tbmm-plan-ve-butce-komisyonunda-kabul-edildi.html",
@@ -354,12 +354,12 @@
       "evidence": [
         {
           "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
-          "doc_title": "38.000 Personel İstihdamına İlişkin Duyuru",
+          "doc_title": "38.000 Personel İstihdamına İlişkin Duyuru.",
           "doc_date": "2026-12-16",
           "locator": "HTML içerik ¶1",
           "quote": "38.000 Personel İstihdamına İlişkin Duyuru",
           "doc_type": "html",
-          "publisher": "Sağlık Bakanlığı YHGM"
+          "publisher": "T.C. Sağlık Bakanlığı"
         },
         {
           "url": "https://www.saglik.gov.tr/TR-127107/saglik-bakanliginin-2027-yili-butcesi-tbmm-plan-ve-butce-komisyonunda-kabul-edildi.html",
@@ -376,11 +376,15 @@
       "legacy_ids": [
         "arch-2026-38bin"
       ],
-      "content_hash": "d859d09bcfbcd428",
+      "content_hash": "c82b21a61222bb2f",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-16T09:54:49Z",
+      "last_checked_at": "2026-12-16T19:42:43Z",
       "last_changed_at": "2026-12-16T09:54:49Z",
       "change": "Değişti: published_at: None → 2026-12-16; event_date: None → 2026-12-16",
+      "previous_values": {
+        "published_at": null,
+        "event_date": null
+      },
       "priority": "P1",
       "decision": "live",
       "reason": "genel_alim_ebe_payi_bilinmiyor",
@@ -401,11 +405,7 @@
       "candidate_effect": "Toplam alım duyuruldu; ebe kontenjanı, başvuru tarihi ve il dağılımı henüz bilinmiyor.",
       "why": "Toplam alım duyuruldu; ebe kontenjanı, başvuru tarihi ve il dağılımı henüz bilinmiyor.",
       "action": "Şimdilik başvuru yok; ÖSYM tercih kılavuzu yayımlandığında Tablo-3 EBE satırlarını kontrol edin.",
-      "notify_key": "hiring:38000",
-      "previous_values": {
-        "published_at": null,
-        "event_date": null
-      }
+      "notify_key": "hiring:38000"
     },
     {
       "id": "ev-4e5ab8a64165",
@@ -477,9 +477,9 @@
       "legacy_ids": [
         "c49f2980b1dd"
       ],
-      "content_hash": "9703db774a392f20",
+      "content_hash": "6a9c8a7f0de2cdd9",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-15T22:25:26Z",
+      "last_checked_at": "2026-12-16T19:42:43Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P1",
