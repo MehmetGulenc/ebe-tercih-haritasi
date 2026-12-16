@@ -2,6 +2,32 @@
   "schema_version": 2,
   "initialized": true,
   "baseline_at": "2026-11-30T00:18:23Z",
-  "events": {},
-  "deliveries": []
+  "events": {
+    "hiring:38000": {
+      "event_id": "ev-bf7a1b03fb25",
+      "priority": "P1",
+      "first_seen_at": "2026-12-16T09:54:49Z",
+      "status": "reserved"
+    }
+  },
+  "deliveries": [
+    {
+      "delivery_id": "dl-6956bb3559ec19",
+      "notify_key": "hiring:38000",
+      "event_id": "ev-bf7a1b03fb25",
+      "priority": "P1",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-12-16T09:54:49Z",
+      "updated_at": "2026-12-16T09:54:49Z",
+      "message": {
+        "title": "EbeRadar P1: 38.000 Personel İstihdamına İlişkin Duyuru",
+        "text": "EbeRadar P1 · Sağlık Bakanlığı YHGM\n38.000 Personel İstihdamına İlişkin Duyuru\n\n38.000 sözleşmeli sağlık personeli alımı açıklandı. Ebe payı açıklanmadı (bilinmiyor).\nAday etkisi: Toplam alım duyuruldu; ebe kontenjanı, başvuru tarihi ve il dağılımı henüz bilinmiyor.\nİşlem: Şimdilik başvuru yok; ÖSYM tercih kılavuzu yayımlandığında Tablo-3 EBE satırlarını kontrol edin.\nKanıt: HTML içerik ¶1 — https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "priority": "P1",
+        "event_id": "ev-bf7a1b03fb25",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html"
+      },
+      "error": null
+    }
+  ]
 }
