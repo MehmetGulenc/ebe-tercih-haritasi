@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T19:42:43Z",
+  "updated_at": "2026-12-17T01:10:38Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-16T19:42:43Z",
+  "last_discovery_at": "2026-12-17T01:10:38Z",
   "critical_failure": false,
   "sources": [
     {
@@ -19,7 +19,7 @@
         "filtered": 0,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 38
+        "known_skipped": 40
       },
       "detail": {
         "attempted": 0,
@@ -43,10 +43,10 @@
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 8,
+        "P3": 6,
         "duplicate": 0,
         "new": 0,
-        "changed": 8
+        "changed": 6
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -59,15 +59,17 @@
       "scope": "KPSS duyuru arşivi",
       "critical": true,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "ağ hatası: TimeoutError"
+        "ok": true,
+        "links": 783,
+        "candidates": 752,
+        "filtered": 31,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 324
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
@@ -80,21 +82,21 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "P2": 1,
+        "P3": 68,
+        "duplicate": 9,
+        "new": 58,
+        "changed": 5
       },
-      "zero_reason": "kesif_hatasi: ağ hatası: TimeoutError",
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "osym_kilavuzlar",
@@ -134,9 +136,9 @@
         "P1": 0,
         "P2": 0,
         "P3": 33,
-        "duplicate": 1,
-        "new": 32,
-        "changed": 1
+        "duplicate": 7,
+        "new": 26,
+        "changed": 7
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -201,7 +203,7 @@
         "filtered": 357,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 144
+        "known_skipped": 146
       },
       "detail": {
         "attempted": 1,
@@ -225,8 +227,8 @@
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 19,
-        "duplicate": 8,
+        "P3": 17,
+        "duplicate": 6,
         "new": 0,
         "changed": 11
       },
@@ -288,9 +290,9 @@
       "critical": false,
       "discovery": {
         "ok": true,
-        "links": 1017,
+        "links": 1016,
         "candidates": 566,
-        "filtered": 451,
+        "filtered": 450,
         "error": null,
         "pages_ok": 1,
         "known_skipped": 5
@@ -334,9 +336,9 @@
       "critical": false,
       "discovery": {
         "ok": true,
-        "links": 1017,
+        "links": 1016,
         "candidates": 566,
-        "filtered": 451,
+        "filtered": 450,
         "error": null,
         "pages_ok": 1,
         "known_skipped": 59
@@ -437,12 +439,12 @@
         "filtered": 392,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 13
+        "known_skipped": 22
       },
       "detail": {
-        "attempted": 15,
-        "ok": 15,
-        "failed": 0,
+        "attempted": 12,
+        "ok": 11,
+        "failed": 1,
         "blocked": 0
       },
       "attachment": {
@@ -454,20 +456,25 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 16,
+        "ok": 12,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 15,
-        "P3": 11,
-        "duplicate": 1,
-        "new": 12,
-        "changed": 13
+        "P2": 11,
+        "P3": 19,
+        "duplicate": 3,
+        "new": 16,
+        "changed": 11
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [
+        {
+          "stage": "detail",
+          "url": "https://khgm.saglik.gov.tr/TR-102521/hastane-afet-ve-acil-durum-planlari-hap-uygulama-yonetmeligi.html",
+          "error": "ağ hatası: TimeoutError"
+        },
         {
           "stage": "budget",
           "url": "https://khgm.saglik.gov.tr/",
@@ -475,7 +482,7 @@
         }
       ],
       "budget_exhausted": true,
-      "state": "ok"
+      "state": "partial"
     },
     {
       "id": "resmigazete_refs",
