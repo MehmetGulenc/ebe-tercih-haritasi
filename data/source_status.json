@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T01:10:38Z",
+  "updated_at": "2026-12-17T07:26:55Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-17T01:10:38Z",
+  "last_discovery_at": "2026-12-17T07:26:55Z",
   "critical_failure": false,
   "sources": [
     {
@@ -13,13 +13,11 @@
       "scope": "KPSS duyuruları (son dönem)",
       "critical": true,
       "discovery": {
-        "ok": true,
-        "links": 46,
-        "candidates": 46,
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
         "filtered": 0,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 40
+        "error": "ağ hatası: TimeoutError"
       },
       "detail": {
         "attempted": 0,
@@ -43,14 +41,14 @@
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 6,
+        "P3": 0,
         "duplicate": 0,
         "new": 0,
-        "changed": 6
+        "changed": 0
       },
-      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "zero_reason": "kesif_hatasi: ağ hatası: TimeoutError",
       "errors": [],
-      "state": "ok"
+      "state": "error"
     },
     {
       "id": "osym_kpss_duyurular",
@@ -59,17 +57,15 @@
       "scope": "KPSS duyuru arşivi",
       "critical": true,
       "discovery": {
-        "ok": true,
-        "links": 783,
-        "candidates": 752,
-        "filtered": 31,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 324
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "HTTP 503"
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
@@ -82,21 +78,21 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 20,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 1,
-        "P3": 68,
-        "duplicate": 9,
-        "new": 58,
-        "changed": 5
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
       },
-      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "zero_reason": "kesif_hatasi: HTTP 503",
       "errors": [],
-      "state": "ok"
+      "state": "error"
     },
     {
       "id": "osym_kilavuzlar",
@@ -105,109 +101,15 @@
       "scope": "KPSS tercih kılavuzları arşivi",
       "critical": true,
       "discovery": {
-        "ok": true,
-        "links": 235,
-        "candidates": 218,
-        "filtered": 17,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 100
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "HTTP 503"
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
-        "failed": 0,
-        "blocked": 0
-      },
-      "attachment": {
         "attempted": 0,
         "ok": 0,
-        "blocked": 0,
-        "failed": 0,
-        "skipped_old": 113,
-        "skipped_unchanged": 0
-      },
-      "parse": {
-        "ok": 20,
-        "failed": 0
-      },
-      "results": {
-        "P0": 0,
-        "P1": 0,
-        "P2": 0,
-        "P3": 33,
-        "duplicate": 7,
-        "new": 26,
-        "changed": 7
-      },
-      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [],
-      "state": "ok"
-    },
-    {
-      "id": "osym_sayisal",
-      "url": "https://www.osym.gov.tr/SinavGrubu/Menu/341",
-      "publisher": "ÖSYM",
-      "scope": "KPSS yerleştirme sayısal bilgileri",
-      "critical": false,
-      "discovery": {
-        "ok": true,
-        "links": 231,
-        "candidates": 230,
-        "filtered": 1,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 197
-      },
-      "detail": {
-        "attempted": 1,
-        "ok": 1,
-        "failed": 0,
-        "blocked": 0
-      },
-      "attachment": {
-        "attempted": 0,
-        "ok": 0,
-        "blocked": 0,
-        "failed": 0,
-        "skipped_old": 1,
-        "skipped_unchanged": 0
-      },
-      "parse": {
-        "ok": 1,
-        "failed": 0
-      },
-      "results": {
-        "P0": 0,
-        "P1": 0,
-        "P2": 0,
-        "P3": 33,
-        "duplicate": 0,
-        "new": 33,
-        "changed": 0
-      },
-      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [],
-      "state": "ok"
-    },
-    {
-      "id": "osym_duyurular",
-      "url": "https://www.osym.gov.tr/Duyurular/Index",
-      "publisher": "ÖSYM",
-      "scope": "ÖSYM genel duyurular",
-      "critical": true,
-      "discovery": {
-        "ok": true,
-        "links": 520,
-        "candidates": 163,
-        "filtered": 357,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 146
-      },
-      "detail": {
-        "attempted": 1,
-        "ok": 1,
         "failed": 0,
         "blocked": 0
       },
@@ -220,21 +122,109 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 1,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 17,
-        "duplicate": 6,
+        "P3": 0,
+        "duplicate": 0,
         "new": 0,
-        "changed": 11
+        "changed": 0
       },
-      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "zero_reason": "kesif_hatasi: HTTP 503",
       "errors": [],
-      "state": "ok"
+      "state": "error"
+    },
+    {
+      "id": "osym_sayisal",
+      "url": "https://www.osym.gov.tr/SinavGrubu/Menu/341",
+      "publisher": "ÖSYM",
+      "scope": "KPSS yerleştirme sayısal bilgileri",
+      "critical": false,
+      "discovery": {
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "HTTP 503"
+      },
+      "detail": {
+        "attempted": 0,
+        "ok": 0,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 0,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
+      },
+      "zero_reason": "kesif_hatasi: HTTP 503",
+      "errors": [],
+      "state": "error"
+    },
+    {
+      "id": "osym_duyurular",
+      "url": "https://www.osym.gov.tr/Duyurular/Index",
+      "publisher": "ÖSYM",
+      "scope": "ÖSYM genel duyurular",
+      "critical": true,
+      "discovery": {
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "HTTP 503"
+      },
+      "detail": {
+        "attempted": 0,
+        "ok": 0,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 0,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
+      },
+      "zero_reason": "kesif_hatasi: HTTP 503",
+      "errors": [],
+      "state": "error"
     },
     {
       "id": "yhgm_duyurular",
@@ -290,9 +280,9 @@
       "critical": false,
       "discovery": {
         "ok": true,
-        "links": 1016,
+        "links": 1017,
         "candidates": 566,
-        "filtered": 450,
+        "filtered": 451,
         "error": null,
         "pages_ok": 1,
         "known_skipped": 5
@@ -336,9 +326,9 @@
       "critical": false,
       "discovery": {
         "ok": true,
-        "links": 1016,
+        "links": 1017,
         "candidates": 566,
-        "filtered": 450,
+        "filtered": 451,
         "error": null,
         "pages_ok": 1,
         "known_skipped": 59
@@ -442,9 +432,9 @@
         "known_skipped": 22
       },
       "detail": {
-        "attempted": 12,
-        "ok": 11,
-        "failed": 1,
+        "attempted": 11,
+        "ok": 9,
+        "failed": 2,
         "blocked": 0
       },
       "attachment": {
@@ -456,23 +446,28 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 12,
+        "ok": 10,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 11,
+        "P2": 9,
         "P3": 19,
         "duplicate": 3,
         "new": 16,
-        "changed": 11
+        "changed": 9
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [
         {
           "stage": "detail",
-          "url": "https://khgm.saglik.gov.tr/TR-102521/hastane-afet-ve-acil-durum-planlari-hap-uygulama-yonetmeligi.html",
+          "url": "https://khgm.saglik.gov.tr/TR-121350/ebelik-yonetmeligi.html",
+          "error": "ağ hatası: TimeoutError"
+        },
+        {
+          "stage": "detail",
+          "url": "https://khgm.saglik.gov.tr/TR-106733/gebe-okullari-ile-doguma-yonelik-hizmetlerin-usul-ve-esaslari-hakkinda-yonetmelik.html",
           "error": "ağ hatası: TimeoutError"
         },
         {

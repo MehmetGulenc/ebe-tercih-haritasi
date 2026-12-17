@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T01:10:38Z",
+  "updated_at": "2026-12-17T07:26:55Z",
   "date_fields": [
     "published_at",
     "event_date",
@@ -15,10 +15,10 @@
     "P0": 0,
     "P1": 3,
     "P2": 339,
-    "P3": 681
+    "P3": 564
   },
   "verified_count": 3,
-  "rejected_total": 681,
+  "rejected_total": 564,
   "rejection_breakdown": {
     "hastane_routine_progress": 1,
     "vatandas_hizmeti_istihdam_degil": 5,
@@ -94,9 +94,9 @@
       "legacy_ids": [
         "arch-2026-38bin"
       ],
-      "content_hash": "8f688fed4d636d2e",
+      "content_hash": "a26f444899d91265",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-17T01:10:38Z",
+      "last_checked_at": "2026-12-17T07:26:55Z",
       "last_changed_at": "2026-12-16T09:54:49Z",
       "change": "Değişti: published_at: None → 2026-12-16; event_date: None → 2026-12-16",
       "previous_values": {
@@ -195,9 +195,9 @@
       "legacy_ids": [
         "c49f2980b1dd"
       ],
-      "content_hash": "4e87d4300b4a6ff8",
+      "content_hash": "61c5b7651e798cb7",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-17T01:10:38Z",
+      "last_checked_at": "2026-12-17T07:26:55Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P1",
@@ -376,9 +376,9 @@
       "legacy_ids": [
         "arch-2026-38bin"
       ],
-      "content_hash": "8f688fed4d636d2e",
+      "content_hash": "a26f444899d91265",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-17T01:10:38Z",
+      "last_checked_at": "2026-12-17T07:26:55Z",
       "last_changed_at": "2026-12-16T09:54:49Z",
       "change": "Değişti: published_at: None → 2026-12-16; event_date: None → 2026-12-16",
       "previous_values": {
@@ -477,9 +477,9 @@
       "legacy_ids": [
         "c49f2980b1dd"
       ],
-      "content_hash": "4e87d4300b4a6ff8",
+      "content_hash": "61c5b7651e798cb7",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-17T01:10:38Z",
+      "last_checked_at": "2026-12-17T07:26:55Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P1",
