@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T14:30:37Z",
+  "updated_at": "2026-12-17T19:26:46Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-17T14:30:37Z",
+  "last_discovery_at": "2026-12-17T19:26:46Z",
   "critical_failure": false,
   "sources": [
     {
@@ -45,8 +45,8 @@
         "P2": 0,
         "P3": 8,
         "duplicate": 1,
-        "new": 1,
-        "changed": 7
+        "new": 0,
+        "changed": 8
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -65,7 +65,7 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 325
+        "known_skipped": 324
       },
       "detail": {
         "attempted": 20,
@@ -89,9 +89,9 @@
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 69,
+        "P3": 70,
         "duplicate": 10,
-        "new": 58,
+        "new": 59,
         "changed": 4
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
@@ -105,42 +105,44 @@
       "scope": "KPSS tercih kılavuzları arşivi",
       "critical": true,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "ağ hatası: TimeoutError"
+        "ok": true,
+        "links": 236,
+        "candidates": 219,
+        "filtered": 17,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 100
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 3,
+        "ok": 3,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 0,
+        "skipped_old": 112,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 23,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "P3": 32,
+        "duplicate": 8,
+        "new": 24,
+        "changed": 8
       },
-      "zero_reason": "kesif_hatasi: ağ hatası: TimeoutError",
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "osym_sayisal",
@@ -211,14 +213,14 @@
       },
       "attachment": {
         "attempted": 3,
-        "ok": 2,
+        "ok": 3,
         "blocked": 0,
-        "failed": 1,
+        "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 5,
+        "ok": 6,
         "failed": 0
       },
       "results": {
@@ -231,14 +233,8 @@
         "changed": 12
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "attachment",
-          "url": "https://dokuman.osym.gov.tr/web/2026/12/tablo-3-lisans-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-9h81io-16151244.pdf",
-          "error": "ağ hatası: RemoteDisconnected"
-        }
-      ],
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "yhgm_duyurular",
@@ -252,39 +248,55 @@
         "candidates": 79,
         "filtered": 11,
         "error": null,
-        "pages_ok": 6,
-        "known_skipped": 6
+        "pages_ok": 6
       },
       "detail": {
-        "attempted": 8,
-        "ok": 8,
+        "attempted": 5,
+        "ok": 5,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
         "attempted": 5,
-        "ok": 5,
+        "ok": 3,
         "blocked": 0,
-        "failed": 0,
-        "skipped_old": 10,
+        "failed": 2,
+        "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 13,
+        "ok": 8,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 1,
         "P2": 1,
-        "P3": 71,
-        "duplicate": 5,
-        "new": 60,
-        "changed": 8
+        "P3": 19,
+        "duplicate": 0,
+        "new": 16,
+        "changed": 5
       },
       "zero_reason": null,
-      "errors": [],
-      "state": "ok"
+      "errors": [
+        {
+          "stage": "attachment",
+          "url": "https://dosyamerkez.saglik.gov.tr/Eklenti/55826/0/noter-onayli-sonuclarpdf.pdf",
+          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        },
+        {
+          "stage": "attachment",
+          "url": "https://dosyamerkez.saglik.gov.tr/Eklenti/48979/0/istifa-sonrasi-aciktan-atamapdf.pdf",
+          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        },
+        {
+          "stage": "budget",
+          "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
+      "state": "partial"
     },
     {
       "id": "saglik_is_ilanlari",
@@ -293,17 +305,15 @@
       "scope": "Bakanlık iş ilanları",
       "critical": false,
       "discovery": {
-        "ok": true,
-        "links": 1017,
-        "candidates": 566,
-        "filtered": 451,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 5
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
@@ -316,21 +326,21 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 20,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 1,
-        "P2": 14,
-        "P3": 58,
-        "duplicate": 6,
-        "new": 53,
-        "changed": 14
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
       },
-      "zero_reason": null,
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
       "errors": [],
-      "state": "ok"
+      "state": "error"
     },
     {
       "id": "saglik",
@@ -339,17 +349,15 @@
       "scope": "Bakanlık ana sayfa bağlantıları (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": true,
-        "links": 1017,
-        "candidates": 566,
-        "filtered": 451,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 59
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
@@ -362,21 +370,21 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 20,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 1,
-        "P2": 14,
-        "P3": 5,
-        "duplicate": 19,
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
         "new": 0,
-        "changed": 1
+        "changed": 0
       },
-      "zero_reason": null,
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
       "errors": [],
-      "state": "ok"
+      "state": "error"
     },
     {
       "id": "sygm",
@@ -385,18 +393,16 @@
       "scope": "Sağlık yatırımları (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": true,
-        "links": 52,
-        "candidates": 36,
-        "filtered": 16,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 2
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 5,
-        "ok": 4,
-        "failed": 1,
+        "attempted": 0,
+        "ok": 0,
+        "failed": 0,
         "blocked": 0
       },
       "attachment": {
@@ -408,33 +414,21 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 4,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 1,
-        "P2": 2,
-        "P3": 28,
-        "duplicate": 1,
-        "new": 26,
-        "changed": 4
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
       },
-      "zero_reason": null,
-      "errors": [
-        {
-          "stage": "detail",
-          "url": "https://sygm.saglik.gov.tr/TR-33027/saglik-yatirimlari-atlasi.html",
-          "error": "ağ hatası: TimeoutError"
-        },
-        {
-          "stage": "budget",
-          "url": "https://sygm.saglik.gov.tr/",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
-      "state": "partial"
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "errors": [],
+      "state": "error"
     },
     {
       "id": "khgm",
@@ -569,14 +563,5 @@
       "state": null
     }
   ],
-  "hospital_changes": [
-    {
-      "change_id": "d417983270e1191d",
-      "type": "rejected",
-      "priority": null,
-      "notify_eligible": false,
-      "hospital_id": null,
-      "reason": "unmatched_project"
-    }
-  ]
+  "hospital_changes": []
 }
