@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T22:56:42Z",
+  "updated_at": "2026-12-18T01:52:04Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-17T22:56:42Z",
+  "last_discovery_at": "2026-12-18T01:52:04Z",
   "critical_failure": false,
   "sources": [
     {
@@ -13,42 +13,44 @@
       "scope": "KPSS duyuruları (son dönem)",
       "critical": true,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
+        "ok": true,
+        "links": 48,
+        "candidates": 48,
         "filtered": 0,
-        "error": "ağ hatası: TimeoutError"
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 40
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 2,
+        "ok": 2,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 3,
+        "ok": 3,
         "blocked": 0,
         "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 5,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
+        "P3": 8,
+        "duplicate": 1,
         "new": 0,
-        "changed": 0
+        "changed": 8
       },
-      "zero_reason": "kesif_hatasi: ağ hatası: TimeoutError",
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "osym_kpss_duyurular",
@@ -57,15 +59,17 @@
       "scope": "KPSS duyuru arşivi",
       "critical": true,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "ağ hatası: TimeoutError"
+        "ok": true,
+        "links": 784,
+        "candidates": 753,
+        "filtered": 31,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 227
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
@@ -74,25 +78,25 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 0,
+        "skipped_old": 3,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
+        "P2": 7,
+        "P3": 48,
+        "duplicate": 7,
         "new": 0,
-        "changed": 0
+        "changed": 48
       },
-      "zero_reason": "kesif_hatasi: ağ hatası: TimeoutError",
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "osym_kilavuzlar",
@@ -101,42 +105,65 @@
       "scope": "KPSS tercih kılavuzları arşivi",
       "critical": true,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "ağ hatası: TimeoutError"
+        "ok": true,
+        "links": 236,
+        "candidates": 219,
+        "filtered": 17,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 81
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 6,
+        "ok": 2,
         "blocked": 0,
-        "failed": 0,
-        "skipped_old": 0,
+        "failed": 4,
+        "skipped_old": 126,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 22,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "P2": 5,
+        "P3": 20,
+        "duplicate": 1,
+        "new": 15,
+        "changed": 10
       },
-      "zero_reason": "kesif_hatasi: ağ hatası: TimeoutError",
-      "errors": [],
-      "state": "error"
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "errors": [
+        {
+          "stage": "attachment",
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
+          "error": "ağ hatası: TimeoutError"
+        },
+        {
+          "stage": "attachment",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2020/KPSS/TERCIH8/tablo3_16062020.pdf",
+          "error": "resmî olmayan veya https olmayan adres"
+        },
+        {
+          "stage": "attachment",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2020/KPSS/TERCIH8/niteliklisans16062020.pdf",
+          "error": "resmî olmayan veya https olmayan adres"
+        },
+        {
+          "stage": "attachment",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2020/KPSS/TERCIH8/kilavuz16062020.pdf",
+          "error": "resmî olmayan veya https olmayan adres"
+        }
+      ],
+      "state": "partial"
     },
     {
       "id": "osym_sayisal",
@@ -145,15 +172,17 @@
       "scope": "KPSS yerleştirme sayısal bilgileri",
       "critical": false,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "ağ hatası: TimeoutError"
+        "ok": true,
+        "links": 231,
+        "candidates": 230,
+        "filtered": 1,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 89
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
@@ -162,25 +191,25 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 0,
+        "skipped_old": 64,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 0,
-        "P3": 0,
+        "P2": 20,
+        "P3": 15,
         "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "new": 15,
+        "changed": 20
       },
-      "zero_reason": "kesif_hatasi: ağ hatası: TimeoutError",
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "osym_duyurular",
@@ -189,42 +218,44 @@
       "scope": "ÖSYM genel duyurular",
       "critical": true,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "ağ hatası: TimeoutError"
+        "ok": true,
+        "links": 526,
+        "candidates": 165,
+        "filtered": 361,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 146
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 3,
+        "ok": 3,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 3,
+        "ok": 3,
         "blocked": 0,
         "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 6,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
+        "P3": 19,
+        "duplicate": 8,
         "new": 0,
-        "changed": 0
+        "changed": 12
       },
-      "zero_reason": "kesif_hatasi: ağ hatası: TimeoutError",
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "yhgm_duyurular",
@@ -285,7 +316,7 @@
         "filtered": 451,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 4
+        "known_skipped": 5
       },
       "detail": {
         "attempted": 20,
@@ -309,9 +340,9 @@
         "P0": 0,
         "P1": 1,
         "P2": 14,
-        "P3": 57,
+        "P3": 58,
         "duplicate": 6,
-        "new": 52,
+        "new": 53,
         "changed": 14
       },
       "zero_reason": null,
@@ -325,17 +356,15 @@
       "scope": "Bakanlık ana sayfa bağlantıları (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": true,
-        "links": 1017,
-        "candidates": 566,
-        "filtered": 451,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 10
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 2,
-        "ok": 2,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
@@ -348,28 +377,21 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 2,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 1,
+        "P1": 0,
         "P2": 0,
-        "P3": 1,
-        "duplicate": 2,
+        "P3": 0,
+        "duplicate": 0,
         "new": 0,
         "changed": 0
       },
-      "zero_reason": null,
-      "errors": [
-        {
-          "stage": "budget",
-          "url": "https://www.saglik.gov.tr/",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
-      "state": "ok"
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "errors": [],
+      "state": "error"
     },
     {
       "id": "sygm",
