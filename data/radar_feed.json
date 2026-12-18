@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T01:52:04Z",
+  "updated_at": "2026-12-18T07:26:08Z",
   "date_fields": [
     "published_at",
     "event_date",
@@ -13,25 +13,149 @@
   ],
   "counts": {
     "P0": 0,
-    "P1": 3,
+    "P1": 4,
     "P2": 339,
-    "P3": 550
+    "P3": 489
   },
-  "verified_count": 3,
-  "rejected_total": 550,
+  "verified_count": 4,
+  "rejected_total": 489,
   "rejection_breakdown": {
     "hastane_routine_progress": 1,
     "vatandas_hizmeti_istihdam_degil": 5,
     "yururlukten_kaldirilmis": 1,
-    "genel_yerlestirmede_ebe_pozisyonu_yok": 1,
     "hekim_eczaci_surecleri": 58,
-    "ebe_istihdamiyla_ilgisiz": 228,
+    "ebe_istihdamiyla_ilgisiz": 229,
     "saglik_disi_yerlestirme": 81,
     "ebe_unvani_bulunmadi": 7,
     "rutin_insaat_ilerlemesi": 1,
     "diger_sinav": 24
   },
   "live_items": [
+    {
+      "id": "ev-1b3a29e35aa9",
+      "event_key": "kpss:2026/2:genel:tercih",
+      "schema_version": 2,
+      "title": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+      "publisher": "ÖSYM",
+      "source_id": "osym_duyurular",
+      "source_url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+      "urls": [
+        "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar"
+      ],
+      "facts": {
+        "kind": "kpss_guide",
+        "period": "2026/2",
+        "health_specific": false,
+        "general_placement": true,
+        "midwife_positions": null,
+        "ebe_mentioned": false,
+        "table_parsed": false,
+        "attachment_blocked": false,
+        "action_window": {
+          "start": "2026-12-17",
+          "end": "2026-12-24"
+        },
+        "hiring_total": null,
+        "legal_status": null,
+        "noise_reason": null,
+        "first_appointment_eligible": null,
+        "published_at": "2026-12-17",
+        "event_date": "2026-12-17",
+        "effective_date": null,
+        "repealed_at": null,
+        "target_date": null,
+        "hospital": null,
+        "document_type": "tercih_kilavuzu",
+        "previous_target": null,
+        "verified_source": true,
+        "legacy": false,
+        "rows_sample": []
+      },
+      "evidence": [
+        {
+          "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+          "doc_title": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+          "doc_date": "2026-12-17",
+          "locator": "HTML içerik ¶1",
+          "quote": "KPSS-2026/2 TERCİH KILAVUZU",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2026-12-17",
+          "locator": "HTML içerik ¶4",
+          "quote": "Adaylar tercihlerini, 17-24 Aralık 2026 tarihleri arasında yapabilecektir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/tablo-3-lisans-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-9h81io-16151244.pdf",
+          "doc_title": "TABLO-3. Lisans Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar",
+          "doc_date": "2026-12-17",
+          "locator": "PDF s. 20",
+          "quote": "302012530 76328 EGE ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL EBE İZMİR BORNOVA - MERKEZ 10 4603",
+          "doc_type": "pdf",
+          "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/lisans-mezunlari-cin-nitelik-kodlari-yas7q7-16152004.pdf",
+          "doc_title": "Lisans Mezunları İçin Nitelik Kodları",
+          "doc_date": "2026-12-17",
+          "locator": "PDF s. 16",
+          "quote": "4603 Ebelik lisans programından mezun olmak. 3155",
+          "doc_type": "pdf",
+          "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
+          "doc_title": "Genel Bilgiler",
+          "doc_date": "2026-12-17",
+          "locator": "PDF s. 1",
+          "quote": "KAMU PERSONEL SEÇME SINAVI KPSS-2026/2 TERCİH KILAVUZU ADAYLARIN DİKKATİNE! 1) Adayların tercih işlemini tamamlamadan önce, tercih etmek istediği tüm kadro ve pozisyonların koşullarını dikkatle incelemeleri, koşullarını taşımadıkları kadro ve pozisyonlardan tercih yapmamaları son derece önemlidir. 2",
+          "doc_type": "pdf",
+          "publisher": "ÖSYM"
+        }
+      ],
+      "missing_evidence_reason": null,
+      "hospital_ids": [],
+      "legacy_ids": [],
+      "content_hash": "6adc8fb0a031acaf",
+      "first_seen_at": "2026-12-17T14:30:37Z",
+      "last_checked_at": "2026-12-18T07:26:08Z",
+      "last_changed_at": "2026-12-18T07:26:08Z",
+      "change": "Değişti: priority: P3 → P1; decision: reject → live",
+      "priority": "P1",
+      "decision": "live",
+      "reason": "genel_yerlestirme_ebe_payi_bilinmiyor",
+      "midwife_share": "unknown",
+      "midwife_positions": null,
+      "document_type": "tercih_kilavuzu",
+      "legal_status": null,
+      "first_appointment_eligible": null,
+      "action_window": {
+        "start": "2026-12-17",
+        "end": "2026-12-24"
+      },
+      "published_at": "2026-12-17",
+      "event_date": "2026-12-17",
+      "effective_date": null,
+      "repealed_at": null,
+      "target_date": null,
+      "verified": true,
+      "notify_eligible": false,
+      "summary": "KPSS-2026/2 bazı kamu kurumları; ebe pozisyon sayısı doğrulanamadı; süre 17 Aralık 2026–24 Aralık 2026.",
+      "candidate_effect": "Ebe payı resmî tabloda doğrulanamadı; lisans ebe adaylarını kapsayıp kapsamadığı belirsiz.",
+      "why": "Ebe payı resmî tabloda doğrulanamadı; lisans ebe adaylarını kapsayıp kapsamadığı belirsiz.",
+      "action": "Resmî kılavuz tablosundaki EBE/4603 satırlarını kontrol edin; doğrulanınca P0 olarak güncellenir.",
+      "notify_key": null,
+      "previous_values": {
+        "priority": "P3",
+        "decision": "reject"
+      }
+    },
     {
       "id": "ev-bf7a1b03fb25",
       "event_key": "hiring:38000",
@@ -314,6 +438,131 @@
     }
   ],
   "items": [
+    {
+      "id": "ev-1b3a29e35aa9",
+      "event_key": "kpss:2026/2:genel:tercih",
+      "schema_version": 2,
+      "title": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+      "publisher": "ÖSYM",
+      "source_id": "osym_duyurular",
+      "source_url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+      "urls": [
+        "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar"
+      ],
+      "facts": {
+        "kind": "kpss_guide",
+        "period": "2026/2",
+        "health_specific": false,
+        "general_placement": true,
+        "midwife_positions": null,
+        "ebe_mentioned": false,
+        "table_parsed": false,
+        "attachment_blocked": false,
+        "action_window": {
+          "start": "2026-12-17",
+          "end": "2026-12-24"
+        },
+        "hiring_total": null,
+        "legal_status": null,
+        "noise_reason": null,
+        "first_appointment_eligible": null,
+        "published_at": "2026-12-17",
+        "event_date": "2026-12-17",
+        "effective_date": null,
+        "repealed_at": null,
+        "target_date": null,
+        "hospital": null,
+        "document_type": "tercih_kilavuzu",
+        "previous_target": null,
+        "verified_source": true,
+        "legacy": false,
+        "rows_sample": []
+      },
+      "evidence": [
+        {
+          "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+          "doc_title": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+          "doc_date": "2026-12-17",
+          "locator": "HTML içerik ¶1",
+          "quote": "KPSS-2026/2 TERCİH KILAVUZU",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2026-12-17",
+          "locator": "HTML içerik ¶4",
+          "quote": "Adaylar tercihlerini, 17-24 Aralık 2026 tarihleri arasında yapabilecektir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/tablo-3-lisans-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-9h81io-16151244.pdf",
+          "doc_title": "TABLO-3. Lisans Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar",
+          "doc_date": "2026-12-17",
+          "locator": "PDF s. 20",
+          "quote": "302012530 76328 EGE ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL EBE İZMİR BORNOVA - MERKEZ 10 4603",
+          "doc_type": "pdf",
+          "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/lisans-mezunlari-cin-nitelik-kodlari-yas7q7-16152004.pdf",
+          "doc_title": "Lisans Mezunları İçin Nitelik Kodları",
+          "doc_date": "2026-12-17",
+          "locator": "PDF s. 16",
+          "quote": "4603 Ebelik lisans programından mezun olmak. 3155",
+          "doc_type": "pdf",
+          "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
+          "doc_title": "Genel Bilgiler",
+          "doc_date": "2026-12-17",
+          "locator": "PDF s. 1",
+          "quote": "KAMU PERSONEL SEÇME SINAVI KPSS-2026/2 TERCİH KILAVUZU ADAYLARIN DİKKATİNE! 1) Adayların tercih işlemini tamamlamadan önce, tercih etmek istediği tüm kadro ve pozisyonların koşullarını dikkatle incelemeleri, koşullarını taşımadıkları kadro ve pozisyonlardan tercih yapmamaları son derece önemlidir. 2",
+          "doc_type": "pdf",
+          "publisher": "ÖSYM"
+        }
+      ],
+      "missing_evidence_reason": null,
+      "hospital_ids": [],
+      "legacy_ids": [],
+      "content_hash": "6adc8fb0a031acaf",
+      "first_seen_at": "2026-12-17T14:30:37Z",
+      "last_checked_at": "2026-12-18T07:26:08Z",
+      "last_changed_at": "2026-12-18T07:26:08Z",
+      "change": "Değişti: priority: P3 → P1; decision: reject → live",
+      "priority": "P1",
+      "decision": "live",
+      "reason": "genel_yerlestirme_ebe_payi_bilinmiyor",
+      "midwife_share": "unknown",
+      "midwife_positions": null,
+      "document_type": "tercih_kilavuzu",
+      "legal_status": null,
+      "first_appointment_eligible": null,
+      "action_window": {
+        "start": "2026-12-17",
+        "end": "2026-12-24"
+      },
+      "published_at": "2026-12-17",
+      "event_date": "2026-12-17",
+      "effective_date": null,
+      "repealed_at": null,
+      "target_date": null,
+      "verified": true,
+      "notify_eligible": false,
+      "summary": "KPSS-2026/2 bazı kamu kurumları; ebe pozisyon sayısı doğrulanamadı; süre 17 Aralık 2026–24 Aralık 2026.",
+      "candidate_effect": "Ebe payı resmî tabloda doğrulanamadı; lisans ebe adaylarını kapsayıp kapsamadığı belirsiz.",
+      "why": "Ebe payı resmî tabloda doğrulanamadı; lisans ebe adaylarını kapsayıp kapsamadığı belirsiz.",
+      "action": "Resmî kılavuz tablosundaki EBE/4603 satırlarını kontrol edin; doğrulanınca P0 olarak güncellenir.",
+      "notify_key": null,
+      "previous_values": {
+        "priority": "P3",
+        "decision": "reject"
+      }
+    },
     {
       "id": "ev-bf7a1b03fb25",
       "event_key": "hiring:38000",

@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T01:52:04Z",
+  "updated_at": "2026-12-18T07:26:08Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-18T01:52:04Z",
+  "last_discovery_at": "2026-12-18T07:26:08Z",
   "critical_failure": false,
   "sources": [
     {
@@ -41,14 +41,14 @@
       },
       "results": {
         "P0": 0,
-        "P1": 0,
+        "P1": 2,
         "P2": 0,
-        "P3": 8,
+        "P3": 6,
         "duplicate": 1,
         "new": 0,
         "changed": 8
       },
-      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "zero_reason": null,
       "errors": [],
       "state": "ok"
     },
@@ -65,12 +65,12 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 227
+        "known_skipped": 300
       },
       "detail": {
         "attempted": 20,
-        "ok": 20,
-        "failed": 0,
+        "ok": 19,
+        "failed": 1,
         "blocked": 0
       },
       "attachment": {
@@ -78,25 +78,31 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 3,
+        "skipped_old": 6,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 20,
+        "ok": 19,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 0,
-        "P2": 7,
-        "P3": 48,
+        "P1": 1,
+        "P2": 4,
+        "P3": 59,
         "duplicate": 7,
-        "new": 0,
-        "changed": 48
+        "new": 44,
+        "changed": 13
       },
-      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [],
-      "state": "ok"
+      "zero_reason": null,
+      "errors": [
+        {
+          "stage": "detail",
+          "url": "https://www.osym.gov.tr/kpss-20204-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-sonuclari-aciklandi",
+          "error": "ağ hatası: TimeoutError"
+        }
+      ],
+      "state": "partial"
     },
     {
       "id": "osym_kilavuzlar",
@@ -111,20 +117,20 @@
         "filtered": 17,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 81
+        "known_skipped": 90
       },
       "detail": {
         "attempted": 20,
-        "ok": 20,
-        "failed": 0,
+        "ok": 19,
+        "failed": 1,
         "blocked": 0
       },
       "attachment": {
         "attempted": 6,
-        "ok": 2,
+        "ok": 3,
         "blocked": 0,
-        "failed": 4,
-        "skipped_old": 126,
+        "failed": 3,
+        "skipped_old": 155,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -133,33 +139,33 @@
       },
       "results": {
         "P0": 0,
-        "P1": 0,
+        "P1": 1,
         "P2": 5,
-        "P3": 20,
-        "duplicate": 1,
-        "new": 15,
-        "changed": 10
+        "P3": 22,
+        "duplicate": 3,
+        "new": 20,
+        "changed": 8
       },
-      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "zero_reason": null,
       "errors": [
         {
-          "stage": "attachment",
-          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
+          "stage": "detail",
+          "url": "https://www.osym.gov.tr/kpss20186-karayollari-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
           "error": "ağ hatası: TimeoutError"
         },
         {
           "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2020/KPSS/TERCIH8/tablo3_16062020.pdf",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2017/KPSS/TERCIH3/Tablo-3_02032017.pdf",
           "error": "resmî olmayan veya https olmayan adres"
         },
         {
           "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2020/KPSS/TERCIH8/niteliklisans16062020.pdf",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2017/KPSS/TERCIH3/Nitelik_Lisans02032017.pdf",
           "error": "resmî olmayan veya https olmayan adres"
         },
         {
           "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2020/KPSS/TERCIH8/kilavuz16062020.pdf",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2017/KPSS/TERCIH3/TERCIHKILAVUZU02032017.pdf",
           "error": "resmî olmayan veya https olmayan adres"
         }
       ],
@@ -178,7 +184,7 @@
         "filtered": 1,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 89
+        "known_skipped": 114
       },
       "detail": {
         "attempted": 20,
@@ -191,7 +197,7 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 64,
+        "skipped_old": 56,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -202,9 +208,9 @@
         "P0": 0,
         "P1": 0,
         "P2": 20,
-        "P3": 15,
+        "P3": 19,
         "duplicate": 0,
-        "new": 15,
+        "new": 19,
         "changed": 20
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
@@ -223,39 +229,60 @@
         "candidates": 165,
         "filtered": 361,
         "error": null,
-        "pages_ok": 1,
-        "known_skipped": 146
+        "pages_ok": 1
       },
       "detail": {
-        "attempted": 3,
-        "ok": 3,
+        "attempted": 2,
+        "ok": 2,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
         "attempted": 3,
-        "ok": 3,
+        "ok": 0,
         "blocked": 0,
-        "failed": 0,
+        "failed": 3,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 6,
+        "ok": 2,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 0,
+        "P1": 2,
         "P2": 0,
-        "P3": 19,
-        "duplicate": 8,
+        "P3": 0,
+        "duplicate": 2,
         "new": 0,
-        "changed": 12
+        "changed": 1
       },
-      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [],
-      "state": "ok"
+      "zero_reason": null,
+      "errors": [
+        {
+          "stage": "attachment",
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/tablo-3-lisans-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-9h81io-16151244.pdf",
+          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        },
+        {
+          "stage": "attachment",
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/lisans-mezunlari-cin-nitelik-kodlari-yas7q7-16152004.pdf",
+          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        },
+        {
+          "stage": "attachment",
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
+          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        },
+        {
+          "stage": "budget",
+          "url": "https://www.osym.gov.tr/Duyurular/Index",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
+      "state": "partial"
     },
     {
       "id": "yhgm_duyurular",
@@ -264,63 +291,15 @@
       "scope": "YHGM duyurular (1-6. sayfa)",
       "critical": true,
       "discovery": {
-        "ok": true,
-        "links": 90,
-        "candidates": 79,
-        "filtered": 11,
-        "error": null,
-        "pages_ok": 6,
-        "known_skipped": 6
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 8,
-        "ok": 8,
-        "failed": 0,
-        "blocked": 0
-      },
-      "attachment": {
-        "attempted": 5,
-        "ok": 5,
-        "blocked": 0,
-        "failed": 0,
-        "skipped_old": 10,
-        "skipped_unchanged": 0
-      },
-      "parse": {
-        "ok": 13,
-        "failed": 0
-      },
-      "results": {
-        "P0": 0,
-        "P1": 1,
-        "P2": 1,
-        "P3": 71,
-        "duplicate": 5,
-        "new": 60,
-        "changed": 8
-      },
-      "zero_reason": null,
-      "errors": [],
-      "state": "ok"
-    },
-    {
-      "id": "saglik_is_ilanlari",
-      "url": "https://www.saglik.gov.tr/is-ilanlari/",
-      "publisher": "T.C. Sağlık Bakanlığı",
-      "scope": "Bakanlık iş ilanları",
-      "critical": false,
-      "discovery": {
-        "ok": true,
-        "links": 1017,
-        "candidates": 566,
-        "filtered": 451,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 5
-      },
-      "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
@@ -333,21 +312,65 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 20,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 1,
-        "P2": 14,
-        "P3": 58,
-        "duplicate": 6,
-        "new": 53,
-        "changed": 14
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
       },
-      "zero_reason": null,
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
       "errors": [],
-      "state": "ok"
+      "state": "error"
+    },
+    {
+      "id": "saglik_is_ilanlari",
+      "url": "https://www.saglik.gov.tr/is-ilanlari/",
+      "publisher": "T.C. Sağlık Bakanlığı",
+      "scope": "Bakanlık iş ilanları",
+      "critical": false,
+      "discovery": {
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+      },
+      "detail": {
+        "attempted": 0,
+        "ok": 0,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 0,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
+      },
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "errors": [],
+      "state": "error"
     },
     {
       "id": "saglik",
