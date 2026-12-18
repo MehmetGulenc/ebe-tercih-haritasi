@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T14:10:38Z",
+  "updated_at": "2026-12-18T19:05:55Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-18T14:10:38Z",
+  "last_discovery_at": "2026-12-18T19:05:55Z",
   "critical_failure": false,
   "sources": [
     {
@@ -65,12 +65,12 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 323
+        "known_skipped": 324
       },
       "detail": {
         "attempted": 20,
-        "ok": 19,
-        "failed": 1,
+        "ok": 20,
+        "failed": 0,
         "blocked": 0
       },
       "attachment": {
@@ -78,31 +78,25 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 1,
+        "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 19,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 1,
-        "P3": 67,
+        "P2": 0,
+        "P3": 70,
         "duplicate": 10,
-        "new": 56,
-        "changed": 5
+        "new": 59,
+        "changed": 4
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "detail",
-          "url": "https://www.osym.gov.tr/kpss-20179-spor-genel-mudurlugunun-muhendis-ve-tekniker-unvanli-kadrolarina-yerlestirme-sonuclari-aciklandi",
-          "error": "ağ hatası: TimeoutError"
-        }
-      ],
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "osym_kilavuzlar",
@@ -117,7 +111,7 @@
         "filtered": 17,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 99
+        "known_skipped": 100
       },
       "detail": {
         "attempted": 20,
@@ -126,50 +120,29 @@
         "blocked": 0
       },
       "attachment": {
-        "attempted": 6,
-        "ok": 2,
+        "attempted": 3,
+        "ok": 3,
         "blocked": 0,
-        "failed": 4,
-        "skipped_old": 111,
+        "failed": 0,
+        "skipped_old": 112,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 22,
+        "ok": 23,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 1,
-        "P3": 31,
-        "duplicate": 7,
+        "P2": 0,
+        "P3": 32,
+        "duplicate": 8,
         "new": 24,
         "changed": 8
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "attachment",
-          "url": "https://dokuman.osym.gov.tr/web/2026/12/lisans-mezunlari-cin-nitelik-kodlari-yas7q7-16152004.pdf",
-          "error": "ağ hatası: TimeoutError"
-        },
-        {
-          "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2015/KPSS/Tercih3/Tablo3A_LisansMerkeziYonetimButcesi.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        },
-        {
-          "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2015/KPSS/Tercih3/Tablo3B_LisansDonerSermaye.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        },
-        {
-          "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2015/KPSS/Tercih3/LisansMezunlariIcinNitelikKodlari.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        }
-      ],
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "osym_sayisal",
@@ -240,14 +213,14 @@
       },
       "attachment": {
         "attempted": 3,
-        "ok": 3,
+        "ok": 2,
         "blocked": 0,
-        "failed": 0,
+        "failed": 1,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 6,
+        "ok": 5,
         "failed": 0
       },
       "results": {
@@ -260,8 +233,14 @@
         "changed": 12
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [],
-      "state": "ok"
+      "errors": [
+        {
+          "stage": "attachment",
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
+          "error": "ağ hatası: TimeoutError"
+        }
+      ],
+      "state": "partial"
     },
     {
       "id": "yhgm_duyurular",
@@ -316,17 +295,15 @@
       "scope": "Bakanlık iş ilanları",
       "critical": false,
       "discovery": {
-        "ok": true,
-        "links": 1017,
-        "candidates": 565,
-        "filtered": 452,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 2
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 3,
-        "ok": 3,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
@@ -339,28 +316,21 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 3,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 1,
-        "P2": 1,
-        "P3": 7,
-        "duplicate": 1,
-        "new": 7,
-        "changed": 1
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
       },
-      "zero_reason": null,
-      "errors": [
-        {
-          "stage": "budget",
-          "url": "https://www.saglik.gov.tr/is-ilanlari/",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
-      "state": "ok"
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "errors": [],
+      "state": "error"
     },
     {
       "id": "saglik",
