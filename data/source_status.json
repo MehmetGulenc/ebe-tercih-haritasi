@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T07:07:41Z",
+  "updated_at": "2026-12-19T13:26:33Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-19T07:07:41Z",
+  "last_discovery_at": "2026-12-19T13:26:33Z",
   "critical_failure": false,
   "sources": [
     {
@@ -251,44 +251,34 @@
         "pages_ok": 6
       },
       "detail": {
-        "attempted": 5,
-        "ok": 5,
+        "attempted": 6,
+        "ok": 6,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
         "attempted": 5,
-        "ok": 3,
+        "ok": 5,
         "blocked": 0,
-        "failed": 2,
-        "skipped_old": 0,
+        "failed": 0,
+        "skipped_old": 3,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 8,
+        "ok": 11,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 1,
         "P2": 1,
-        "P3": 19,
+        "P3": 26,
         "duplicate": 0,
-        "new": 16,
-        "changed": 5
+        "new": 22,
+        "changed": 6
       },
       "zero_reason": null,
       "errors": [
-        {
-          "stage": "attachment",
-          "url": "https://dosyamerkez.saglik.gov.tr/Eklenti/55826/0/noter-onayli-sonuclarpdf.pdf",
-          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
-        },
-        {
-          "stage": "attachment",
-          "url": "https://dosyamerkez.saglik.gov.tr/Eklenti/48979/0/istifa-sonrasi-aciktan-atamapdf.pdf",
-          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
-        },
         {
           "stage": "budget",
           "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html",
@@ -296,7 +286,7 @@
         }
       ],
       "budget_exhausted": true,
-      "state": "partial"
+      "state": "ok"
     },
     {
       "id": "saglik_is_ilanlari",
