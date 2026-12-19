@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T13:26:33Z",
+  "updated_at": "2026-12-19T17:44:57Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-19T13:26:33Z",
+  "last_discovery_at": "2026-12-19T17:44:57Z",
   "critical_failure": false,
   "sources": [
     {
@@ -198,9 +198,9 @@
       "critical": true,
       "discovery": {
         "ok": true,
-        "links": 527,
+        "links": 528,
         "candidates": 165,
-        "filtered": 362,
+        "filtered": 363,
         "error": null,
         "pages_ok": 1,
         "known_skipped": 146
@@ -248,11 +248,12 @@
         "candidates": 79,
         "filtered": 11,
         "error": null,
-        "pages_ok": 6
+        "pages_ok": 6,
+        "known_skipped": 6
       },
       "detail": {
-        "attempted": 6,
-        "ok": 6,
+        "attempted": 8,
+        "ok": 8,
         "failed": 0,
         "blocked": 0
       },
@@ -261,31 +262,24 @@
         "ok": 5,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 3,
+        "skipped_old": 10,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 11,
+        "ok": 13,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 1,
         "P2": 1,
-        "P3": 26,
-        "duplicate": 0,
-        "new": 22,
-        "changed": 6
+        "P3": 71,
+        "duplicate": 5,
+        "new": 60,
+        "changed": 8
       },
       "zero_reason": null,
-      "errors": [
-        {
-          "stage": "budget",
-          "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
+      "errors": [],
       "state": "ok"
     },
     {
@@ -295,15 +289,17 @@
       "scope": "Bakanlık iş ilanları",
       "critical": false,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        "ok": true,
+        "links": 1017,
+        "candidates": 566,
+        "filtered": 451,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 5
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
@@ -316,21 +312,21 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "P1": 1,
+        "P2": 14,
+        "P3": 57,
+        "duplicate": 6,
+        "new": 52,
+        "changed": 14
       },
-      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "zero_reason": null,
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "saglik",
@@ -339,15 +335,17 @@
       "scope": "Bakanlık ana sayfa bağlantıları (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        "ok": true,
+        "links": 1017,
+        "candidates": 566,
+        "filtered": 451,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 12
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 6,
+        "ok": 6,
         "failed": 0,
         "blocked": 0
       },
@@ -360,21 +358,28 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 6,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
+        "P1": 1,
+        "P2": 1,
+        "P3": 4,
+        "duplicate": 6,
         "new": 0,
         "changed": 0
       },
-      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
-      "errors": [],
-      "state": "error"
+      "zero_reason": null,
+      "errors": [
+        {
+          "stage": "budget",
+          "url": "https://www.saglik.gov.tr/",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
+      "state": "ok"
     },
     {
       "id": "sygm",
