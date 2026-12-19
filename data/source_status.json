@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T22:55:54Z",
+  "updated_at": "2026-12-19T01:46:21Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-18T22:55:54Z",
+  "last_discovery_at": "2026-12-19T01:46:21Z",
   "critical_failure": false,
   "sources": [
     {
@@ -29,14 +29,14 @@
       },
       "attachment": {
         "attempted": 3,
-        "ok": 2,
+        "ok": 3,
         "blocked": 0,
-        "failed": 1,
+        "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 4,
+        "ok": 5,
         "failed": 0
       },
       "results": {
@@ -49,14 +49,8 @@
         "changed": 8
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "attachment",
-          "url": "https://dokuman.osym.gov.tr/web/2026/12/lisans-mezunlari-cin-nitelik-kodlari-yas7q7-16152004.pdf",
-          "error": "ağ hatası: RemoteDisconnected"
-        }
-      ],
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "osym_kpss_duyurular",
@@ -71,7 +65,7 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 310
+        "known_skipped": 324
       },
       "detail": {
         "attempted": 20,
@@ -94,11 +88,11 @@
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 6,
-        "P3": 62,
-        "duplicate": 7,
-        "new": 52,
-        "changed": 9
+        "P2": 0,
+        "P3": 70,
+        "duplicate": 10,
+        "new": 59,
+        "changed": 4
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -117,7 +111,7 @@
         "filtered": 17,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 99
+        "known_skipped": 100
       },
       "detail": {
         "attempted": 20,
@@ -127,34 +121,28 @@
       },
       "attachment": {
         "attempted": 3,
-        "ok": 2,
+        "ok": 3,
         "blocked": 0,
-        "failed": 1,
-        "skipped_old": 124,
+        "failed": 0,
+        "skipped_old": 112,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 22,
+        "ok": 23,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 1,
-        "P3": 31,
-        "duplicate": 5,
-        "new": 26,
-        "changed": 6
+        "P2": 0,
+        "P3": 32,
+        "duplicate": 8,
+        "new": 24,
+        "changed": 8
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "attachment",
-          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
-          "error": "ağ hatası: TimeoutError"
-        }
-      ],
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "osym_sayisal",
@@ -169,11 +157,11 @@
         "filtered": 1,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 144
+        "known_skipped": 197
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 1,
+        "ok": 1,
         "failed": 0,
         "blocked": 0
       },
@@ -182,21 +170,21 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 40,
+        "skipped_old": 1,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 20,
+        "ok": 1,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 20,
-        "P3": 24,
+        "P2": 0,
+        "P3": 33,
         "duplicate": 0,
-        "new": 24,
-        "changed": 20
+        "new": 33,
+        "changed": 0
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -215,11 +203,11 @@
         "filtered": 362,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 142
+        "known_skipped": 146
       },
       "detail": {
-        "attempted": 4,
-        "ok": 4,
+        "attempted": 3,
+        "ok": 3,
         "failed": 0,
         "blocked": 0
       },
@@ -232,17 +220,17 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 7,
+        "ok": 6,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 23,
+        "P3": 19,
         "duplicate": 8,
         "new": 0,
-        "changed": 16
+        "changed": 12
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -260,55 +248,39 @@
         "candidates": 79,
         "filtered": 11,
         "error": null,
-        "pages_ok": 6
+        "pages_ok": 6,
+        "known_skipped": 6
       },
       "detail": {
-        "attempted": 4,
-        "ok": 4,
+        "attempted": 8,
+        "ok": 8,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 2,
-        "ok": 0,
+        "attempted": 5,
+        "ok": 5,
         "blocked": 0,
-        "failed": 2,
-        "skipped_old": 0,
+        "failed": 0,
+        "skipped_old": 10,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 4,
+        "ok": 13,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 1,
         "P2": 1,
-        "P3": 9,
-        "duplicate": 0,
-        "new": 7,
-        "changed": 4
+        "P3": 71,
+        "duplicate": 5,
+        "new": 60,
+        "changed": 8
       },
       "zero_reason": null,
-      "errors": [
-        {
-          "stage": "attachment",
-          "url": "https://dosyamerkez.saglik.gov.tr/Eklenti/56731/0/2026-yili-3-donem---ilk-defa-ve-yeniden-atanma-kurasi-ilan-metnipdf.pdf",
-          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
-        },
-        {
-          "stage": "attachment",
-          "url": "https://dosyamerkez.saglik.gov.tr/Eklenti/54356/0/aciktanatamakilavuzpdf.pdf",
-          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
-        },
-        {
-          "stage": "budget",
-          "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "saglik_is_ilanlari",
@@ -317,15 +289,17 @@
       "scope": "Bakanlık iş ilanları",
       "critical": false,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        "ok": true,
+        "links": 1017,
+        "candidates": 565,
+        "filtered": 452,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 5
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
@@ -338,21 +312,21 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "P1": 1,
+        "P2": 14,
+        "P3": 57,
+        "duplicate": 6,
+        "new": 52,
+        "changed": 14
       },
-      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "zero_reason": null,
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "saglik",
@@ -361,15 +335,17 @@
       "scope": "Bakanlık ana sayfa bağlantıları (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        "ok": true,
+        "links": 1017,
+        "candidates": 565,
+        "filtered": 452,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 36
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 10,
+        "ok": 10,
         "failed": 0,
         "blocked": 0
       },
@@ -382,21 +358,28 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 10,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
+        "P1": 1,
+        "P2": 5,
+        "P3": 4,
+        "duplicate": 10,
         "new": 0,
         "changed": 0
       },
-      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
-      "errors": [],
-      "state": "error"
+      "zero_reason": null,
+      "errors": [
+        {
+          "stage": "budget",
+          "url": "https://www.saglik.gov.tr/",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
+      "state": "ok"
     },
     {
       "id": "sygm",
