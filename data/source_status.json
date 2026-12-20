@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T14:55:55Z",
+  "updated_at": "2026-12-20T18:58:04Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-20T14:55:55Z",
+  "last_discovery_at": "2026-12-20T18:58:04Z",
   "critical_failure": false,
   "sources": [
     {
@@ -65,7 +65,7 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 323
+        "known_skipped": 325
       },
       "detail": {
         "attempted": 20,
@@ -88,11 +88,11 @@
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 1,
-        "P3": 68,
+        "P2": 0,
+        "P3": 69,
         "duplicate": 9,
-        "new": 58,
-        "changed": 5
+        "new": 59,
+        "changed": 4
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -244,62 +244,15 @@
       "critical": true,
       "discovery": {
         "ok": true,
-        "links": 90,
-        "candidates": 79,
-        "filtered": 11,
+        "links": 15,
+        "candidates": 13,
+        "filtered": 2,
         "error": null,
-        "pages_ok": 6,
-        "known_skipped": 7
+        "pages_ok": 1
       },
       "detail": {
-        "attempted": 7,
-        "ok": 7,
-        "failed": 0,
-        "blocked": 0
-      },
-      "attachment": {
-        "attempted": 5,
-        "ok": 5,
-        "blocked": 0,
-        "failed": 0,
-        "skipped_old": 10,
-        "skipped_unchanged": 0
-      },
-      "parse": {
-        "ok": 12,
-        "failed": 0
-      },
-      "results": {
-        "P0": 0,
-        "P1": 1,
-        "P2": 0,
-        "P3": 71,
-        "duplicate": 5,
-        "new": 60,
-        "changed": 7
-      },
-      "zero_reason": null,
-      "errors": [],
-      "state": "ok"
-    },
-    {
-      "id": "saglik_is_ilanlari",
-      "url": "https://www.saglik.gov.tr/is-ilanlari/",
-      "publisher": "T.C. Sağlık Bakanlığı",
-      "scope": "Bakanlık iş ilanları",
-      "critical": false,
-      "discovery": {
-        "ok": true,
-        "links": 1017,
-        "candidates": 566,
-        "filtered": 451,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 3
-      },
-      "detail": {
-        "attempted": 16,
-        "ok": 16,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
@@ -312,28 +265,97 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 16,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 1,
-        "P2": 10,
-        "P3": 45,
-        "duplicate": 5,
-        "new": 41,
-        "changed": 10
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
       },
-      "zero_reason": null,
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [
         {
+          "stage": "discovery_page",
+          "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html?Sayfa=2",
+          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        },
+        {
+          "stage": "discovery_page",
+          "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html?Sayfa=3",
+          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        },
+        {
+          "stage": "discovery_page",
+          "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html?Sayfa=4",
+          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        },
+        {
+          "stage": "discovery_page",
+          "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html?Sayfa=5",
+          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        },
+        {
+          "stage": "discovery_page",
+          "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html?Sayfa=6",
+          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        },
+        {
           "stage": "budget",
-          "url": "https://www.saglik.gov.tr/is-ilanlari/",
+          "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html",
           "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
         }
       ],
       "budget_exhausted": true,
       "state": "ok"
+    },
+    {
+      "id": "saglik_is_ilanlari",
+      "url": "https://www.saglik.gov.tr/is-ilanlari/",
+      "publisher": "T.C. Sağlık Bakanlığı",
+      "scope": "Bakanlık iş ilanları",
+      "critical": false,
+      "discovery": {
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+      },
+      "detail": {
+        "attempted": 0,
+        "ok": 0,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 0,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
+      },
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "errors": [],
+      "state": "error"
     },
     {
       "id": "saglik",
