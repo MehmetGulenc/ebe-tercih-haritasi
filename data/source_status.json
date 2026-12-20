@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T02:34:49Z",
+  "updated_at": "2026-12-20T08:49:21Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-20T02:34:49Z",
+  "last_discovery_at": "2026-12-20T08:49:21Z",
   "critical_failure": false,
   "sources": [
     {
@@ -13,42 +13,44 @@
       "scope": "KPSS duyuruları (son dönem)",
       "critical": true,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
+        "ok": true,
+        "links": 48,
+        "candidates": 48,
         "filtered": 0,
-        "error": "ağ hatası: TimeoutError"
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 41
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 2,
+        "ok": 2,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 3,
+        "ok": 3,
         "blocked": 0,
         "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 5,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
+        "P3": 7,
+        "duplicate": 1,
         "new": 0,
-        "changed": 0
+        "changed": 7
       },
-      "zero_reason": "kesif_hatasi: ağ hatası: TimeoutError",
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "osym_kpss_duyurular",
@@ -57,15 +59,17 @@
       "scope": "KPSS duyuru arşivi",
       "critical": true,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "ağ hatası: TimeoutError"
+        "ok": true,
+        "links": 784,
+        "candidates": 753,
+        "filtered": 31,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 320
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
@@ -74,25 +78,25 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 0,
+        "skipped_old": 2,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "P2": 2,
+        "P3": 66,
+        "duplicate": 9,
+        "new": 56,
+        "changed": 6
       },
-      "zero_reason": "kesif_hatasi: ağ hatası: TimeoutError",
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "osym_kilavuzlar",
@@ -101,42 +105,50 @@
       "scope": "KPSS tercih kılavuzları arşivi",
       "critical": true,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "ağ hatası: TimeoutError"
+        "ok": true,
+        "links": 236,
+        "candidates": 219,
+        "filtered": 17,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 99
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 4,
+        "ok": 3,
         "blocked": 0,
-        "failed": 0,
-        "skipped_old": 0,
+        "failed": 1,
+        "skipped_old": 111,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 23,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "P2": 1,
+        "P3": 31,
+        "duplicate": 7,
+        "new": 24,
+        "changed": 8
       },
-      "zero_reason": "kesif_hatasi: ağ hatası: TimeoutError",
-      "errors": [],
-      "state": "error"
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "errors": [
+        {
+          "stage": "attachment",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2014/KPSS/2014KPSS3TERCIHKILAVUZ05032014.pdf",
+          "error": "resmî olmayan veya https olmayan adres"
+        }
+      ],
+      "state": "partial"
     },
     {
       "id": "osym_sayisal",
@@ -145,15 +157,17 @@
       "scope": "KPSS yerleştirme sayısal bilgileri",
       "critical": false,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "ağ hatası: TimeoutError"
+        "ok": true,
+        "links": 231,
+        "candidates": 230,
+        "filtered": 1,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 193
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 5,
+        "ok": 5,
         "failed": 0,
         "blocked": 0
       },
@@ -162,25 +176,25 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 0,
+        "skipped_old": 1,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 5,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 0,
-        "P3": 0,
+        "P2": 4,
+        "P3": 33,
         "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "new": 33,
+        "changed": 4
       },
-      "zero_reason": "kesif_hatasi: ağ hatası: TimeoutError",
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "osym_duyurular",
@@ -189,42 +203,44 @@
       "scope": "ÖSYM genel duyurular",
       "critical": true,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "ağ hatası: TimeoutError"
+        "ok": true,
+        "links": 528,
+        "candidates": 165,
+        "filtered": 363,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 147
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 3,
+        "ok": 3,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 3,
+        "ok": 3,
         "blocked": 0,
         "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 6,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
+        "P3": 18,
+        "duplicate": 7,
         "new": 0,
-        "changed": 0
+        "changed": 12
       },
-      "zero_reason": "kesif_hatasi: ağ hatası: TimeoutError",
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "yhgm_duyurular",
@@ -284,12 +300,11 @@
         "candidates": 566,
         "filtered": 451,
         "error": null,
-        "pages_ok": 1,
-        "known_skipped": 5
+        "pages_ok": 1
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
@@ -302,20 +317,27 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 20,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 1,
-        "P2": 14,
-        "P3": 57,
-        "duplicate": 6,
-        "new": 52,
-        "changed": 14
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
       },
-      "zero_reason": null,
-      "errors": [],
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "errors": [
+        {
+          "stage": "budget",
+          "url": "https://www.saglik.gov.tr/is-ilanlari/",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
       "state": "ok"
     },
     {
@@ -325,17 +347,15 @@
       "scope": "Bakanlık ana sayfa bağlantıları (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": true,
-        "links": 1017,
-        "candidates": 566,
-        "filtered": 451,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 9
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 2,
-        "ok": 2,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
@@ -348,28 +368,21 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 2,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 1,
+        "P1": 0,
         "P2": 0,
-        "P3": 1,
-        "duplicate": 2,
+        "P3": 0,
+        "duplicate": 0,
         "new": 0,
         "changed": 0
       },
-      "zero_reason": null,
-      "errors": [
-        {
-          "stage": "budget",
-          "url": "https://www.saglik.gov.tr/",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
-      "state": "ok"
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "errors": [],
+      "state": "error"
     },
     {
       "id": "sygm",
