@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T18:58:04Z",
+  "updated_at": "2026-12-20T22:04:06Z",
   "records": [
     {
       "id": "ev-c23ed5b6513e",
@@ -717,9 +717,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "8f9fea4af14f77e3",
+      "content_hash": "6b1ddc0d9f4d28ac",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -798,9 +798,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "df89fee420b2d2f7",
+      "content_hash": "b45a1a447f453237",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -889,9 +889,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "b23f0ea84f03f906",
+      "content_hash": "2c5a8d3b4f371709",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-12-07T02:16:28Z",
       "change": "Değişti: published_at: 2026-07-02 → 2026-07-03",
       "previous_values": {
@@ -1210,9 +1210,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "0ac7aa7a09d7f705",
+      "content_hash": "7a5c297bd2dd8ffc",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -1291,9 +1291,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "374410cb676428d2",
+      "content_hash": "ae2fd8c2215cb857",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -1625,9 +1625,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "28588f3bb7f1cbe9",
+      "content_hash": "5e8446dcfee87e68",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -1730,9 +1730,9 @@
       "legacy_ids": [
         "arch-kpss-2025-5"
       ],
-      "content_hash": "b67330c88fcbd679",
+      "content_hash": "ebb88b3732e07c58",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2025/4: 1280 EBE; bu dönem 805 (-475).",
       "priority": "P2",
@@ -1811,9 +1811,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "3455d7c8fba68837",
+      "content_hash": "5c0e4c4614559613",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -4058,9 +4058,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "798fb94ea36cef81",
+      "content_hash": "b65cdb09dac89deb",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-12-07T02:16:28Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2025/4: 1280 EBE; bu dönem 805 (-475).",
       "previous_values": {
@@ -4145,9 +4145,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "3f5fdc49d7deef74",
+      "content_hash": "cfd6e2687ad68ca9",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -4226,9 +4226,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "be841ad629fa8a4f",
+      "content_hash": "a80780e09470d5e0",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -4317,9 +4317,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "e8f84ba4445f5dfb",
+      "content_hash": "bc9ca0f76565c3ca",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -4422,9 +4422,9 @@
       "legacy_ids": [
         "arch-kpss-2025-4"
       ],
-      "content_hash": "40d218dabd835a13",
+      "content_hash": "4131a58849d6f72e",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2024/5: 2000 EBE; bu dönem 1280 (-720).",
       "priority": "P2",
@@ -4503,9 +4503,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "68c74b8b3fe4644e",
+      "content_hash": "f133c946d468273d",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -4594,9 +4594,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "e58f8895d18c2583",
+      "content_hash": "0023ec3ebc92faf9",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -4675,9 +4675,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "db64591ef6411192",
+      "content_hash": "c5b459676bb66039",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -4753,9 +4753,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "ec9504e8f657aa84",
+      "content_hash": "449027497d3f4640",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -4834,9 +4834,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "243864a3a6a86f78",
+      "content_hash": "dcaa30a63044fd97",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -4928,9 +4928,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "36873475a5ba1f94",
+      "content_hash": "a544a6e825b56b63",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-12-07T02:16:28Z",
       "change": "Değişti: published_at: 2024-12-19 → 2024-12-18",
       "previous_values": {
@@ -5012,9 +5012,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "8e248b0d5f6bbf43",
+      "content_hash": "a6e84d6a13260c1c",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -5093,9 +5093,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "d4345dd1d8d75b41",
+      "content_hash": "20ecf0185938e232",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -5174,9 +5174,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "c74837362cb4228c",
+      "content_hash": "cb481c47399fe6ef",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -5252,9 +5252,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "d2ad4dde156b9414",
+      "content_hash": "4e9869ac410c5998",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -5343,9 +5343,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "35a4243d911c95d5",
+      "content_hash": "ef48d5c662b4a95d",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -5424,9 +5424,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "28d67895653e33f2",
+      "content_hash": "852248b62592734c",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -5526,9 +5526,9 @@
       "legacy_ids": [
         "arch-kpss-2024-5"
       ],
-      "content_hash": "a66012b9d85b6c4d",
+      "content_hash": "4542748661313625",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2023/5: 1530 EBE; bu dönem 2000 (+470).",
       "priority": "P2",
@@ -5560,10 +5560,10 @@
       "id": "ev-299a4b4e5a9a",
       "event_key": "kpss:2024/5:sb:tercih",
       "schema_version": 2,
-      "title": "KPSS-2024/5: Sağlık Bakanlığının Sözleşmeli Sağlık Personeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2024/5: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss20245-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss20245-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss20245-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
         "https://www.osym.gov.tr/kpss20245-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar"
@@ -5573,9 +5573,9 @@
         "period": "2024/5",
         "health_specific": true,
         "general_placement": false,
-        "midwife_positions": null,
-        "ebe_mentioned": false,
-        "table_parsed": false,
+        "midwife_positions": 2000,
+        "ebe_mentioned": true,
+        "table_parsed": true,
         "attachment_blocked": false,
         "action_window": {
           "start": "2024-02-21",
@@ -5584,7 +5584,7 @@
         "hiring_total": null,
         "legal_status": null,
         "noise_reason": null,
-        "first_appointment_eligible": null,
+        "first_appointment_eligible": true,
         "published_at": "2024-02-21",
         "event_date": "2024-02-21",
         "effective_date": null,
@@ -5595,9 +5595,2029 @@
         "previous_target": null,
         "verified_source": true,
         "legacy": false,
-        "rows_sample": []
+        "rows_sample": [
+          {
+            "page": 1,
+            "line": "305010143 180946 ADANA KOZAN İLÇE SAĞLIK MÜDÜRLÜĞÜ HORZUM (ÇAMDERE) SAĞLIK EVİ EBE ADANA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 1,
+            "line": "305010150 151052 ADANA KOZAN İLÇE SAĞLIK MÜDÜRLÜĞÜ MAHYALAR SAĞLIK EVİ EBE ADANA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 1,
+            "line": "305010157 151065 ADANA SAİMBEYLİ TOPLUM SAĞLIĞI MERKEZİ HİMMETLİ SAĞLIK EVİ EBE ADANA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 1,
+            "line": "305010164 174519 ADANA TUFANBEYLİ TOPLUM SAĞLIĞI MERKEZİ PEKMEZLİ SAĞLIK EVİ EBE ADANA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 1,
+            "line": "305010171 374756 ADANA YÜREĞİR İLÇE SAĞLIK MÜDÜRLÜĞÜ BELÖREN SAĞLIK EVİ EBE ADANA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 1,
+            "line": "305010437 732084 ADIYAMAN BESNİ İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE ADIYAMAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 1,
+            "line": "305010444 727977 T.C. SAĞLIK BAKANLIĞI ADIYAMAN EĞİTİM VE ARAŞTIRMA HASTANESİ EBE ADIYAMAN TAŞRA 8 4603",
+            "positions": 8
+          },
+          {
+            "page": 1,
+            "line": "305010451 6136 T.C. SAĞLIK BAKANLIĞI KAHTA DEVLET HASTANESİ EBE ADIYAMAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 2,
+            "line": "305010563 97826 AFYONKARAHİSAR ÇOBANLAR TOPLUM SAĞLIĞI MERKEZİ EBE AFYONKARAHİSAR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 2,
+            "line": "305010570 732094 AFYONKARAHİSAR EMİRDAĞ İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE AFYONKARAHİSAR TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 2,
+            "line": "305010577 97830 AFYONKARAHİSAR EVCİLER TOPLUM SAĞLIĞI MERKEZİ EBE AFYONKARAHİSAR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 2,
+            "line": "305010584 439086 AFYONKARAHİSAR KIZILÖREN TOPLUM SAĞLIĞI MERKEZİ EBE AFYONKARAHİSAR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 2,
+            "line": "305010591 732089 AFYONKARAHİSAR SİNANPAŞA İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE AFYONKARAHİSAR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 2,
+            "line": "305010598 732090 AFYONKARAHİSAR ŞUHUT İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE AFYONKARAHİSAR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 2,
+            "line": "305010605 384522 T.C. SAĞLIK BAKANLIĞI BAŞMAKÇI İLÇE DEVLET HASTANESİ EBE AFYONKARAHİSAR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 2,
+            "line": "305010612 6099 T.C. SAĞLIK BAKANLIĞI BOLVADİN DR.HALİL İBRAHİM ÖZSOY DEVLET HASTANESİ EBE AFYONKARAHİSAR TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 2,
+            "line": "305010619 6108 T.C. SAĞLIK BAKANLIĞI ÇAY DEVLET HASTANESİ EBE AFYONKARAHİSAR TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 2,
+            "line": "305010626 413666 T.C. SAĞLIK BAKANLIĞI ÇOBANLAR İLÇE DEVLET HASTANESİ EBE AFYONKARAHİSAR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 2,
+            "line": "305010633 6083 T.C. SAĞLIK BAKANLIĞI DİNAR DEVLET HASTANESİ EBE AFYONKARAHİSAR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 2,
+            "line": "305010640 6055 T.C. SAĞLIK BAKANLIĞI EMİRDAĞ DEVLET HASTANESİ EBE AFYONKARAHİSAR TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 2,
+            "line": "305010647 797613 T.C. SAĞLIK BAKANLIĞI EVCİLER İLÇE DEVLET HASTANESİ EBE AFYONKARAHİSAR TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 2,
+            "line": "305010654 197842 T.C. SAĞLIK BAKANLIĞI HAYDARLI İLÇE DEVLET HASTANESİ EBE AFYONKARAHİSAR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 2,
+            "line": "305010661 712301 T.C. SAĞLIK BAKANLIĞI HOCALAR İLÇE HASTANESİ EBE AFYONKARAHİSAR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 2,
+            "line": "305010668 759030 T.C. SAĞLIK BAKANLIĞI İHSANİYE İLÇE HASTANESİ EBE AFYONKARAHİSAR TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 2,
+            "line": "305010675 6042 T.C. SAĞLIK BAKANLIĞI SANDIKLI DEVLET HASTANESİ EBE AFYONKARAHİSAR TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 2,
+            "line": "305010682 6028 T.C. SAĞLIK BAKANLIĞI SULTANDAĞI İLÇE DEVLET HASTANESİ EBE AFYONKARAHİSAR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 2,
+            "line": "305010689 5996 T.C. SAĞLIK BAKANLIĞI ŞUHUT DEVLET HASTANESİ EBE AFYONKARAHİSAR TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 3,
+            "line": "305010927 732095 AĞRI DİYADİN İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE AĞRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 3,
+            "line": "305010934 732096 AĞRI DOĞUBAYAZIT İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE AĞRI TAŞRA 4 4603",
+            "positions": 4
+          },
+          {
+            "page": 3,
+            "line": "305010941 732097 AĞRI ELEŞKİRT İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE AĞRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 3,
+            "line": "305010948 448950 AĞRI HAMUR TOPLUM SAĞLIĞI MERKEZİ EBE AĞRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 3,
+            "line": "305010955 448946 AĞRI MERKEZ TOPLUM SAĞLIĞI MERKEZİ EBE AĞRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 3,
+            "line": "305010962 732098 AĞRI PATNOS İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE AĞRI TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 3,
+            "line": "305010969 6005 T.C. SAĞLIK BAKANLIĞI AĞRI EĞİTİM VE ARAŞTIRMA HASTANESİ EBE AĞRI TAŞRA 15 4603",
+            "positions": 15
+          },
+          {
+            "page": 3,
+            "line": "305010976 5976 T.C. SAĞLIK BAKANLIĞI DİYADİN DEVLET HASTANESİ EBE AĞRI TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 3,
+            "line": "305010983 5980 T.C. SAĞLIK BAKANLIĞI DOĞUBAYAZIT DR.YAŞAR ERYILMAZ DEVLET HASTANESİ EBE AĞRI TAŞRA 15 4603",
+            "positions": 15
+          },
+          {
+            "page": 3,
+            "line": "305010990 5947 T.C. SAĞLIK BAKANLIĞI ELEŞKİRT İLÇE DEVLET HASTANESİ EBE AĞRI TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 3,
+            "line": "305010997 6857 T.C. SAĞLIK BAKANLIĞI PATNOS DEVLET HASTANESİ EBE AĞRI TAŞRA 20 4603",
+            "positions": 20
+          },
+          {
+            "page": 3,
+            "line": "305011004 389231 T.C. SAĞLIK BAKANLIĞI TAŞLIÇAY İLÇE DEVLET HASTANESİ EBE AĞRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 3,
+            "line": "305011011 5966 T.C. SAĞLIK BAKANLIĞI TUTAK İLÇE DEVLET HASTANESİ EBE AĞRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 3,
+            "line": "305011158 413787 AKSARAY ESKİL TOPLUM SAĞLIĞI MERKEZİ EBE AKSARAY TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 3,
+            "line": "305011165 430958 AKSARAY ESKİL TOPLUM SAĞLIĞI MERKEZİ AKKAŞ SAĞLIK EVİ EBE AKSARAY TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 3,
+            "line": "305011172 430963 AKSARAY ESKİL TOPLUM SAĞLIĞI MERKEZİ ORTAKUYU SAĞLIK EVİ EBE AKSARAY TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 3,
+            "line": "305011179 161629 AKSARAY GÜZELYURT TOPLUM SAĞLIĞI MERKEZİ UZUNKAYA SAĞLIK EVİ EBE AKSARAY TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 3,
+            "line": "305011186 430934 AKSARAY MERKEZ TOPLUM SAĞLIĞI MERKEZİ BORUCU SAĞLIK EVİ EBE AKSARAY TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 3,
+            "line": "305011193 613302 AKSARAY MERKEZ TOPLUM SAĞLIĞI MERKEZİ CANKILLI SAĞLIK EVİ EBE AKSARAY TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 3,
+            "line": "305011200 161573 AKSARAY MERKEZ TOPLUM SAĞLIĞI MERKEZİ ÇEKİÇLER SAĞLIK EVİ EBE AKSARAY TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 3,
+            "line": "305011207 431130 AKSARAY ORTAKÖY İLÇE SAĞLIK MÜDÜRLÜĞÜ OZANCIK SAĞLIK EVİ EBE AKSARAY TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 3,
+            "line": "305011214 190206 AKSARAY ORTAKÖY İLÇE SAĞLIK MÜDÜRLÜĞÜ CUMALI SAĞLIK EVİ EBE AKSARAY TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 3,
+            "line": "305011221 899450 T.C. SAĞLIK BAKANLIĞI AKSARAY EĞİTİM VE ARAŞTIRMA HASTANESİ EBE AKSARAY TAŞRA 8 4603",
+            "positions": 8
+          },
+          {
+            "page": 3,
+            "line": "305011228 11714 T.C. SAĞLIK BAKANLIĞI ESKİL DEVLET HASTANESİ EBE AKSARAY TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 4,
+            "line": "305011235 194283 T.C. SAĞLIK BAKANLIĞI GÜZELYURT İLÇE DEVLET HASTANESİ EBE AKSARAY TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 4,
+            "line": "305011242 194281 T.C. SAĞLIK BAKANLIĞI SARIYAHŞİ İLÇE DEVLET HASTANESİ EBE AKSARAY TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 4,
+            "line": "305011249 96553 T.C. SAĞLIK BAKANLIĞI SULTANHANI DR.HÜSEYİN AĞIR İLÇE DEVLET HASTANESİ EBE AKSARAY TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 4,
+            "line": "305011326 168033 AMASYA GÖYNÜCEK TOPLUM SAĞLIĞI MERKEZİ DAMLAÇİMEN SAĞLIK EVİ EBE AMASYA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 4,
+            "line": "305011333 876144 AMASYA GÖYNÜCEK TOPLUM SAĞLIĞI MERKEZİ GEDİKSARAY SAĞLIK EVİ EBE AMASYA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 4,
+            "line": "305011340 154088 AMASYA MERKEZ TOPLUM SAĞLIĞI MERKEZİ BELDAĞ SAĞLIK EVİ EBE AMASYA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 4,
+            "line": "305011347 381516 T.C. SAĞLIK BAKANLIĞI GÖYNÜCEK İLÇE DEVLET HASTANESİ EBE AMASYA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 4,
+            "line": "305011354 863795 T.C. SAĞLIK BAKANLIĞI HAMAMÖZÜ İLÇE DEVLET HASTANESİ EBE AMASYA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 4,
+            "line": "305011592 887160 T.C. SAĞLIK BAKANLIĞI ANKARA BEYTEPE ŞEHİT MURAT ERDİ EKER DEVLET HASTANESİ EBE ANKARA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 4,
+            "line": "305011599 651698 T.C. SAĞLIK BAKANLIĞI ANKARA BİLKENT ŞEHİR HASTANESİ EBE ANKARA TAŞRA 57 4603",
+            "positions": 57
+          },
+          {
+            "page": 4,
+            "line": "305011606 887155 T.C. SAĞLIK BAKANLIĞI ANKARA GÜLHANE EĞİTİM VE ARAŞTIRMA HASTANESİ EBE ANKARA TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 5,
+            "line": "305011613 5628 T.C. SAĞLIK BAKANLIĞI BEYPAZARI DEVLET HASTANESİ EBE ANKARA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 5,
+            "line": "305011620 5639 T.C. SAĞLIK BAKANLIĞI ÇUBUK HALİL ŞIVGIN DEVLET HASTANESİ EBE ANKARA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 5,
+            "line": "305011627 5608 T.C. SAĞLIK BAKANLIĞI ELMADAĞ DR. HULUSİ ALATAŞ DEVLET HASTANESİ EBE ANKARA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 5,
+            "line": "305011634 5589 T.C. SAĞLIK BAKANLIĞI HAYMANA DEVLET HASTANESİ EBE ANKARA TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 5,
+            "line": "305011641 5605 T.C. SAĞLIK BAKANLIĞI KAHRAMANKAZAN DEVLET HASTANESİ EBE ANKARA TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 5,
+            "line": "305011648 5565 T.C. SAĞLIK BAKANLIĞI KIZILCAHAMAM DEVLET HASTANESİ EBE ANKARA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 5,
+            "line": "305011655 5573 T.C. SAĞLIK BAKANLIĞI NALLIHAN DEVLET HASTANESİ EBE ANKARA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 5,
+            "line": "305011662 5581 T.C. SAĞLIK BAKANLIĞI POLATLI DUATEPE DEVLET HASTANESİ EBE ANKARA TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 5,
+            "line": "305011669 9053 T.C. SAĞLIK BAKANLIĞI SİNCAN EĞİTİM VE ARAŞTIRMA HASTANESİ EBE ANKARA TAŞRA 25 4603",
+            "positions": 25
+          },
+          {
+            "page": 5,
+            "line": "305011676 5550 T.C. SAĞLIK BAKANLIĞI ŞEREFLİKOÇHİSAR DEVLET HASTANESİ EBE ANKARA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 6,
+            "line": "305012222 452264 ANTALYA AKSEKİ TOPLUM SAĞLIĞI MERKEZİ EBE ANTALYA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 6,
+            "line": "305012229 452266 ANTALYA DEMRE TOPLUM SAĞLIĞI MERKEZİ EBE ANTALYA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 6,
+            "line": "305012236 452270 ANTALYA GÜNDOĞMUŞ TOPLUM SAĞLIĞI MERKEZİ EBE ANTALYA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 6,
+            "line": "305012243 732136 ANTALYA KAŞ İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE ANTALYA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 6,
+            "line": "305012250 732121 ANTALYA KEMER İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE ANTALYA TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 6,
+            "line": "305012257 99018 T.C. SAĞLIK BAKANLIĞI ANTALYA ŞEHİR HASTANESİ EBE ANTALYA TAŞRA 8 4603",
+            "positions": 8
+          },
+          {
+            "page": 6,
+            "line": "305012264 99018 T.C. SAĞLIK BAKANLIĞI ANTALYA ŞEHİR HASTANESİ (DÖŞEME ALTI D.H.) EBE ANTALYA TAŞRA 8 4603",
+            "positions": 8
+          },
+          {
+            "page": 6,
+            "line": "305012271 654921 T.C. SAĞLIK BAKANLIĞI GÜNDOĞMUŞ İLÇE DEVLET HASTANESİ EBE ANTALYA TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 6,
+            "line": "305012278 5467 T.C. SAĞLIK BAKANLIĞI KAŞ DEVLET HASTANESİ EBE ANTALYA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 6,
+            "line": "305012285 5475 T.C. SAĞLIK BAKANLIĞI KEMER DEVLET HASTANESİ EBE ANTALYA TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 6,
+            "line": "305012292 883822 T.C. SAĞLIK BAKANLIĞI KEPEZ DEVLET HASTANESİ EBE ANTALYA TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 6,
+            "line": "305012299 5478 T.C. SAĞLIK BAKANLIĞI KORKUTELİ DEVLET HASTANESİ EBE ANTALYA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012579 97843 ARDAHAN ÇILDIR TOPLUM SAĞLIĞI MERKEZİ EBE ARDAHAN TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 7,
+            "line": "305012586 431292 ARDAHAN ÇILDIR TOPLUM SAĞLIĞI MERKEZİ KURTKALE SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012593 431293 ARDAHAN ÇILDIR TOPLUM SAĞLIĞI MERKEZİ YAKINSU SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012600 427944 ARDAHAN DAMAL TOPLUM SAĞLIĞI MERKEZİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012607 176076 ARDAHAN DAMAL TOPLUM SAĞLIĞI MERKEZİ BURMADERE SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012614 427946 ARDAHAN GÖLE TOPLUM SAĞLIĞI MERKEZİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012621 431294 ARDAHAN GÖLE TOPLUM SAĞLIĞI MERKEZİ AĞILYOLU SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012628 175834 ARDAHAN GÖLE TOPLUM SAĞLIĞI MERKEZİ ÇARDAKLI SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012635 176082 ARDAHAN GÖLE TOPLUM SAĞLIĞI MERKEZİ ÇAYIRBAŞI SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012642 431296 ARDAHAN GÖLE TOPLUM SAĞLIĞI MERKEZİ GÜMÜŞPARMAK (DEDEŞEN) SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012649 182099 ARDAHAN GÖLE TOPLUM SAĞLIĞI MERKEZİ K.ALTINBULAK SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012656 182085 ARDAHAN GÖLE TOPLUM SAĞLIĞI MERKEZİ SENEMOĞLU SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012663 427945 ARDAHAN HANAK TOPLUM SAĞLIĞI MERKEZİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012670 182106 ARDAHAN HANAK TOPLUM SAĞLIĞI MERKEZİ ÇİÇEKLİDAĞ SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012677 431298 ARDAHAN HANAK TOPLUM SAĞLIĞI MERKEZİ KOYUNPINAR SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012684 431301 ARDAHAN HANAK TOPLUM SAĞLIĞI MERKEZİ ORTAKENT SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012691 427942 ARDAHAN MERKEZ TOPLUM SAĞLIĞI MERKEZİ EBE ARDAHAN TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 7,
+            "line": "305012698 190145 ARDAHAN MERKEZ TOPLUM SAĞLIĞI MERKEZİ BEŞİKTAŞ SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012705 190146 ARDAHAN MERKEZ TOPLUM SAĞLIĞI MERKEZİ DOSELİ (TAZEKÖY) SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012712 182081 ARDAHAN MERKEZ TOPLUM SAĞLIĞI MERKEZİ ÖLÇEK SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012719 431291 ARDAHAN MERKEZ TOPLUM SAĞLIĞI MERKEZİ YALNIZÇAM SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012726 97842 ARDAHAN POSOF TOPLUM SAĞLIĞI MERKEZİ EBE ARDAHAN TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 7,
+            "line": "305012733 431305 ARDAHAN POSOF TOPLUM SAĞLIĞI MERKEZİ AŞIK ZÜLALİ SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 7,
+            "line": "305012740 431310 ARDAHAN POSOF TOPLUM SAĞLIĞI MERKEZİ YENİKÖY SAĞLIK EVİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 8,
+            "line": "305012747 132 T.C. SAĞLIK BAKANLIĞI ARDAHAN DEVLET HASTANESİ EBE ARDAHAN TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 8,
+            "line": "305012754 108 T.C. SAĞLIK BAKANLIĞI GÖLE DEVLET HASTANESİ EBE ARDAHAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 8,
+            "line": "305012761 113 T.C. SAĞLIK BAKANLIĞI POSOF İLÇE DEVLET HASTANESİ EBE ARDAHAN TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 8,
+            "line": "305012838 173480 ARTVİN ARDANUÇ TOPLUM SAĞLIĞI MERKEZİ GÜLEŞ KÖYÜ SAĞLIK EVİ EBE ARTVİN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 8,
+            "line": "305012845 170243 ARTVİN BORÇKA TOPLUM SAĞLIĞI MERKEZİ MURATLI KÖYÜ SAĞLIK EVİ EBE ARTVİN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 8,
+            "line": "305012852 163420 ARTVİN MERKEZ TOPLUM SAĞLIĞI MERKEZİ AŞAĞIMADEN SAĞLIK EVİ EBE ARTVİN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 8,
+            "line": "305012859 163421 ARTVİN MERKEZ TOPLUM SAĞLIĞI MERKEZİ YANIKLI SAĞLIK EVİ EBE ARTVİN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 8,
+            "line": "305012866 151328 ARTVİN MERKEZ TOPLUM SAĞLIĞI MERKEZİI HIZARLI KÖYÜ SAĞLIK EVİ EBE ARTVİN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 8,
+            "line": "305012873 151440 ARTVİN ŞAVŞAT TOPLUM SAĞLIĞI MERKEZİ CEVİZLİ SAĞLIK EVİ EBE ARTVİN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 8,
+            "line": "305012880 170202 ARTVİN ŞAVŞAT TOPLUM SAĞLIĞI MERKEZİ PINARLI KÖYÜ SAĞLIK EVİ EBE ARTVİN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 8,
+            "line": "305012887 173545 ARTVİN YUSUFELİ TOPLUM SAĞLIĞI MERKEZİ BIÇAKÇILAR SAĞLIK EVİ EBE ARTVİN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 8,
+            "line": "305012894 151452 ARTVİN YUSUFELİ TOPLUM SAĞLIĞI MERKEZİ DEMİRKENT SAĞLIK EVİ EBE ARTVİN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 8,
+            "line": "305012901 151461 ARTVİN YUSUFELİ TOPLUM SAĞLIĞI MERKEZİ DOKUMACILAR SAĞLIK EVİ EBE ARTVİN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 8,
+            "line": "305012908 181104 ARTVİN YUSUFELİ TOPLUM SAĞLIĞI MERKEZİ PAMUKÇULAR SAĞLIK EVİ EBE ARTVİN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 8,
+            "line": "305012915 5426 T.C. SAĞLIK BAKANLIĞI ARTVİN DEVLET HASTANESİ EBE ARTVİN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 8,
+            "line": "305013027 151883 AYDIN KARACASU TOPLUM SAĞLIĞI MERKEZİ IŞIKLAR SAĞLIK EVİ EBE AYDIN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 8,
+            "line": "305013034 402556 T.C. SAĞLIK BAKANLIĞI AYDIN KADIN DOĞUM VE ÇOCUK HASTALIKLARI HASTANESİ EBE AYDIN TAŞRA 4 4603",
+            "positions": 4
+          },
+          {
+            "page": 8,
+            "line": "305013041 5372 T.C. SAĞLIK BAKANLIĞI ÇİNE DEVLET HASTANESİ EBE AYDIN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 8,
+            "line": "305013048 5322 T.C. SAĞLIK BAKANLIĞI KUŞADASI DEVLET HASTANESİ EBE AYDIN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 9,
+            "line": "305013272 97853 BALIKESİR GÖMEÇ TOPLUM SAĞLIĞI MERKEZİ EBE BALIKESİR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 9,
+            "line": "305013279 97854 BALIKESİR KEPSUT TOPLUM SAĞLIĞI MERKEZİ EBE BALIKESİR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 9,
+            "line": "305013286 97856 BALIKESİR MARMARA TOPLUM SAĞLIĞI MERKEZİ EBE BALIKESİR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 9,
+            "line": "305013293 188204 T.C. SAĞLIK BAKANLIĞI BALYA İLÇE DEVLET HASTANESİ EBE BALIKESİR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 9,
+            "line": "305013300 5217 T.C. SAĞLIK BAKANLIĞI DURSUNBEY DEVLET HASTANESİ EBE BALIKESİR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 9,
+            "line": "305013307 5158 T.C. SAĞLIK BAKANLIĞI SUSURLUK DEVLET HASTANESİ EBE BALIKESİR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 10,
+            "line": "305013559 148 T.C. SAĞLIK BAKANLIĞI BARTIN DEVLET HASTANESİ EBE BARTIN TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 10,
+            "line": "305013643 810589 T.C. SAĞLIK BAKANLIĞI BEŞİRİ İLÇE DEVLET HASTANESİ EBE BATMAN TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 10,
+            "line": "305013650 177840 T.C. SAĞLIK BAKANLIĞI GERCÜŞ DEVLET HASTANESİ EBE BATMAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 10,
+            "line": "305013657 654925 T.C. SAĞLIK BAKANLIĞI HASANKEYF İLÇE DEVLET HASTANESİ EBE BATMAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 10,
+            "line": "305013664 160 T.C. SAĞLIK BAKANLIĞI KOZLUK DEVLET HASTANESİ EBE BATMAN TAŞRA 4 4603",
+            "positions": 4
+          },
+          {
+            "page": 10,
+            "line": "305013671 12785 T.C. SAĞLIK BAKANLIĞI SASON DEVLET HASTANESİ EBE BATMAN TAŞRA 4 4603",
+            "positions": 4
+          },
+          {
+            "page": 10,
+            "line": "305013720 98827 T.C. SAĞLIK BAKANLIĞI AYDINTEPE İLÇE DEVLET HASTANESİ EBE BAYBURT TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 10,
+            "line": "305013727 261 T.C. SAĞLIK BAKANLIĞI BAYBURT DEVLET HASTANESİ EBE BAYBURT TAŞRA 10 4603",
+            "positions": 10
+          },
+          {
+            "page": 10,
+            "line": "305013734 104096 T.C. SAĞLIK BAKANLIĞI DEMİRÖZÜ İLÇE DEVLET HASTANESİ EBE BAYBURT TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 10,
+            "line": "305013776 97860 BİLECİK GÖLPAZARI TOPLUM SAĞLIĞI MERKEZİ EBE BİLECİK TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 10,
+            "line": "305013783 97862 BİLECİK İNHİSAR TOPLUM SAĞLIĞI MERKEZİ EBE BİLECİK TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 10,
+            "line": "305013790 97859 BİLECİK PAZARYERİ TOPLUM SAĞLIĞI MERKEZİ EBE BİLECİK TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 10,
+            "line": "305013797 328818 BİLECİK SÖĞÜT TOPLUM SAĞLIĞI MERKEZİ EBE BİLECİK TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 10,
+            "line": "305013804 97861 BİLECİK YENİPAZAR TOPLUM SAĞLIĞI MERKEZİ EBE BİLECİK TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 10,
+            "line": "305013811 5164 T.C. SAĞLIK BAKANLIĞI BİLECİK EĞİTİM VE ARAŞTIRMA HASTANESİ EBE BİLECİK TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 10,
+            "line": "305013818 5133 T.C. SAĞLIK BAKANLIĞI BOZÜYÜK DEVLET HASTANESİ EBE BİLECİK TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 11,
+            "line": "305013888 473820 BİNGÖL ADAKLI TOPLUM SAĞLIĞI MERKEZİ ÇATMA SAĞLIK EVİ EBE BİNGÖL TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305013895 155074 BİNGÖL GENÇ İLÇE SAĞLIK MÜDÜRLÜĞÜ ÇEVİRME SAĞLIK EVİ EBE BİNGÖL TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305013902 181168 BİNGÖL GENÇ İLÇE SAĞLIK MÜDÜRLÜĞÜ YATAĞANSÖĞÜT SAĞLIK EVİ EBE BİNGÖL TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305013909 170489 BİNGÖL GENÇ İLÇE SAĞLIK MÜDÜRLÜĞÜ YENİSU SAĞLIK EVİ EBE BİNGÖL TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305013916 899542 BİNGÖL KARLIOVA TOPLUM SAĞLIĞI MERKEZİ DÖRTYOL SAĞLIK EVİ EBE BİNGÖL TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305013923 194430 BİNGÖL KARLIOVA TOPLUM SAĞLIĞI MERKEZİ MOLLA ŞAKİR SAĞLIK EVİ EBE BİNGÖL TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305013930 155059 BİNGÖL KİĞI TOPLUM SAĞLIĞI MERKEZİ NACAKLI SAĞLIK EVİ EBE BİNGÖL TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305013937 155057 BİNGÖL KİĞI TOPLUM SAĞLIĞI MERKEZİ SIRMAÇEK SAĞLIK EVİ EBE BİNGÖL TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305013944 435283 BİNGÖL MERKEZ TOPLUM SAĞLIĞI MERKEZİ DİK SAĞLIK EVİ EBE BİNGÖL TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305013951 183024 BİNGÖL MERKEZ TOPLUM SAĞLIĞI MERKEZİ DİKME SAĞLIK EVİ EBE BİNGÖL TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305013958 181134 BİNGÖL MERKEZ TOPLUM SAĞLIĞI MERKEZİ KİRAN SAĞLIK EVİ EBE BİNGÖL TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305013965 167028 BİNGÖL MERKEZ TOPLUM SAĞLIĞI MERKEZİ YUMAKLI SAĞLIK EVİ EBE BİNGÖL TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305014049 732168 BİTLİS GÜROYMAK İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE BİTLİS TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 11,
+            "line": "305014056 434853 BİTLİS MERKEZ TOPLUM SAĞLIĞI MERKEZİ EBE BİTLİS TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 11,
+            "line": "305014063 732170 BİTLİS MUTKİ İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE BİTLİS TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 11,
+            "line": "305014070 11734 T.C. SAĞLIK BAKANLIĞI ADİLCEVAZ ONKOLOJİ HASTANESİ EBE BİTLİS TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305014077 5040 T.C. SAĞLIK BAKANLIĞI AHLAT DEVLET HASTANESİ EBE BİTLİS TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 11,
+            "line": "305014084 5068 T.C. SAĞLIK BAKANLIĞI BİTLİS DEVLET HASTANESİ EBE BİTLİS TAŞRA 8 4603",
+            "positions": 8
+          },
+          {
+            "page": 11,
+            "line": "305014091 100773 T.C. SAĞLIK BAKANLIĞI GÜROYMAK DEVLET HASTANESİ EBE BİTLİS TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305014098 194233 T.C. SAĞLIK BAKANLIĞI HİZAN DEVLET HASTANESİ EBE BİTLİS TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305014105 755330 T.C. SAĞLIK BAKANLIĞI MUTKİ İLÇE DEVLET HASTANESİ EBE BİTLİS TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305014112 5055 T.C. SAĞLIK BAKANLIĞI TATVAN DEVLET HASTANESİ EBE BİTLİS TAŞRA 9 4603",
+            "positions": 9
+          },
+          {
+            "page": 11,
+            "line": "305014210 187935 BOLU DÖRTDİVAN TOPLUM SAĞLIĞI MERKEZİ EBE BOLU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305014217 97865 BOLU GÖYNÜK TOPLUM SAĞLIĞI MERKEZİ EBE BOLU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305014224 187938 BOLU KIBRISCIK TOPLUM SAĞLIĞI MERKEZİ EBE BOLU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305014231 97866 BOLU MENGEN TOPLUM SAĞLIĞI MERKEZİ EBE BOLU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 11,
+            "line": "305014238 187941 BOLU SEBEN TOPLUM SAĞLIĞI MERKEZİ EBE BOLU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 12,
+            "line": "305014336 318424 BURDUR ALTINYAYLA TOPLUM SAĞLIĞI MERKEZİ EBE BURDUR TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 12,
+            "line": "305014343 149819 BURDUR BUCAK İLÇE SAĞLIK MÜDÜRLÜĞÜ BOĞAZKÖY SAĞLIK EVİ EBE BURDUR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 12,
+            "line": "305014350 357621 BURDUR BUCAK İLÇE SAĞLIK MÜDÜRLÜĞÜ GÜNDOĞDU SAĞLIK EVİ EBE BURDUR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 12,
+            "line": "305014357 175747 BURDUR ÇAVDIR TOPLUM SAĞLIĞI MERKEZİ BÖLMEPINAR SAĞLIK EVİ EBE BURDUR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 12,
+            "line": "305014364 357672 BURDUR ÇAVDIR TOPLUM SAĞLIĞI MERKEZİ KOZAĞAÇ SAĞLIK EVİ EBE BURDUR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 12,
+            "line": "305014371 167495 BURDUR MERKEZ TOPLUM SAĞLIĞI MERKEZİ AKYAKA SAĞLIK EVİ EBE BURDUR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 12,
+            "line": "305014546 732185 BURSA İNEGÖL İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE BURSA TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 12,
+            "line": "305014553 732175 BURSA KARACABEY İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE BURSA TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 12,
+            "line": "305014560 371365 BURSA ORHANELİ TOPLUM SAĞLIĞI MERKEZİ EBE BURSA TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 12,
+            "line": "305014567 732180 BURSA YENİŞEHİR İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE BURSA TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 12,
+            "line": "305014574 196192 T.C. SAĞLIK BAKANLIĞI BÜYÜKORHAN İLÇE DEVLET HASTANESİ EBE BURSA TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 12,
+            "line": "305014581 196218 T.C. SAĞLIK BAKANLIĞI HARMANCIK İLÇE DEVLET HASTANESİ EBE BURSA TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 12,
+            "line": "305014588 196193 T.C. SAĞLIK BAKANLIĞI KELES İLÇE DEVLET HASTANESİ EBE BURSA TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 13,
+            "line": "305014973 732187 ÇANAKKALE AYVACIK İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE ÇANAKKALE TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 13,
+            "line": "305014980 732189 ÇANAKKALE YENİCE İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE ÇANAKKALE TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 13,
+            "line": "305014987 4674 T.C. SAĞLIK BAKANLIĞI ÇANAKKALE YENİCE DEVLET HASTANESİ EBE ÇANAKKALE TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 13,
+            "line": "305014994 4665 T.C. SAĞLIK BAKANLIĞI GÖKÇEADA DEVLET HASTANESİ EBE ÇANAKKALE TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015078 326491 ÇANKIRI BAYRAMÖREN TOPLUM SAĞLIĞI MERKEZİ EBE ÇANKIRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015085 326495 ÇANKIRI ILGAZ TOPLUM SAĞLIĞI MERKEZİ EBE ÇANKIRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015092 326498 ÇANKIRI KURŞUNLU TOPLUM SAĞLIĞI MERKEZİ EBE ÇANKIRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015099 152223 ÇANKIRI KURŞUNLU TOPLUM SAĞLIĞI MERKEZİ ÇAVUNDUR SAĞLIK EVİ EBE ÇANKIRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015106 151961 ÇANKIRI MERKEZ TOPLUM SAĞLIĞI MERKEZİ ÇATALELMA SAĞLIK EVİ EBE ÇANKIRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015113 331844 ÇANKIRI MERKEZ TOPLUM SAĞLIĞI MERKEZİ KIROVACIK SAĞLIK EVİ EBE ÇANKIRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015120 168272 ÇANKIRI MERKEZ TOPLUM SAĞLIĞI MERKEZİ TÜNEY SAĞLIK EVİ EBE ÇANKIRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015127 331848 ÇANKIRI ORTA TOPLUM SAĞLIĞI MERKEZİ DODURGA SAĞLIK EVİ EBE ÇANKIRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015134 152234 ÇANKIRI ORTA TOPLUM SAĞLIĞI MERKEZİ KAYILAR SAĞLIK EVİ EBE ÇANKIRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015141 162448 ÇANKIRI YAPRAKLI TOPLUM SAĞLIĞI MERKEZİ OVACIK SAĞLIK EVİ EBE ÇANKIRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015148 331860 ÇANKIRI YAPRAKLI TOPLUM SAĞLIĞI MERKEZİ YUKARIÖZ SAĞLIK EVİ EBE ÇANKIRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015155 193966 T.C. SAĞLIK BAKANLIĞI ATKARACALAR İLÇE DEVLET HASTANESİ EBE ÇANKIRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015162 4680 T.C. SAĞLIK BAKANLIĞI ÇANKIRI DEVLET HASTANESİ EBE ÇANKIRI TAŞRA 8 4603",
+            "positions": 8
+          },
+          {
+            "page": 14,
+            "line": "305015169 4652 T.C. SAĞLIK BAKANLIĞI ÇERKEŞ DEVLET HASTANESİ EBE ÇANKIRI TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 14,
+            "line": "305015176 4621 T.C. SAĞLIK BAKANLIĞI ILGAZ DEVLET HASTANESİ EBE ÇANKIRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015183 193967 T.C. SAĞLIK BAKANLIĞI KIZILIRMAK İLÇE DEVLET HASTANESİ EBE ÇANKIRI TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 14,
+            "line": "305015190 305268 T.C. SAĞLIK BAKANLIĞI KURŞUNLU DEVLET HASTANESİ EBE ÇANKIRI TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015197 196343 T.C. SAĞLIK BAKANLIĞI ORTA İLÇE DEVLET HASTANESİ EBE ÇANKIRI TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 14,
+            "line": "305015302 772450 ÇORUM BAYAT TOPLUM SAĞLIĞI MERKEZİ ÇUKURÖZ SAĞLIK EVİ EBE ÇORUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015309 888556 ÇORUM BAYAT TOPLUM SAĞLIĞI MERKEZİ YONCALI SAĞLIK EVİ EBE ÇORUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015316 152801 ÇORUM OSMANCIK İLÇE SAĞLIK MÜDÜRLÜĞÜ GÖKDERE SAĞLIK EVİ EBE ÇORUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015323 194207 ÇORUM OSMANCIK İLÇE SAĞLIK MÜDÜRLÜĞÜ YAYLABAŞI SAĞLIK EVİ EBE ÇORUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015330 4598 T.C. SAĞLIK BAKANLIĞI BAYAT DEVLET HASTANESİ EBE ÇORUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015337 194171 T.C. SAĞLIK BAKANLIĞI DODURGA İLÇE DEVLET HASTANESİ EBE ÇORUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015344 4571 T.C. SAĞLIK BAKANLIĞI KARGI AHMET HAMDİ AKPINAR İLÇE DEVLET HASTANESİ EBE ÇORUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015351 194169 T.C. SAĞLIK BAKANLIĞI OĞUZLAR İLÇE DEVLET HASTANESİ EBE ÇORUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015358 194170 T.C. SAĞLIK BAKANLIĞI ORTAKÖY İLÇE DEVLET HASTANESİ EBE ÇORUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 14,
+            "line": "305015365 4553 T.C. SAĞLIK BAKANLIĞI SUNGURLU DEVLET HASTANESİ EBE ÇORUM TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 14,
+            "line": "305015372 194172 T.C. SAĞLIK BAKANLIĞI UĞURLUDAĞ ŞEHİT SAMİ SAYGI İLÇE DEVLET HASTANESİ EBE ÇORUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 15,
+            "line": "305015505 94008 DENİZLİ BAKLAN TOPLUM SAĞLIĞI MERKEZİ KAVAKLAR ŞEHİT ONBAŞI RAMAZAN ALTUNBAŞ SAĞLIK EVİ EBE DENİZLİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 15,
+            "line": "305015512 223292 DENİZLİ ÇAL TOPLUM SAĞLIĞI MERKEZİ HANÇALAR SAĞLIK EVİ EBE DENİZLİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 15,
+            "line": "305015519 164918 DENİZLİ ÇARDAK TOPLUM SAĞLIĞI MERKEZİ SÖĞÜT SAĞLIK EVİ EBE DENİZLİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 15,
+            "line": "305015526 153761 DENİZLİ SERİNHİSAR TOPLUM SAĞLIĞI MERKEZİ KOCAPINAR SAĞLIK EVİ EBE DENİZLİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 15,
+            "line": "305015533 166544 DENİZLİ TAVAS İLÇE SAĞLIK MÜDÜRLÜĞÜ BALKICA SAĞLIK EVİ EBE DENİZLİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 15,
+            "line": "305015645 4410 T.C. SAĞLIK BAKANLIĞI BİSMİL DEVLET HASTANESİ EBE DİYARBAKIR TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 15,
+            "line": "305015652 182424 T.C. SAĞLIK BAKANLIĞI ÇERMİK DEVLET HASTANESİ EBE DİYARBAKIR TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 15,
+            "line": "305015659 4331 T.C. SAĞLIK BAKANLIĞI SİLVAN DR.YUSUF AZİZOĞLU DEVLET HASTANESİ EBE DİYARBAKIR TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 15,
+            "line": "305015764 187775 DÜZCE CUMAYERİ TOPLUM SAĞLIĞI MERKEZİ EBE DÜZCE TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 16,
+            "line": "305015771 182855 T.C. SAĞLIK BAKANLIĞI DÜZCE ATATÜRK DEVLET HASTANESİ EBE DÜZCE TAŞRA 4 4603",
+            "positions": 4
+          },
+          {
+            "page": 16,
+            "line": "305015778 801897 T.C. SAĞLIK BAKANLIĞI GÖLYAKA İLÇE DEVLET HASTANESİ EBE DÜZCE TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 16,
+            "line": "305015883 732220 EDİRNE UZUNKÖPRÜ İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE EDİRNE TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 16,
+            "line": "305015890 4287 T.C. SAĞLIK BAKANLIĞI İPSALA DEVLET HASTANESİ EBE EDİRNE TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 16,
+            "line": "305015897 4293 T.C. SAĞLIK BAKANLIĞI KEŞAN DEVLET HASTANESİ EBE EDİRNE TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 16,
+            "line": "305015904 4269 T.C. SAĞLIK BAKANLIĞI UZUNKÖPRÜ DEVLET HASTANESİ EBE EDİRNE TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 16,
+            "line": "305016016 11407 T.C. SAĞLIK BAKANLIĞI ARICAK İLÇE DEVLET HASTANESİ EBE ELAZIĞ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 16,
+            "line": "305016023 6780 T.C. SAĞLIK BAKANLIĞI KARAKOÇAN DEVLET HASTANESİ EBE ELAZIĞ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 16,
+            "line": "305016030 8488 T.C. SAĞLIK BAKANLIĞI KOVANCILAR DEVLET HASTANESİ EBE ELAZIĞ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 17,
+            "line": "305016149 97702 ERZİNCAN ÇAYIRLI TOPLUM SAĞLIĞI MERKEZİ EBE ERZİNCAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 17,
+            "line": "305016156 97704 ERZİNCAN İLİÇ TOPLUM SAĞLIĞI MERKEZİ EBE ERZİNCAN TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 17,
+            "line": "305016163 97703 ERZİNCAN KEMAH TOPLUM SAĞLIĞI MERKEZİ EBE ERZİNCAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 17,
+            "line": "305016170 385921 ERZİNCAN REFAHİYE TOPLUM SAĞLIĞI MERKEZİ EBE ERZİNCAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 17,
+            "line": "305016177 385922 ERZİNCAN TERCAN TOPLUM SAĞLIĞI MERKEZİ EBE ERZİNCAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 17,
+            "line": "305016184 196210 T.C. SAĞLIK BAKANLIĞI KEMALİYE İLÇE DEVLET HASTANESİ EBE ERZİNCAN TAŞRA 4 4603",
+            "positions": 4
+          },
+          {
+            "page": 17,
+            "line": "305016191 196211 T.C. SAĞLIK BAKANLIĞI OTLUKBELİ İLÇE DEVLET HASTANESİ EBE ERZİNCAN TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 17,
+            "line": "305016198 196342 T.C. SAĞLIK BAKANLIĞI REFAHİYE DR. FAHRETTİN UĞUR İLÇE DEVLET HASTANESİ EBE ERZİNCAN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 17,
+            "line": "305016205 4172 T.C. SAĞLIK BAKANLIĞI TERCAN İLÇE DEVLET HASTANESİ EBE ERZİNCAN TAŞRA 4 4603",
+            "positions": 4
+          },
+          {
+            "page": 17,
+            "line": "305016415 329077 ERZURUM AŞKALE TOPLUM SAĞLIĞI MERKEZİ EBE ERZURUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 17,
+            "line": "305016422 329080 ERZURUM HINIS TOPLUM SAĞLIĞI MERKEZİ EBE ERZURUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 17,
+            "line": "305016429 329083 ERZURUM KARAÇOBAN TOPLUM SAĞLIĞI MERKEZİ EBE ERZURUM TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 17,
+            "line": "305016436 329084 ERZURUM KARAYAZI TOPLUM SAĞLIĞI MERKEZİ EBE ERZURUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 17,
+            "line": "305016443 97709 ERZURUM KÖPRÜKÖY TOPLUM SAĞLIĞI MERKEZİ EBE ERZURUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 17,
+            "line": "305016450 97707 ERZURUM NARMAN TOPLUM SAĞLIĞI MERKEZİ EBE ERZURUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 17,
+            "line": "305016457 97711 ERZURUM OLUR TOPLUM SAĞLIĞI MERKEZİ EBE ERZURUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 17,
+            "line": "305016464 329089 ERZURUM PASİNLER TOPLUM SAĞLIĞI MERKEZİ EBE ERZURUM TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 17,
+            "line": "305016471 289933 T.C. SAĞLIK BAKANLIĞI AŞKALE İLÇE DEVLET HASTANESİ EBE ERZURUM TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 17,
+            "line": "305016478 4134 T.C. SAĞLIK BAKANLIĞI HINIS ŞEHİT YAVUZ YÜREKSEVEN DEVLET HASTANESİ EBE ERZURUM TAŞRA 7 4603",
+            "positions": 7
+          },
+          {
+            "page": 17,
+            "line": "305016485 6490 T.C. SAĞLIK BAKANLIĞI HORASAN DEVLET HASTANESİ EBE ERZURUM TAŞRA 8 4603",
+            "positions": 8
+          },
+          {
+            "page": 17,
+            "line": "305016492 188214 T.C. SAĞLIK BAKANLIĞI KARAÇOBAN İLÇE DEVLET HASTANESİ EBE ERZURUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 17,
+            "line": "305016499 201251 T.C. SAĞLIK BAKANLIĞI KÖPRÜKÖY İLÇE DEVLET HASTANESİ EBE ERZURUM TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 17,
+            "line": "305016506 362259 T.C. SAĞLIK BAKANLIĞI NARMAN İLÇE DEVLET HASTANESİ EBE ERZURUM TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 17,
+            "line": "305016513 362257 T.C. SAĞLIK BAKANLIĞI OLUR İLÇE DEVLET HASTANESİ EBE ERZURUM TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 17,
+            "line": "305016520 4061 T.C. SAĞLIK BAKANLIĞI PASİNLER İBRAHİM HAKKI DEVLET HASTANESİ EBE ERZURUM TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 18,
+            "line": "305016527 300700 T.C. SAĞLIK BAKANLIĞI PAZARYOLU HASAN BASRİ DEMİRBAĞ İLÇE DEVLET HASTANESİ EBE ERZURUM TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 18,
+            "line": "305016534 362258 T.C. SAĞLIK BAKANLIĞI ŞENKAYA İLÇE DEVLET HASTANESİ EBE ERZURUM TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 18,
+            "line": "305016541 362188 T.C. SAĞLIK BAKANLIĞI TEKMAN ŞEHİT PİYADE ÇAVUŞ MUHAMMET BİNİCİ DEVLET HASTANESİ EBE ERZURUM TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 18,
+            "line": "305016548 362260 T.C. SAĞLIK BAKANLIĞI UZUNDERE ŞEHİT İHSAN ERDOĞAN İLÇE DEVLET HASTANESİ EBE ERZURUM TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 18,
+            "line": "305016779 97716 ESKİŞEHİR GÜNYÜZÜ TOPLUM SAĞLIĞI MERKEZİ EBE ESKİŞEHİR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 18,
+            "line": "305016786 188209 T.C. SAĞLIK BAKANLIĞI ALPU İLÇE DEVLET HASTANESİ EBE ESKİŞEHİR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 18,
+            "line": "305016793 4027 T.C. SAĞLIK BAKANLIĞI ÇİFTELER DEVLET HASTANESİ EBE ESKİŞEHİR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 18,
+            "line": "305016800 413668 T.C. SAĞLIK BAKANLIĞI GÜNYÜZÜ ŞEHİT MELİH ÖZCAN İLÇE DEVLET HASTANESİ EBE ESKİŞEHİR TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 18,
+            "line": "305016807 4010 T.C. SAĞLIK BAKANLIĞI SİVRİHİSAR DEVLET HASTANESİ EBE ESKİŞEHİR TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 19,
+            "line": "305016989 863266 T.C. SAĞLIK BAKANLIĞI GAZİANTEP CENGİZ GÖKÇEK KADIN DOĞUM VE ÇOCUK HASTALIKLARI HASTANESİ EBE GAZİANTEP TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 19,
+            "line": "305016996 99244 T.C. SAĞLIK BAKANLIĞI GAZİANTEP ŞEHİR HASTANESİ EBE GAZİANTEP TAŞRA 70 4603",
+            "positions": 70
+          },
+          {
+            "page": 19,
+            "line": "305017003 3911 T.C. SAĞLIK BAKANLIĞI NİZİP DEVLET HASTANESİ EBE GAZİANTEP TAŞRA 10 4603",
+            "positions": 10
+          },
+          {
+            "page": 19,
+            "line": "305017164 884290 GİRESUN ESPİYE İLÇE SAĞLIK MÜDÜRLÜĞÜ SOĞUKPINAR SAĞLIK EVİ EBE GİRESUN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 19,
+            "line": "305017171 411631 GİRESUN ŞEBİNKARAHİSAR TOPLUM SAĞLIĞI MERKEZİ 125.YIL SAĞLIK EVİ EBE GİRESUN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 19,
+            "line": "305017178 739505 T.C. SAĞLIK BAKANLIĞI ÇAMOLUK İLÇE DEVLET HASTANESİ EBE GİRESUN TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017290 3811 T.C. SAĞLIK BAKANLIĞI GÜMÜŞHANE DEVLET HASTANESİ EBE GÜMÜŞHANE TAŞRA 9 4603",
+            "positions": 9
+          },
+          {
+            "page": 20,
+            "line": "305017297 6762 T.C. SAĞLIK BAKANLIĞI KELKİT DEVLET HASTANESİ EBE GÜMÜŞHANE TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 20,
+            "line": "305017304 6475 T.C. SAĞLIK BAKANLIĞI ŞİRAN DEVLET HASTANESİ EBE GÜMÜŞHANE TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 20,
+            "line": "305017381 709664 HAKKARİ ÇUKURCA TOPLUM SAĞLIĞI MERKEZİ ÇIĞLI SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017388 175776 HAKKARİ ÇUKURCA TOPLUM SAĞLIĞI MERKEZİ KÖPRÜLÜ SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017395 377967 HAKKARİ ÇUKURCA TOPLUM SAĞLIĞI MERKEZİ ÜZÜMLÜ SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017402 867000 HAKKARİ DERECİK TOPLUM SAĞLIĞI MERKEZİ GELİŞEN SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017409 448938 HAKKARİ MERKEZ TOPLUM SAĞLIĞI MERKEZİ EBE HAKKARİ TAŞRA 4 4603",
+            "positions": 4
+          },
+          {
+            "page": 20,
+            "line": "305017416 741123 HAKKARİ MERKEZ TOPLUM SAĞLIĞI MERKEZİ AKÇALI SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017423 183341 HAKKARİ MERKEZ TOPLUM SAĞLIĞI MERKEZİ ARMUTDÜZÜ SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017430 191057 HAKKARİ MERKEZ TOPLUM SAĞLIĞI MERKEZİ KIRIKDAĞ SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017437 866999 HAKKARİ MERKEZ TOPLUM SAĞLIĞI MERKEZİ ÖRDEKLİ SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017444 709663 HAKKARİ MERKEZ TOPLUM SAĞLIĞI MERKEZİ TAŞBAŞI SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017451 183340 HAKKARİ MERKEZ TOPLUM SAĞLIĞI MERKEZİ ÜZÜMCÜ SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017458 181474 HAKKARİ ŞEMDİNLİ İLÇE SAĞLIK MÜDÜRLÜĞÜ ÇATALCA SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017465 175774 HAKKARİ ŞEMDİNLİ İLÇE SAĞLIK MÜDÜRLÜĞÜ GÜNYAZI SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017472 175775 HAKKARİ ŞEMDİNLİ İLÇE SAĞLIK MÜDÜRLÜĞÜ KAYALAR SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017479 175773 HAKKARİ ŞEMDİNLİ İLÇE SAĞLIK MÜDÜRLÜĞÜ KONUR SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017486 176201 HAKKARİ ŞEMDİNLİ İLÇE SAĞLIK MÜDÜRLÜĞÜ YAYLAPINAR SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017493 183345 HAKKARİ YÜKSEKOVA İLÇE SAĞLIK MÜDÜRLÜĞÜ AKÇALI (BEŞATLI) SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017500 183346 HAKKARİ YÜKSEKOVA İLÇE SAĞLIK MÜDÜRLÜĞÜ BAĞDAŞ SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017507 894507 HAKKARİ YÜKSEKOVA İLÇE SAĞLIK MÜDÜRLÜĞÜ DOĞANLI SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017514 183347 HAKKARİ YÜKSEKOVA İLÇE SAĞLIK MÜDÜRLÜĞÜ ESENDERE SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017521 181393 HAKKARİ YÜKSEKOVA İLÇE SAĞLIK MÜDÜRLÜĞÜ GÜRKAVAK (GÜRDERE) SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017528 301668 HAKKARİ YÜKSEKOVA İLÇE SAĞLIK MÜDÜRLÜĞÜ KISIKLI SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017535 183342 HAKKARİ YÜKSEKOVA İLÇE SAĞLIK MÜDÜRLÜĞÜ ORTAÇ SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017542 181395 HAKKARİ YÜKSEKOVA İLÇE SAĞLIK MÜDÜRLÜĞÜ UZUNSIRT (ÖRENKÖY) SAĞLIK EVİ EBE HAKKARİ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 20,
+            "line": "305017549 808138 T.C. SAĞLIK BAKANLIĞI ÇUKURCA DEVLET HASTANESİ EBE HAKKARİ TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 20,
+            "line": "305017556 58258 T.C. SAĞLIK BAKANLIĞI DERECİK DEVLET HASTANESİ EBE HAKKARİ TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 20,
+            "line": "305017563 3798 T.C. SAĞLIK BAKANLIĞI HAKKARİ DEVLET HASTANESİ EBE HAKKARİ TAŞRA 13 4603",
+            "positions": 13
+          },
+          {
+            "page": 20,
+            "line": "305017570 3771 T.C. SAĞLIK BAKANLIĞI ŞEMDİNLİ DEVLET HASTANESİ EBE HAKKARİ TAŞRA 10 4603",
+            "positions": 10
+          },
+          {
+            "page": 21,
+            "line": "305017682 732255 HATAY HASSA İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE HATAY TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 21,
+            "line": "305017689 183385 T.C. SAĞLIK BAKANLIĞI ALTINÖZÜ DEVLET HASTANESİ EBE HATAY TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 21,
+            "line": "305017696 105984 T.C. SAĞLIK BAKANLIĞI DEFNE DEVLET HASTANESİ EBE HATAY TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 21,
+            "line": "305017703 3733 T.C. SAĞLIK BAKANLIĞI DÖRTYOL DEVLET HASTANESİ EBE HATAY TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 21,
+            "line": "305017710 14578 T.C. SAĞLIK BAKANLIĞI HASSA DEVLET HASTANESİ EBE HATAY TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 21,
+            "line": "305017717 878716 T.C. SAĞLIK BAKANLIĞI HATAY EĞİTİM VE ARAŞTIRMA HASTANESİ EBE HATAY TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 21,
+            "line": "305017724 3690 T.C. SAĞLIK BAKANLIĞI KIRIKHAN DEVLET HASTANESİ EBE HATAY TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 21,
+            "line": "305017731 643570 T.C. SAĞLIK BAKANLIĞI KUMLU İLÇE DEVLET HASTANESİ EBE HATAY TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 21,
+            "line": "305017738 3660 T.C. SAĞLIK BAKANLIĞI REYHANLI DEVLET HASTANESİ EBE HATAY TAŞRA 10 4603",
+            "positions": 10
+          },
+          {
+            "page": 21,
+            "line": "305017745 3664 T.C. SAĞLIK BAKANLIĞI SAMANDAĞ DEVLET HASTANESİ EBE HATAY TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 21,
+            "line": "305017752 846142 T.C. SAĞLIK BAKANLIĞI YAYLADAĞI DEVLET HASTANESİ EBE HATAY TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 21,
+            "line": "305017927 403083 IĞDIR MERKEZ TOPLUM SAĞLIĞI MERKEZİ EBE IĞDIR TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 21,
+            "line": "305017934 80 T.C. SAĞLIK BAKANLIĞI IĞDIR DR. NEVRUZ EREZ DEVLET HASTANESİ EBE IĞDIR TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 21,
+            "line": "305018011 6466 T.C. SAĞLIK BAKANLIĞI SENİRKENT İLÇE DEVLET HASTANESİ EBE ISPARTA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 21,
+            "line": "305018018 188216 T.C. SAĞLIK BAKANLIĞI SÜTÇÜLER İLÇE DEVLET HASTANESİ EBE ISPARTA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 21,
+            "line": "305018025 3610 T.C. SAĞLIK BAKANLIĞI ŞARKİKARAAĞAÇ DR. SADETTİN BİLGİÇ DEVLET HASTANESİ EBE ISPARTA TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 21,
+            "line": "305018032 6465 T.C. SAĞLIK BAKANLIĞI ULUBORLU İLÇE DEVLET HASTANESİ EBE ISPARTA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 22,
+            "line": "305018039 3580 T.C. SAĞLIK BAKANLIĞI YALVAÇ DEVLET HASTANESİ EBE ISPARTA TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 23,
+            "line": "305018515 183567 T.C. SAĞLIK BAKANLIĞI BAĞCILAR EĞİTİM VE ARAŞTIRMA HASTANESİ EBE İSTANBUL TAŞRA 73 4603",
+            "positions": 73
+          },
+          {
+            "page": 23,
+            "line": "305018522 27911 T.C. SAĞLIK BAKANLIĞI BAŞAKŞEHİR ÇAM VE SAKURA ŞEHİR HASTANESİ EBE İSTANBUL TAŞRA 66 4603",
+            "positions": 66
+          },
+          {
+            "page": 23,
+            "line": "305018529 177301 T.C. SAĞLIK BAKANLIĞI BEYKOZ DEVLET HASTANESİ EBE İSTANBUL TAŞRA 11 4603",
+            "positions": 11
+          },
+          {
+            "page": 23,
+            "line": "305018536 642968 T.C. SAĞLIK BAKANLIĞI BÜYÜKÇEKMECE MİMAR SİNAN DEVLET HASTANESİ EBE İSTANBUL TAŞRA 8 4603",
+            "positions": 8
+          },
+          {
+            "page": 23,
+            "line": "305018543 3286 T.C. SAĞLIK BAKANLIĞI ÇATALCA İLYAS ÇOKAY DEVLET HASTANESİ EBE İSTANBUL TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 23,
+            "line": "305018550 748240 T.C. SAĞLIK BAKANLIĞI ESENLER KADIN DOĞUM VE ÇOCUK HASTALIKLARI HASTANESİ EBE İSTANBUL TAŞRA 26 4603",
+            "positions": 26
+          },
+          {
+            "page": 23,
+            "line": "305018557 223531 T.C. SAĞLIK BAKANLIĞI ESENYURT NECMİ KADIOĞLU DEVLET HASTANESİ EBE İSTANBUL TAŞRA 14 4603",
+            "positions": 14
+          },
+          {
+            "page": 23,
+            "line": "305018564 3407 T.C. SAĞLIK BAKANLIĞI GAZİOSMANPAŞA EĞİTİM VE ARAŞTIRMA HASTANESİ EBE İSTANBUL TAŞRA 29 4603",
+            "positions": 29
+          },
+          {
+            "page": 23,
+            "line": "305018571 177296 T.C. SAĞLIK BAKANLIĞI GÖZTEPE PROF. DR. SÜLEYMAN YALÇIN ŞEHİR HASTANESİ EBE İSTANBUL TAŞRA 21 4603",
+            "positions": 21
+          },
+          {
+            "page": 23,
+            "line": "305018578 177297 T.C. SAĞLIK BAKANLIĞI İSTANBUL EĞİTİM VE ARAŞTIRMA HASTANESİ EBE İSTANBUL TAŞRA 9 4603",
+            "positions": 9
+          },
+          {
+            "page": 23,
+            "line": "305018585 3384 T.C. SAĞLIK BAKANLIĞI İSTANBUL HASEKİ EĞİTİM VE ARAŞTIRMA HASTANESİ EBE İSTANBUL TAŞRA 20 4603",
+            "positions": 20
+          },
+          {
+            "page": 23,
+            "line": "305018592 3305 T.C. SAĞLIK BAKANLIĞI İSTANBUL HAYDARPAŞA NUMUNE EĞİTİM VE ARAŞTIRMA HASTANESİ EBE İSTANBUL TAŞRA 9 4603",
+            "positions": 9
+          },
+          {
+            "page": 23,
+            "line": "305018599 426876 T.C. SAĞLIK BAKANLIĞI İSTANBUL KANUNİ SULTAN SÜLEYMAN EĞİTİM VE ARAŞTIRMA HASTANESİ EBE İSTANBUL TAŞRA 14 4603",
+            "positions": 14
+          },
+          {
+            "page": 23,
+            "line": "305018606 177300 T.C. SAĞLIK BAKANLIĞI İSTANBUL PROF. DR. CEMİL TAŞCIOĞLU ŞEHİR HASTANESİ EBE İSTANBUL TAŞRA 11 4603",
+            "positions": 11
+          },
+          {
+            "page": 23,
+            "line": "305018613 3304 T.C. SAĞLIK BAKANLIĞI İSTANBUL ZEYNEP KAMİL KADIN VE ÇOCUK HASTALIKLARI EAH EBE İSTANBUL TAŞRA 14 4603",
+            "positions": 14
+          },
+          {
+            "page": 23,
+            "line": "305018620 3374 T.C. SAĞLIK BAKANLIĞI KARTAL DR. LÜTFİ KIRDAR ŞEHİR HASTANESİ EBE İSTANBUL TAŞRA 24 4603",
+            "positions": 24
+          },
+          {
+            "page": 23,
+            "line": "305018627 395236 T.C. SAĞLIK BAKANLIĞI MARMARA ÜNİVERSİTESİ PENDİK EĞİTİM VE ARAŞTIRMA HASTANESİ EBE İSTANBUL TAŞRA 12 4603",
+            "positions": 12
+          },
+          {
+            "page": 23,
+            "line": "305018634 631921 T.C. SAĞLIK BAKANLIĞI SANCAKTEPE ŞEHİT PROF. DR. İLHAN VARANK EĞİTİM VE ARAŞTIRMA HASTANESİ EBE İSTANBUL TAŞRA 15 4603",
+            "positions": 15
+          },
+          {
+            "page": 23,
+            "line": "305018641 3294 T.C. SAĞLIK BAKANLIĞI SİLİVRİ DEVLET HASTANESİ EBE İSTANBUL TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 23,
+            "line": "305018648 3324 T.C. SAĞLIK BAKANLIĞI ŞİŞLİ HAMİDİYE ETFAL EĞİTİM VE ARAŞTIRMA HASTANESİ EBE İSTANBUL TAŞRA 14 4603",
+            "positions": 14
+          },
+          {
+            "page": 23,
+            "line": "305018655 14555 T.C. SAĞLIK BAKANLIĞI ÜMRANİYE EĞİTİM VE ARAŞTIRMA HASTANESİ EBE İSTANBUL TAŞRA 15 4603",
+            "positions": 15
+          },
+          {
+            "page": 26,
+            "line": "305019761 177349 T.C. SAĞLIK BAKANLIĞI BUCA SEYFİ DEMİRSOY EĞİTİM VE ARAŞTIRMA HASTANESİ EBE İZMİR TAŞRA 10 4603",
+            "positions": 10
+          },
+          {
+            "page": 26,
+            "line": "305019768 7524 T.C. SAĞLIK BAKANLIĞI ÇEŞME ALPER ÇİZGENAKAT DEVLET HASTANESİ EBE İZMİR TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 26,
+            "line": "305019775 859965 T.C. SAĞLIK BAKANLIĞI ÇİĞLİ EĞİTİM VE ARAŞTIRMA HASTANESİ EBE İZMİR TAŞRA 7 4603",
+            "positions": 7
+          },
+          {
+            "page": 26,
+            "line": "305019782 108497 T.C. SAĞLIK BAKANLIĞI İZMİR ŞEHİR HASTANESİ EBE İZMİR TAŞRA 77 4603",
+            "positions": 77
+          },
+          {
+            "page": 26,
+            "line": "305019789 96902 T.C. SAĞLIK BAKANLIĞI MENDERES DEVLET HASTANESİ EBE İZMİR TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 26,
+            "line": "305019796 2977 T.C. SAĞLIK BAKANLIĞI TİRE DEVLET HASTANESİ EBE İZMİR TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 26,
+            "line": "305019803 2947 T.C. SAĞLIK BAKANLIĞI TORBALI DEVLET HASTANESİ EBE İZMİR TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 26,
+            "line": "305019810 2961 T.C. SAĞLIK BAKANLIĞI URLA DEVLET HASTANESİ EBE İZMİR TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 27,
+            "line": "305020195 168876 KAHRAMANMARAŞ AFŞİN İLÇE SAĞLIK MÜDÜRLÜĞÜ TÜRKSEVİN SAĞLIK EVİ EBE KAHRAMANMARAŞ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 27,
+            "line": "305020202 173260 KAHRAMANMARAŞ DULKADİROĞLU İLÇE SAĞLIK MÜDÜRLÜĞÜ BUDAKLI SAĞLIK EVİ EBE KAHRAMANMARAŞ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 27,
+            "line": "305020209 166469 KAHRAMANMARAŞ EKİNÖZÜ TOPLUM SAĞLIĞI MERKEZİ ALİŞAR SAĞLIK EVİ EBE KAHRAMANMARAŞ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 27,
+            "line": "305020216 860341 KAHRAMANMARAŞ GÖKSUN İLÇE SAĞLIK MÜDÜRLÜĞÜ KAZANDERE SAĞLIK EVİ EBE KAHRAMANMARAŞ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 27,
+            "line": "305020223 169975 KAHRAMANMARAŞ GÖKSUN İLÇE SAĞLIK MÜDÜRLÜĞÜ KÜÇÜKKIZILCIK SAĞLIK EVİ EBE KAHRAMANMARAŞ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 27,
+            "line": "305020230 779145 KAHRAMANMARAŞ ONİKİŞUBAT İLÇE SAĞLIK MÜDÜRLÜĞÜ ÇUKURHİSAR SAĞLIK EVİ EBE KAHRAMANMARAŞ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 27,
+            "line": "305020237 169956 KAHRAMANMARAŞ ONİKİŞUBAT İLÇE SAĞLIK MÜDÜRLÜĞÜ SARIGÜZEL SAĞLIK EVİ EBE KAHRAMANMARAŞ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 27,
+            "line": "305020244 157806 KAHRAMANMARAŞ PAZARCIK İLÇE SAĞLIK MÜDÜRLÜĞÜ AŞAĞI MÜLK SAĞLIK EVİ EBE KAHRAMANMARAŞ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 27,
+            "line": "305020251 157528 KAHRAMANMARAŞ PAZARCIK İLÇE SAĞLIK MÜDÜRLÜĞÜ SAKARKAYA SAĞLIK EVİ EBE KAHRAMANMARAŞ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 27,
+            "line": "305020258 402291 KAHRAMANMARAŞ TÜRKOĞLU İLÇE SAĞLIK MÜDÜRLÜĞÜ DOLUCA SAĞLIK EVİ EBE KAHRAMANMARAŞ TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 28,
+            "line": "305020412 401 T.C. SAĞLIK BAKANLIĞI KARABÜK EĞİTİM VE ARAŞTIRMA HASTANESİ EBE KARABÜK TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 28,
+            "line": "305020461 651491 T.C. SAĞLIK BAKANLIĞI SARIVELİLER İLÇE DEVLET HASTANESİ EBE KARAMAN TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 28,
+            "line": "305020559 97736 KARS AKYAKA TOPLUM SAĞLIĞI MERKEZİ EBE KARS TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 28,
+            "line": "305020566 732340 KARS KAĞIZMAN İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE KARS TAŞRA 3 4603",
+            "positions": 3
+          },
+          {
+            "page": 28,
+            "line": "305020573 732341 KARS SARIKAMIŞ İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE KARS TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 28,
+            "line": "305020580 835905 T.C. SAĞLIK BAKANLIĞI AKYAKA İLÇE DEVLET HASTANESİ EBE KARS TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 28,
+            "line": "305020587 2906 T.C. SAĞLIK BAKANLIĞI HARAKANİ DEVLET HASTANESİ EBE KARS TAŞRA 5 4603",
+            "positions": 5
+          },
+          {
+            "page": 28,
+            "line": "305020594 2889 T.C. SAĞLIK BAKANLIĞI KAĞIZMAN DEVLET HASTANESİ EBE KARS TAŞRA 6 4603",
+            "positions": 6
+          },
+          {
+            "page": 28,
+            "line": "305020601 2895 T.C. SAĞLIK BAKANLIĞI SARIKAMIŞ DEVLET HASTANESİ EBE KARS TAŞRA 6 4603",
+            "positions": 6
+          },
+          {
+            "page": 29,
+            "line": "305020706 97744 KASTAMONU ABANA TOPLUM SAĞLIĞI MERKEZİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020713 328787 KASTAMONU ARAÇ TOPLUM SAĞLIĞI MERKEZİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020720 328788 KASTAMONU AZDAVAY TOPLUM SAĞLIĞI MERKEZİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020727 328789 KASTAMONU BOZKURT TOPLUM SAĞLIĞI MERKEZİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020734 97737 KASTAMONU ÇATALZEYTİN TOPLUM SAĞLIĞI MERKEZİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020741 328793 KASTAMONU DEVREKANİ TOPLUM SAĞLIĞI MERKEZİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020748 97741 KASTAMONU DOĞANYURT TOPLUM SAĞLIĞI MERKEZİ EBE KASTAMONU TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 29,
+            "line": "305020755 97743 KASTAMONU HANÖNÜ TOPLUM SAĞLIĞI MERKEZİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020762 97740 KASTAMONU İHSANGAZİ TOPLUM SAĞLIĞI MERKEZİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020769 328797 KASTAMONU İNEBOLU TOPLUM SAĞLIĞI MERKEZİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020776 97739 KASTAMONU KÜRE TOPLUM SAĞLIĞI MERKEZİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020783 97738 KASTAMONU PINARBAŞI TOPLUM SAĞLIĞI MERKEZİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020790 328804 KASTAMONU SEYDİLER TOPLUM SAĞLIĞI MERKEZİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020797 97742 KASTAMONU ŞENPAZAR TOPLUM SAĞLIĞI MERKEZİ EBE KASTAMONU TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 29,
+            "line": "305020804 732342 KASTAMONU TAŞKÖPRÜ İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020811 732343 KASTAMONU TOSYA İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE KASTAMONU TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 29,
+            "line": "305020818 196571 T.C. SAĞLIK BAKANLIĞI ABANA İLÇE DEVLET HASTANESİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020825 196572 T.C. SAĞLIK BAKANLIĞI AZDAVAY İLÇE DEVLET HASTANESİ EBE KASTAMONU TAŞRA 2 4603",
+            "positions": 2
+          },
+          {
+            "page": 29,
+            "line": "305020832 2854 T.C. SAĞLIK BAKANLIĞI BOZKURT İLÇE DEVLET HASTANESİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020839 196573 T.C. SAĞLIK BAKANLIĞI ÇATALZEYTİN İLÇE DEVLET HASTANESİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020846 2829 T.C. SAĞLIK BAKANLIĞI DEVREKANİ İLÇE DEVLET HASTANESİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020853 81634 T.C. SAĞLIK BAKANLIĞI DOĞANYURT İLÇE DEVLET HASTANESİ EBE KASTAMONU TAŞRA 1 4603",
+            "positions": 1
+          },
+          {
+            "page": 29,
+            "line": "305020860 78047 T.C. SAĞLIK BAKANLIĞI HANÖNÜ İLÇE DEVLET HASTANESİ EBE KASTAMONU TAŞRA 2 4603",
+            "positions": 2
+          }
+        ],
+        "pdf_titles_page1": []
       },
       "evidence": [
+        {
+          "url": "https://dokuman.osym.gov.tr/pdfdokuman/2024/KPSS/TERCIH5/tablo3_ssd21022024.pdf",
+          "doc_title": "TABLO-3. 657 SAYILI DMK'NIN 4/B MADDESİ VE 663 SAYILI KHK'NIN 45/A MADDESİ UYARINCA ATAMA YAPILACAK SÖZLEŞMELİ PERSONEL POZİSYONLARI (LİSANS MEZUNLARI İÇİN)",
+          "doc_date": "2024-02-21",
+          "locator": "TABLO-3. 657 SAYILI DMK'NIN 4/B MADDESİ VE 663 SAYILI KHK'NIN 45/A MADDESİ UYARINCA ATAMA YAPILACAK SÖZLEŞMELİ PERSONEL POZİSYONLARI (LİSANS MEZUNLARI İÇİN) s. 1",
+          "quote": "305010143 180946 ADANA KOZAN İLÇE SAĞLIK MÜDÜRLÜĞÜ HORZUM (ÇAMDERE) SAĞLIK EVİ EBE ADANA TAŞRA 1 4603",
+          "doc_type": "pdf",
+          "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://dokuman.osym.gov.tr/pdfdokuman/2024/KPSS/TERCIH5/tkilavuz_ssd21022024.pdf",
+          "doc_title": "Genel Bilgiler",
+          "doc_date": "2024-02-21",
+          "locator": "PDF s. 1",
+          "quote": "KAMU PERSONEL SEÇME SINAVI KPSS-2024/5 TERCİH KILAVUZU SAĞLIK BAKANLIĞI ADAYLARIN DİKKATİNE: Adayların tercih işlemini tamamlamadan önce, tercih etmek istediği tüm sözleşmeli personel pozisyonlarının koşullarını dikkatle incelemeleri, koşullarını taşımadıkları sözleşmeli personel pozisyonlarından te",
+          "doc_type": "pdf",
+          "publisher": "ÖSYM"
+        },
         {
           "url": "https://www.osym.gov.tr/kpss20245-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
           "doc_title": "KPSS-2024/5: Sağlık Bakanlığının Sözleşmeli Sağlık Personeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
@@ -5620,19 +7640,19 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "0b0449457eefd544",
+      "content_hash": "c6f17bec20faf6e5",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
-      "last_changed_at": "2026-11-30T00:18:23Z",
-      "change": "İlk kez tespit edildi.",
+      "last_checked_at": "2026-12-20T22:04:06Z",
+      "last_changed_at": "2026-12-20T22:04:06Z",
+      "change": "Önceki Sağlık Bakanlığı alımı KPSS-2023/5: 1530 EBE; bu dönem 2000 (+470).",
       "priority": "P2",
       "decision": "archive",
       "reason": "suresi_gecmis_yerlestirme_sureci",
-      "midwife_share": "unknown",
-      "midwife_positions": null,
+      "midwife_share": "known",
+      "midwife_positions": 2000,
       "document_type": "tercih_kilavuzu",
       "legal_status": null,
-      "first_appointment_eligible": null,
+      "first_appointment_eligible": true,
       "action_window": {
         "start": "2024-02-21",
         "end": "2024-02-28"
@@ -5644,11 +7664,14 @@
       "target_date": null,
       "verified": true,
       "notify_eligible": false,
-      "summary": "KPSS-2024/5 Sağlık Bakanlığı sözleşmeli pozisyonları; ebe pozisyon sayısı doğrulanamadı; süre 21 Şubat 2024–28 Şubat 2024.",
+      "summary": "KPSS-2024/5 Sağlık Bakanlığı sözleşmeli pozisyonları; lisans tablosunda 2000 EBE (4603) pozisyonu; süre 21 Şubat 2024–28 Şubat 2024.",
       "candidate_effect": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "why": "Süreç tamamlandı; geçmiş kontenjan ve puan karşılaştırması için referanstır.",
       "action": "İşlem gerekmez; arşiv belgesi olarak inceleyebilirsiniz.",
-      "notify_key": null
+      "notify_key": null,
+      "previous_values": {
+        "midwife_positions": null
+      }
     },
     {
       "id": "ev-870ff8140e36",
@@ -5701,9 +7724,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "d7aaa380e7a1412b",
+      "content_hash": "09871958d6843f15",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -5779,9 +7802,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "4735c65487fd4133",
+      "content_hash": "5c5959fff73bf69d",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -5941,9 +7964,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "cc0311106a35c3cb",
+      "content_hash": "3ba5f0fd536cab70",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -6032,9 +8055,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "c9345b78d4fc3759",
+      "content_hash": "a23ec3d40018066b",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:22:00Z",
       "change": "Değişti: event_date: None → 2023-12-20; action_window: None → {'start': '2023-12-20', 'end': '2023-12-27'}",
       "previous_values": {
@@ -6117,9 +8140,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "a0315e543f562f51",
+      "content_hash": "0a95f30367a6d1a7",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -6282,9 +8305,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "c8cb02f1cf2468e0",
+      "content_hash": "5339d7959570a01e",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -6360,9 +8383,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "468244e6278d7f13",
+      "content_hash": "eb5be04424bc0c73",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -6535,9 +8558,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "66ec4b6736410ae8",
+      "content_hash": "a6b03e5bfc2ed6b5",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-12-07T02:16:28Z",
       "change": "Değişti: published_at: 2023-07-06 → 2023-07-05",
       "previous_values": {
@@ -6640,9 +8663,9 @@
       "legacy_ids": [
         "arch-kpss-2023-5"
       ],
-      "content_hash": "2df742b382d709ee",
+      "content_hash": "343f24f2db83fb58",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2022/11: 1470 EBE; bu dönem 1530 (+60).",
       "priority": "P2",
@@ -6802,9 +8825,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "b691fd6e3f198fe5",
+      "content_hash": "d35a48b075f596c9",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -6912,9 +8935,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "7bafaf187a4d4c09",
+      "content_hash": "26667db83d3595c1",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:22:00Z",
       "change": "Değişti: event_date: None → 2023-03-28; action_window: None → {'start': '2023-03-28', 'end': '2023-04-03'}",
       "previous_values": {
@@ -6997,9 +9020,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "a600a8f5ada36238",
+      "content_hash": "1a468e1bb2c85fb4",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -7075,9 +9098,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "64ee75db992442a5",
+      "content_hash": "8949c37488b3b02e",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -7237,9 +9260,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "6b74a33dbc58d174",
+      "content_hash": "4ef7a97072788c63",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -29954,7 +31977,7 @@
       "schema_version": 2,
       "title": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_duyurular",
+      "source_id": "osym_kilavuzlar",
       "source_url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
@@ -30042,7 +32065,7 @@
       "legacy_ids": [],
       "content_hash": "6adc8fb0a031acaf",
       "first_seen_at": "2026-12-17T14:30:37Z",
-      "last_checked_at": "2026-12-20T18:58:04Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-12-18T14:10:38Z",
       "change": "Değişti: priority: P1 → P3; decision: live → reject",
       "previous_values": {
@@ -30566,7 +32589,7 @@
       "schema_version": 2,
       "title": "2026 KPSS Ortaöğretim Sınavı: Branş Bazında Sıralamalar",
       "publisher": "ÖSYM",
-      "source_id": "osym_duyurular",
+      "source_id": "osym_kpss_duyurular",
       "source_url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-brans-bazinda-siralamalar",
       "urls": [
         "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-brans-bazinda-siralamalar"
@@ -30603,7 +32626,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-20T18:58:04Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -30809,7 +32832,7 @@
       "schema_version": 2,
       "title": "2026-KPSS Din Hizmetleri Alan Bilgisi (DHBT) Sınavı Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
       "publisher": "ÖSYM",
-      "source_id": "osym_duyurular",
+      "source_id": "osym_kpss_duyurular",
       "source_url": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
       "urls": [
         "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi"
@@ -30846,7 +32869,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-20T18:58:04Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -30877,7 +32900,7 @@
       "schema_version": 2,
       "title": "2026-KPSS Din Hizmetleri Alan Bilgisi (DHBT) Sınavı Sonuçları Açıklandı",
       "publisher": "ÖSYM",
-      "source_id": "osym_duyurular",
+      "source_id": "osym_kpss_duyurular",
       "source_url": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-sonuclari-aciklandi",
       "urls": [
         "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-sonuclari-aciklandi"
@@ -30914,7 +32937,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-20T18:58:04Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -30945,7 +32968,7 @@
       "schema_version": 2,
       "title": "2026-KPSS Ortaöğretim Sınavı: Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
       "publisher": "ÖSYM",
-      "source_id": "osym_duyurular",
+      "source_id": "osym_kpss_duyurular",
       "source_url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
       "urls": [
         "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi"
@@ -30982,7 +33005,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-20T18:58:04Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -31050,7 +33073,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-20T18:58:04Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -31227,7 +33250,7 @@
       "schema_version": 2,
       "title": "2026 KPSS Ön Lisans Sınavı: Branş Bazında Sıralamalar",
       "publisher": "ÖSYM",
-      "source_id": "osym_duyurular",
+      "source_id": "osym_kpss_duyurular",
       "source_url": "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-brans-bazinda-siralamalar",
       "urls": [
         "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-brans-bazinda-siralamalar"
@@ -31264,7 +33287,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-20T18:58:04Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -31703,7 +33726,7 @@
       "schema_version": 2,
       "title": "2026-KPSS Ön Lisans Sınavı: Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
       "publisher": "ÖSYM",
-      "source_id": "osym_duyurular",
+      "source_id": "osym_kpss",
       "source_url": "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
       "urls": [
         "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi"
@@ -31740,7 +33763,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -31839,7 +33862,7 @@
       "schema_version": 2,
       "title": "2026-KPSS Ön Lisans Sınavı: Sınav Sonuçları Açıklandı",
       "publisher": "ÖSYM",
-      "source_id": "osym_duyurular",
+      "source_id": "osym_kpss",
       "source_url": "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-sinav-sonuclari-aciklandi",
       "urls": [
         "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-sinav-sonuclari-aciklandi"
@@ -31876,7 +33899,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -32776,7 +34799,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -32912,7 +34935,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -32980,7 +35003,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33048,7 +35071,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33200,7 +35223,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33268,7 +35291,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33336,7 +35359,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33822,7 +35845,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -34094,7 +36117,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -34162,7 +36185,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -34513,7 +36536,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -34717,7 +36740,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -34785,7 +36808,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -34853,7 +36876,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -35057,7 +37080,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -35125,7 +37148,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -35193,7 +37216,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -35261,7 +37284,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -35562,7 +37585,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -35630,7 +37653,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -35698,7 +37721,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -36514,7 +38537,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -36650,7 +38673,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -37070,7 +39093,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-12-07T02:16:28Z",
       "change": "Değişti: published_at: 2025-07-07 → 2026-07-03",
       "previous_values": {
@@ -37277,7 +39300,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -37345,7 +39368,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -41085,7 +43108,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -41231,7 +43254,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -41299,7 +43322,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -41367,7 +43390,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -41435,7 +43458,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -41503,7 +43526,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -41571,7 +43594,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -41639,7 +43662,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -41707,7 +43730,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -41783,9 +43806,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "db892fe2fc6da0b4",
+      "content_hash": "00e51787b7e66bb8",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -41853,7 +43876,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -41921,7 +43944,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -42000,9 +44023,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "18111448ef881b2e",
+      "content_hash": "879d43c290dc16c0",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -42085,9 +44108,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "ca7d4d04165803dc",
+      "content_hash": "e8a0de1653ec35b5",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -42169,9 +44192,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "65c7e8c5903ef309",
+      "content_hash": "d23de6d9c7316d27",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -42254,9 +44277,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "62250d39d6b6582b",
+      "content_hash": "78dcfa82ec9d98e2",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-12-07T02:16:28Z",
       "change": "Değişti: published_at: 2024-11-27 → 2024-11-26",
       "previous_values": {
@@ -42331,7 +44354,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-12-07T02:16:28Z",
       "change": "Değişti: published_at: 2024-09-10 → 2024-11-19",
       "previous_values": {
@@ -42402,7 +44425,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -42470,7 +44493,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -42538,7 +44561,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -42606,7 +44629,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -42674,7 +44697,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -42742,7 +44765,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -42810,7 +44833,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -42878,7 +44901,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -42946,7 +44969,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -43014,7 +45037,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -43082,7 +45105,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -43150,7 +45173,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -43218,7 +45241,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -43286,7 +45309,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -43354,7 +45377,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -43422,7 +45445,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -43490,7 +45513,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -43558,7 +45581,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -43626,7 +45649,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -43694,7 +45717,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -43762,7 +45785,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -43830,7 +45853,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -43898,7 +45921,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -43966,7 +45989,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -44034,7 +46057,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -44102,7 +46125,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -44170,7 +46193,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -44238,7 +46261,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -44317,9 +46340,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "b489158eb185e1ab",
+      "content_hash": "131dd2bf766c96e4",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -44390,7 +46413,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -44458,7 +46481,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -44526,7 +46549,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -44594,7 +46617,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -44662,7 +46685,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -44730,7 +46753,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -44810,9 +46833,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "07c6c6f6111c198e",
+      "content_hash": "fb2e69ca8dc3f3d4",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -44883,7 +46906,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -44951,7 +46974,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -45019,7 +47042,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -45087,7 +47110,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -45155,7 +47178,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -45223,7 +47246,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -45480,9 +47503,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "79dbd556bae632cc",
+      "content_hash": "cebff01c19c917a9",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-12-07T02:16:28Z",
       "change": "Değişti: published_at: 2024-01-30 → 2024-01-31",
       "previous_values": {
@@ -45568,9 +47591,9 @@
       "missing_evidence_reason": "Detay metninde alıntılanabilir bölüm bulunamadı.",
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "114e2414b3ea332f",
+      "content_hash": "7e52a97976becbb3",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-12-07T02:16:28Z",
       "change": "Değişti: published_at: 2024-01-18 → 2024-01-19",
       "previous_values": {
@@ -45749,9 +47772,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "d0ea7fcdeb697546",
+      "content_hash": "b18a851eb0b5e38c",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:22:00Z",
       "change": "Değişti: event_date: None → 2023-11-23; action_window: None → {'start': '2023-11-23', 'end': '2023-11-29'}",
       "previous_values": {
@@ -45931,9 +47954,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "b0fee0ff99bec50d",
+      "content_hash": "39c9dea1de2d32be",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-12-07T02:16:28Z",
       "change": "Değişti: published_at: 2023-10-03 → 2023-10-04",
       "previous_values": {
@@ -46211,7 +48234,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -47031,7 +49054,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -47195,9 +49218,9 @@
       "missing_evidence_reason": "Detay metninde alıntılanabilir bölüm bulunamadı.",
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "c66950e68d723028",
+      "content_hash": "2b6b75b0d76dc3c7",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-12-07T02:16:28Z",
       "change": "Değişti: published_at: 2023-03-23 → 2023-03-24",
       "previous_values": {
@@ -47376,9 +49399,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "6201503881030fdd",
+      "content_hash": "2e19c981b0690d47",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:22:00Z",
       "change": "Değişti: event_date: None → 2023-01-06; action_window: None → {'start': '2023-01-06', 'end': '2023-01-11'}",
       "previous_values": {
@@ -49497,7 +51520,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:22:00Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:22:00Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -50257,7 +52280,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:22:00Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:22:00Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -50529,7 +52552,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:22:00Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:22:00Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -51168,7 +53191,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:22:00Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:22:00Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -53478,7 +55501,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:22:00Z",
-      "last_checked_at": "2026-12-14T06:36:09Z",
+      "last_checked_at": "2026-12-20T22:04:06Z",
       "last_changed_at": "2026-11-30T00:22:00Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -59324,7 +61347,7 @@
         "doc_type": "html"
       },
       "seed": false,
-      "verified_at": "2026-12-20T18:58:04Z",
+      "verified_at": "2026-12-20T22:04:06Z",
       "status": "verified"
     },
     {
@@ -59341,7 +61364,7 @@
         "doc_type": "html"
       },
       "seed": false,
-      "verified_at": "2026-12-20T18:58:04Z",
+      "verified_at": "2026-12-20T22:04:06Z",
       "status": "verified"
     }
   ]
