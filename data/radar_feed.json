@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T22:04:06Z",
+  "updated_at": "2026-12-21T01:24:28Z",
   "date_fields": [
     "published_at",
     "event_date",
@@ -15,10 +15,10 @@
     "P0": 0,
     "P1": 3,
     "P2": 339,
-    "P3": 421
+    "P3": 635
   },
   "verified_count": 3,
-  "rejected_total": 421,
+  "rejected_total": 635,
   "rejection_breakdown": {
     "hastane_routine_progress": 1,
     "vatandas_hizmeti_istihdam_degil": 5,
@@ -38,7 +38,7 @@
       "schema_version": 2,
       "title": "38.000 Personel İstihdamına İlişkin Duyuru.",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik_is_ilanlari",
+      "source_id": "saglik",
       "source_url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
       "urls": [
         "https://www.saglik.gov.tr/TR-127107/saglik-bakanliginin-2027-yili-butcesi-tbmm-plan-ve-butce-komisyonunda-kabul-edildi.html",
@@ -95,9 +95,9 @@
       "legacy_ids": [
         "arch-2026-38bin"
       ],
-      "content_hash": "2fd81fe032054c66",
+      "content_hash": "ee58fcc1699264b4",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-20T14:55:55Z",
+      "last_checked_at": "2026-12-21T01:24:28Z",
       "last_changed_at": "2026-12-16T09:54:49Z",
       "change": "Değişti: published_at: None → 2026-12-16; event_date: None → 2026-12-16",
       "previous_values": {
@@ -320,7 +320,7 @@
       "schema_version": 2,
       "title": "38.000 Personel İstihdamına İlişkin Duyuru.",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik_is_ilanlari",
+      "source_id": "saglik",
       "source_url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
       "urls": [
         "https://www.saglik.gov.tr/TR-127107/saglik-bakanliginin-2027-yili-butcesi-tbmm-plan-ve-butce-komisyonunda-kabul-edildi.html",
@@ -377,9 +377,9 @@
       "legacy_ids": [
         "arch-2026-38bin"
       ],
-      "content_hash": "2fd81fe032054c66",
+      "content_hash": "ee58fcc1699264b4",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-20T14:55:55Z",
+      "last_checked_at": "2026-12-21T01:24:28Z",
       "last_changed_at": "2026-12-16T09:54:49Z",
       "change": "Değişti: published_at: None → 2026-12-16; event_date: None → 2026-12-16",
       "previous_values": {
