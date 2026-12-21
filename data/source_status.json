@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T01:24:28Z",
+  "updated_at": "2026-12-21T07:27:28Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-21T01:24:28Z",
+  "last_discovery_at": "2026-12-21T07:27:28Z",
   "critical_failure": false,
   "sources": [
     {
@@ -198,39 +198,39 @@
       "critical": true,
       "discovery": {
         "ok": true,
-        "links": 528,
+        "links": 529,
         "candidates": 165,
-        "filtered": 363,
+        "filtered": 364,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 50
+        "known_skipped": 147
       },
       "detail": {
-        "attempted": 14,
-        "ok": 14,
+        "attempted": 3,
+        "ok": 3,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 8,
-        "ok": 8,
+        "attempted": 3,
+        "ok": 3,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 17,
+        "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 22,
+        "ok": 6,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 3,
-        "P3": 112,
+        "P2": 0,
+        "P3": 18,
         "duplicate": 7,
         "new": 0,
-        "changed": 109
+        "changed": 12
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -341,11 +341,11 @@
         "filtered": 451,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 33
+        "known_skipped": 20
       },
       "detail": {
-        "attempted": 9,
-        "ok": 9,
+        "attempted": 8,
+        "ok": 8,
         "failed": 0,
         "blocked": 0
       },
@@ -358,15 +358,15 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 9,
+        "ok": 8,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 1,
-        "P2": 4,
+        "P2": 3,
         "P3": 4,
-        "duplicate": 9,
+        "duplicate": 8,
         "new": 0,
         "changed": 0
       },
