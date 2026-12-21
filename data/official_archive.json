@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T07:27:28Z",
+  "updated_at": "2026-12-21T17:00:55Z",
   "records": [
     {
       "id": "ev-c23ed5b6513e",
@@ -31977,7 +31977,7 @@
       "schema_version": 2,
       "title": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_duyurular",
+      "source_id": "osym_kilavuzlar",
       "source_url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
@@ -32065,7 +32065,7 @@
       "legacy_ids": [],
       "content_hash": "6adc8fb0a031acaf",
       "first_seen_at": "2026-12-17T14:30:37Z",
-      "last_checked_at": "2026-12-21T07:27:28Z",
+      "last_checked_at": "2026-12-21T17:00:55Z",
       "last_changed_at": "2026-12-18T14:10:38Z",
       "change": "Değişti: priority: P1 → P3; decision: live → reject",
       "previous_values": {
@@ -32589,7 +32589,7 @@
       "schema_version": 2,
       "title": "2026 KPSS Ortaöğretim Sınavı: Branş Bazında Sıralamalar",
       "publisher": "ÖSYM",
-      "source_id": "osym_duyurular",
+      "source_id": "osym_kpss_duyurular",
       "source_url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-brans-bazinda-siralamalar",
       "urls": [
         "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-brans-bazinda-siralamalar"
@@ -32626,7 +32626,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-21T07:27:28Z",
+      "last_checked_at": "2026-12-21T17:00:55Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -32832,7 +32832,7 @@
       "schema_version": 2,
       "title": "2026-KPSS Din Hizmetleri Alan Bilgisi (DHBT) Sınavı Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
       "publisher": "ÖSYM",
-      "source_id": "osym_duyurular",
+      "source_id": "osym_kpss_duyurular",
       "source_url": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
       "urls": [
         "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi"
@@ -32869,7 +32869,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-21T07:27:28Z",
+      "last_checked_at": "2026-12-21T17:00:55Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -32900,7 +32900,7 @@
       "schema_version": 2,
       "title": "2026-KPSS Din Hizmetleri Alan Bilgisi (DHBT) Sınavı Sonuçları Açıklandı",
       "publisher": "ÖSYM",
-      "source_id": "osym_duyurular",
+      "source_id": "osym_kpss_duyurular",
       "source_url": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-sonuclari-aciklandi",
       "urls": [
         "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-sonuclari-aciklandi"
@@ -32937,7 +32937,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-21T07:27:28Z",
+      "last_checked_at": "2026-12-21T17:00:55Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -32968,7 +32968,7 @@
       "schema_version": 2,
       "title": "2026-KPSS Ortaöğretim Sınavı: Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
       "publisher": "ÖSYM",
-      "source_id": "osym_duyurular",
+      "source_id": "osym_kpss_duyurular",
       "source_url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
       "urls": [
         "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi"
@@ -33005,7 +33005,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-21T07:27:28Z",
+      "last_checked_at": "2026-12-21T17:00:55Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33073,7 +33073,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-21T07:27:28Z",
+      "last_checked_at": "2026-12-21T17:00:55Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33250,7 +33250,7 @@
       "schema_version": 2,
       "title": "2026 KPSS Ön Lisans Sınavı: Branş Bazında Sıralamalar",
       "publisher": "ÖSYM",
-      "source_id": "osym_duyurular",
+      "source_id": "osym_kpss_duyurular",
       "source_url": "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-brans-bazinda-siralamalar",
       "urls": [
         "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-brans-bazinda-siralamalar"
@@ -33287,7 +33287,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-21T07:27:28Z",
+      "last_checked_at": "2026-12-21T17:00:55Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -61347,7 +61347,7 @@
         "doc_type": "html"
       },
       "seed": false,
-      "verified_at": "2026-12-21T07:27:28Z",
+      "verified_at": "2026-12-21T17:00:55Z",
       "status": "verified"
     },
     {
@@ -61364,7 +61364,7 @@
         "doc_type": "html"
       },
       "seed": false,
-      "verified_at": "2026-12-21T07:27:28Z",
+      "verified_at": "2026-12-21T17:00:55Z",
       "status": "verified"
     }
   ]
