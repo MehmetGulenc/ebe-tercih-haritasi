@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T04:35:21Z",
+  "updated_at": "2026-12-22T12:14:42Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-22T04:35:21Z",
+  "last_discovery_at": "2026-12-22T12:14:42Z",
   "critical_failure": false,
   "sources": [
     {
@@ -65,7 +65,7 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 275
+        "known_skipped": 325
       },
       "detail": {
         "attempted": 20,
@@ -78,7 +78,7 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 1,
+        "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -88,11 +88,11 @@
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 4,
-        "P3": 83,
-        "duplicate": 6,
-        "new": 41,
-        "changed": 40
+        "P2": 0,
+        "P3": 69,
+        "duplicate": 9,
+        "new": 59,
+        "changed": 4
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -111,7 +111,7 @@
         "filtered": 17,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 98
+        "known_skipped": 100
       },
       "detail": {
         "attempted": 20,
@@ -120,11 +120,11 @@
         "blocked": 0
       },
       "attachment": {
-        "attempted": 6,
+        "attempted": 3,
         "ok": 3,
         "blocked": 0,
-        "failed": 3,
-        "skipped_old": 122,
+        "failed": 0,
+        "skipped_old": 112,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -134,31 +134,15 @@
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 2,
-        "P3": 30,
-        "duplicate": 3,
-        "new": 27,
-        "changed": 5
+        "P2": 0,
+        "P3": 32,
+        "duplicate": 8,
+        "new": 24,
+        "changed": 8
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "attachment",
-          "url": " http://dokuman.osym.gov.tr/pdfdokuman/2017/KPSS/TERCIH5/TABLO-3_07062017.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        },
-        {
-          "stage": "attachment",
-          "url": " http://dokuman.osym.gov.tr/pdfdokuman/2017/KPSS/TERCIH5/Nitelik_Lisans07062017.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        },
-        {
-          "stage": "attachment",
-          "url": " http://dokuman.osym.gov.tr/pdfdokuman/2017/KPSS/TERCIH5/KILAVUZ08062017.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        }
-      ],
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "osym_sayisal",
@@ -173,11 +157,11 @@
         "filtered": 1,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 48
+        "known_skipped": 188
       },
       "detail": {
-        "attempted": 11,
-        "ok": 11,
+        "attempted": 10,
+        "ok": 10,
         "failed": 0,
         "blocked": 0
       },
@@ -186,31 +170,24 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 38,
+        "skipped_old": 31,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 11,
+        "ok": 10,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 11,
-        "P3": 1,
+        "P2": 9,
+        "P3": 33,
         "duplicate": 0,
-        "new": 0,
-        "changed": 12
+        "new": 33,
+        "changed": 9
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "budget",
-          "url": "https://www.osym.gov.tr/SinavGrubu/Menu/341",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
+      "errors": [],
       "state": "ok"
     },
     {
@@ -220,42 +197,60 @@
       "scope": "ÖSYM genel duyurular",
       "critical": true,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        "ok": true,
+        "links": 529,
+        "candidates": 165,
+        "filtered": 364,
+        "error": null,
+        "pages_ok": 1
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 2,
+        "ok": 2,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 3,
+        "ok": 1,
         "blocked": 0,
-        "failed": 0,
+        "failed": 2,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 3,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
+        "P3": 2,
+        "duplicate": 2,
         "new": 0,
-        "changed": 0
+        "changed": 1
       },
-      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
-      "errors": [],
-      "state": "error"
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "errors": [
+        {
+          "stage": "attachment",
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/lisans-mezunlari-cin-nitelik-kodlari-yas7q7-16152004.pdf",
+          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        },
+        {
+          "stage": "attachment",
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
+          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        },
+        {
+          "stage": "budget",
+          "url": "https://www.osym.gov.tr/Duyurular/Index",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
+      "state": "partial"
     },
     {
       "id": "yhgm_duyurular",
