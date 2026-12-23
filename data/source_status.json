@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T23:55:44Z",
+  "updated_at": "2026-12-23T03:50:39Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-22T23:55:44Z",
+  "last_discovery_at": "2026-12-23T03:50:39Z",
   "critical_failure": false,
   "sources": [
     {
@@ -19,7 +19,7 @@
         "filtered": 0,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 39
+        "known_skipped": 41
       },
       "detail": {
         "attempted": 2,
@@ -43,10 +43,10 @@
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 9,
+        "P3": 7,
         "duplicate": 1,
         "new": 0,
-        "changed": 9
+        "changed": 7
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -65,7 +65,7 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 299
+        "known_skipped": 325
       },
       "detail": {
         "attempted": 20,
@@ -88,11 +88,11 @@
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 1,
-        "P3": 83,
-        "duplicate": 8,
-        "new": 55,
-        "changed": 23
+        "P2": 0,
+        "P3": 69,
+        "duplicate": 9,
+        "new": 59,
+        "changed": 4
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -157,11 +157,11 @@
         "filtered": 1,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 178
+        "known_skipped": 197
       },
       "detail": {
-        "attempted": 19,
-        "ok": 19,
+        "attempted": 1,
+        "ok": 1,
         "failed": 0,
         "blocked": 0
       },
@@ -170,21 +170,21 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 61,
+        "skipped_old": 1,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 19,
+        "ok": 1,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 18,
-        "P3": 34,
+        "P2": 0,
+        "P3": 33,
         "duplicate": 0,
         "new": 33,
-        "changed": 19
+        "changed": 0
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -255,11 +255,11 @@
         "filtered": 11,
         "error": null,
         "pages_ok": 6,
-        "known_skipped": 1
+        "known_skipped": 7
       },
       "detail": {
-        "attempted": 4,
-        "ok": 4,
+        "attempted": 6,
+        "ok": 6,
         "failed": 0,
         "blocked": 0
       },
@@ -268,31 +268,24 @@
         "ok": 5,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 0,
+        "skipped_old": 6,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 9,
+        "ok": 11,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 1,
         "P2": 0,
-        "P3": 20,
-        "duplicate": 0,
-        "new": 17,
-        "changed": 4
+        "P3": 71,
+        "duplicate": 5,
+        "new": 61,
+        "changed": 6
       },
       "zero_reason": null,
-      "errors": [
-        {
-          "stage": "budget",
-          "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
+      "errors": [],
       "state": "ok"
     },
     {
@@ -302,15 +295,17 @@
       "scope": "Bakanlık iş ilanları",
       "critical": false,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        "ok": true,
+        "links": 1017,
+        "candidates": 565,
+        "filtered": 452,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 4
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
@@ -323,21 +318,21 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "P1": 1,
+        "P2": 14,
+        "P3": 57,
+        "duplicate": 6,
+        "new": 52,
+        "changed": 14
       },
-      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "zero_reason": null,
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "saglik",
