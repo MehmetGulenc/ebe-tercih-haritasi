@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T18:01:22Z",
+  "updated_at": "2026-12-23T23:19:27Z",
   "date_fields": [
     "published_at",
     "event_date",
@@ -15,10 +15,10 @@
     "P0": 0,
     "P1": 3,
     "P2": 339,
-    "P3": 520
+    "P3": 522
   },
   "verified_count": 3,
-  "rejected_total": 520,
+  "rejected_total": 522,
   "rejection_breakdown": {
     "hastane_routine_progress": 1,
     "vatandas_hizmeti_istihdam_degil": 5,
