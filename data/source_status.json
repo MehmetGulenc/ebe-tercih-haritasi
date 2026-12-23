@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T03:50:39Z",
+  "updated_at": "2026-12-23T11:00:31Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-23T03:50:39Z",
+  "last_discovery_at": "2026-12-23T11:00:31Z",
   "critical_failure": false,
   "sources": [
     {
@@ -213,14 +213,14 @@
       },
       "attachment": {
         "attempted": 3,
-        "ok": 2,
+        "ok": 3,
         "blocked": 0,
-        "failed": 1,
+        "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 5,
+        "ok": 6,
         "failed": 0
       },
       "results": {
@@ -233,14 +233,8 @@
         "changed": 12
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "attachment",
-          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
-          "error": "ağ hatası: TimeoutError"
-        }
-      ],
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "yhgm_duyurular",
@@ -301,11 +295,11 @@
         "filtered": 452,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 4
+        "known_skipped": 1
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 6,
+        "ok": 6,
         "failed": 0,
         "blocked": 0
       },
@@ -318,20 +312,27 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 20,
+        "ok": 6,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 1,
-        "P2": 14,
-        "P3": 57,
-        "duplicate": 6,
-        "new": 52,
-        "changed": 14
+        "P2": 1,
+        "P3": 10,
+        "duplicate": 3,
+        "new": 8,
+        "changed": 1
       },
       "zero_reason": null,
-      "errors": [],
+      "errors": [
+        {
+          "stage": "budget",
+          "url": "https://www.saglik.gov.tr/is-ilanlari/",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
       "state": "ok"
     },
     {
