@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T17:51:28Z",
+  "updated_at": "2026-12-24T22:17:01Z",
   "date_fields": [
     "published_at",
     "event_date",
@@ -14,19 +14,19 @@
   "counts": {
     "P0": 0,
     "P1": 3,
-    "P2": 339,
-    "P3": 523
+    "P2": 340,
+    "P3": 433
   },
   "verified_count": 3,
-  "rejected_total": 523,
+  "rejected_total": 433,
   "rejection_breakdown": {
     "hastane_routine_progress": 1,
     "vatandas_hizmeti_istihdam_degil": 5,
     "yururlukten_kaldirilmis": 1,
+    "hekim_eczaci_surecleri": 60,
+    "saglik_disi_yerlestirme": 82,
     "genel_yerlestirmede_ebe_pozisyonu_yok": 1,
-    "hekim_eczaci_surecleri": 58,
-    "ebe_istihdamiyla_ilgisiz": 228,
-    "saglik_disi_yerlestirme": 81,
+    "ebe_istihdamiyla_ilgisiz": 225,
     "ebe_unvani_bulunmadi": 7,
     "rutin_insaat_ilerlemesi": 1,
     "diger_sinav": 24
