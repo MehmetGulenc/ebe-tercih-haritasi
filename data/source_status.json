@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T11:00:34Z",
+  "updated_at": "2026-12-24T17:51:28Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-24T11:00:34Z",
+  "last_discovery_at": "2026-12-24T17:51:28Z",
   "critical_failure": false,
   "sources": [
     {
@@ -69,8 +69,8 @@
       },
       "detail": {
         "attempted": 20,
-        "ok": 20,
-        "failed": 0,
+        "ok": 19,
+        "failed": 1,
         "blocked": 0
       },
       "attachment": {
@@ -82,21 +82,27 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 20,
+        "ok": 19,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 69,
+        "P3": 68,
         "duplicate": 9,
-        "new": 59,
+        "new": 58,
         "changed": 4
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [],
-      "state": "ok"
+      "errors": [
+        {
+          "stage": "detail",
+          "url": "https://www.osym.gov.tr/kpss20183-karayollari-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinacak",
+          "error": "ağ hatası: TimeoutError"
+        }
+      ],
+      "state": "partial"
     },
     {
       "id": "osym_kilavuzlar",
@@ -136,9 +142,9 @@
         "P1": 0,
         "P2": 0,
         "P3": 32,
-        "duplicate": 8,
-        "new": 24,
-        "changed": 8
+        "duplicate": 7,
+        "new": 25,
+        "changed": 7
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -198,108 +204,15 @@
       "critical": true,
       "discovery": {
         "ok": true,
-        "links": 529,
-        "candidates": 165,
-        "filtered": 364,
+        "links": 534,
+        "candidates": 169,
+        "filtered": 365,
         "error": null,
-        "pages_ok": 1,
-        "known_skipped": 147
+        "pages_ok": 1
       },
       "detail": {
-        "attempted": 3,
-        "ok": 3,
-        "failed": 0,
-        "blocked": 0
-      },
-      "attachment": {
-        "attempted": 3,
-        "ok": 3,
-        "blocked": 0,
-        "failed": 0,
-        "skipped_old": 0,
-        "skipped_unchanged": 0
-      },
-      "parse": {
-        "ok": 6,
-        "failed": 0
-      },
-      "results": {
-        "P0": 0,
-        "P1": 0,
-        "P2": 0,
-        "P3": 18,
-        "duplicate": 7,
-        "new": 0,
-        "changed": 12
-      },
-      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [],
-      "state": "ok"
-    },
-    {
-      "id": "yhgm_duyurular",
-      "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html",
-      "publisher": "Sağlık Bakanlığı YHGM",
-      "scope": "YHGM duyurular (1-6. sayfa)",
-      "critical": true,
-      "discovery": {
-        "ok": true,
-        "links": 90,
-        "candidates": 79,
-        "filtered": 11,
-        "error": null,
-        "pages_ok": 6,
-        "known_skipped": 7
-      },
-      "detail": {
-        "attempted": 6,
-        "ok": 6,
-        "failed": 0,
-        "blocked": 0
-      },
-      "attachment": {
-        "attempted": 5,
-        "ok": 5,
-        "blocked": 0,
-        "failed": 0,
-        "skipped_old": 6,
-        "skipped_unchanged": 0
-      },
-      "parse": {
-        "ok": 11,
-        "failed": 0
-      },
-      "results": {
-        "P0": 0,
-        "P1": 1,
-        "P2": 0,
-        "P3": 71,
-        "duplicate": 5,
-        "new": 61,
-        "changed": 6
-      },
-      "zero_reason": null,
-      "errors": [],
-      "state": "ok"
-    },
-    {
-      "id": "saglik_is_ilanlari",
-      "url": "https://www.saglik.gov.tr/is-ilanlari/",
-      "publisher": "T.C. Sağlık Bakanlığı",
-      "scope": "Bakanlık iş ilanları",
-      "critical": false,
-      "discovery": {
-        "ok": true,
-        "links": 1017,
-        "candidates": 565,
-        "filtered": 452,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 1
-      },
-      "detail": {
-        "attempted": 3,
-        "ok": 3,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
@@ -312,28 +225,116 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 3,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 1,
-        "P3": 9,
+        "P2": 0,
+        "P3": 0,
         "duplicate": 0,
-        "new": 9,
-        "changed": 1
+        "new": 0,
+        "changed": 0
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [
         {
           "stage": "budget",
-          "url": "https://www.saglik.gov.tr/is-ilanlari/",
+          "url": "https://www.osym.gov.tr/Duyurular/Index",
           "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
         }
       ],
       "budget_exhausted": true,
       "state": "ok"
+    },
+    {
+      "id": "yhgm_duyurular",
+      "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html",
+      "publisher": "Sağlık Bakanlığı YHGM",
+      "scope": "YHGM duyurular (1-6. sayfa)",
+      "critical": true,
+      "discovery": {
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+      },
+      "detail": {
+        "attempted": 0,
+        "ok": 0,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 0,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
+      },
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "errors": [],
+      "state": "error"
+    },
+    {
+      "id": "saglik_is_ilanlari",
+      "url": "https://www.saglik.gov.tr/is-ilanlari/",
+      "publisher": "T.C. Sağlık Bakanlığı",
+      "scope": "Bakanlık iş ilanları",
+      "critical": false,
+      "discovery": {
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+      },
+      "detail": {
+        "attempted": 0,
+        "ok": 0,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 0,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
+      },
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "errors": [],
+      "state": "error"
     },
     {
       "id": "saglik",
