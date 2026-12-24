@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T03:31:57Z",
+  "updated_at": "2026-12-24T11:00:34Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-24T03:31:57Z",
+  "last_discovery_at": "2026-12-24T11:00:34Z",
   "critical_failure": false,
   "sources": [
     {
@@ -29,14 +29,14 @@
       },
       "attachment": {
         "attempted": 3,
-        "ok": 2,
+        "ok": 3,
         "blocked": 0,
-        "failed": 1,
+        "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 4,
+        "ok": 5,
         "failed": 0
       },
       "results": {
@@ -49,14 +49,8 @@
         "changed": 7
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "attachment",
-          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
-          "error": "ağ hatası: TimeoutError"
-        }
-      ],
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "osym_kpss_duyurular",
@@ -219,14 +213,14 @@
       },
       "attachment": {
         "attempted": 3,
-        "ok": 2,
+        "ok": 3,
         "blocked": 0,
-        "failed": 1,
+        "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 5,
+        "ok": 6,
         "failed": 0
       },
       "results": {
@@ -239,14 +233,8 @@
         "changed": 12
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "attachment",
-          "url": "https://dokuman.osym.gov.tr/web/2026/12/tablo-3-lisans-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-9h81io-16151244.pdf",
-          "error": "ağ hatası: RemoteDisconnected"
-        }
-      ],
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "yhgm_duyurular",
@@ -307,11 +295,11 @@
         "filtered": 452,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 4
+        "known_skipped": 1
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 3,
+        "ok": 3,
         "failed": 0,
         "blocked": 0
       },
@@ -324,20 +312,27 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 20,
+        "ok": 3,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 1,
-        "P2": 14,
-        "P3": 57,
-        "duplicate": 6,
-        "new": 52,
-        "changed": 14
+        "P1": 0,
+        "P2": 1,
+        "P3": 9,
+        "duplicate": 0,
+        "new": 9,
+        "changed": 1
       },
-      "zero_reason": null,
-      "errors": [],
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "errors": [
+        {
+          "stage": "budget",
+          "url": "https://www.saglik.gov.tr/is-ilanlari/",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
       "state": "ok"
     },
     {
@@ -347,17 +342,15 @@
       "scope": "Bakanlık ana sayfa bağlantıları (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": true,
-        "links": 1017,
-        "candidates": 565,
-        "filtered": 452,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 3
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 1,
-        "ok": 1,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
@@ -370,28 +363,21 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 1,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 1,
+        "P1": 0,
         "P2": 0,
         "P3": 0,
-        "duplicate": 1,
+        "duplicate": 0,
         "new": 0,
         "changed": 0
       },
-      "zero_reason": null,
-      "errors": [
-        {
-          "stage": "budget",
-          "url": "https://www.saglik.gov.tr/",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
-      "state": "ok"
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "errors": [],
+      "state": "error"
     },
     {
       "id": "sygm",
