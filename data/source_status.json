@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T02:40:42Z",
+  "updated_at": "2026-12-25T09:38:44Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-25T02:40:42Z",
+  "last_discovery_at": "2026-12-25T09:38:44Z",
   "critical_failure": false,
   "sources": [
     {
@@ -65,7 +65,7 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 298
+        "known_skipped": 323
       },
       "detail": {
         "attempted": 20,
@@ -78,7 +78,7 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 7,
+        "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -88,11 +88,11 @@
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 5,
-        "P3": 60,
-        "duplicate": 6,
-        "new": 44,
-        "changed": 15
+        "P2": 0,
+        "P3": 71,
+        "duplicate": 9,
+        "new": 61,
+        "changed": 4
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -111,7 +111,7 @@
         "filtered": 17,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 87
+        "known_skipped": 97
       },
       "detail": {
         "attempted": 20,
@@ -124,7 +124,7 @@
         "ok": 3,
         "blocked": 0,
         "failed": 3,
-        "skipped_old": 164,
+        "skipped_old": 137,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -134,27 +134,27 @@
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 6,
-        "P3": 22,
-        "duplicate": 4,
-        "new": 18,
+        "P2": 3,
+        "P3": 29,
+        "duplicate": 7,
+        "new": 22,
         "changed": 10
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [
         {
           "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2018/KPSS/TERCIH5/TABLO3_31052018.pdf",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2016/KPSS/TERCIH3/Tablo-3_11042016.pdf",
           "error": "resmî olmayan veya https olmayan adres"
         },
         {
           "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2018/KPSS/TERCIH5/NitelikLsn_31052018.pdf",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2016/KPSS/TERCIH3/LISANSMEZUNLARIICINNITELIKKODLARI11042016.pdf",
           "error": "resmî olmayan veya https olmayan adres"
         },
         {
           "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2018/KPSS/TERCIH5/TKILAVUZ31052018.pdf",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2016/KPSS/TERCIH3/2016-3KPSSTERCIHKILAVUZU11042016.pdf",
           "error": "resmî olmayan veya https olmayan adres"
         }
       ],
@@ -173,11 +173,11 @@
         "filtered": 1,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 113
+        "known_skipped": 143
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 13,
+        "ok": 13,
         "failed": 0,
         "blocked": 0
       },
@@ -186,24 +186,31 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 56,
+        "skipped_old": 23,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 20,
+        "ok": 13,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 20,
-        "P3": 20,
+        "P2": 13,
+        "P3": 23,
         "duplicate": 0,
-        "new": 20,
-        "changed": 20
+        "new": 23,
+        "changed": 13
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [],
+      "errors": [
+        {
+          "stage": "budget",
+          "url": "https://www.osym.gov.tr/SinavGrubu/Menu/341",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
       "state": "ok"
     },
     {
@@ -213,109 +220,15 @@
       "scope": "ÖSYM genel duyurular",
       "critical": true,
       "discovery": {
-        "ok": true,
-        "links": 534,
-        "candidates": 169,
-        "filtered": 365,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 147
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 5,
-        "ok": 5,
-        "failed": 0,
-        "blocked": 0
-      },
-      "attachment": {
-        "attempted": 4,
-        "ok": 4,
-        "blocked": 0,
-        "failed": 0,
-        "skipped_old": 0,
-        "skipped_unchanged": 0
-      },
-      "parse": {
-        "ok": 9,
-        "failed": 0
-      },
-      "results": {
-        "P0": 0,
-        "P1": 0,
-        "P2": 1,
-        "P3": 21,
-        "duplicate": 7,
-        "new": 0,
-        "changed": 16
-      },
-      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [],
-      "state": "ok"
-    },
-    {
-      "id": "yhgm_duyurular",
-      "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html",
-      "publisher": "Sağlık Bakanlığı YHGM",
-      "scope": "YHGM duyurular (1-6. sayfa)",
-      "critical": true,
-      "discovery": {
-        "ok": true,
-        "links": 90,
-        "candidates": 79,
-        "filtered": 11,
-        "error": null,
-        "pages_ok": 6,
-        "known_skipped": 7
-      },
-      "detail": {
-        "attempted": 6,
-        "ok": 6,
-        "failed": 0,
-        "blocked": 0
-      },
-      "attachment": {
-        "attempted": 5,
-        "ok": 5,
-        "blocked": 0,
-        "failed": 0,
-        "skipped_old": 6,
-        "skipped_unchanged": 0
-      },
-      "parse": {
-        "ok": 11,
-        "failed": 0
-      },
-      "results": {
-        "P0": 0,
-        "P1": 1,
-        "P2": 0,
-        "P3": 71,
-        "duplicate": 5,
-        "new": 61,
-        "changed": 6
-      },
-      "zero_reason": null,
-      "errors": [],
-      "state": "ok"
-    },
-    {
-      "id": "saglik_is_ilanlari",
-      "url": "https://www.saglik.gov.tr/is-ilanlari/",
-      "publisher": "T.C. Sağlık Bakanlığı",
-      "scope": "Bakanlık iş ilanları",
-      "critical": false,
-      "discovery": {
-        "ok": true,
-        "links": 1017,
-        "candidates": 565,
-        "filtered": 452,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 2
-      },
-      "detail": {
-        "attempted": 11,
-        "ok": 11,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
@@ -328,28 +241,109 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 11,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 7,
-        "P3": 41,
-        "duplicate": 3,
-        "new": 39,
-        "changed": 6
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
       },
-      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "budget",
-          "url": "https://www.saglik.gov.tr/is-ilanlari/",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
-      "state": "ok"
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "errors": [],
+      "state": "error"
+    },
+    {
+      "id": "yhgm_duyurular",
+      "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html",
+      "publisher": "Sağlık Bakanlığı YHGM",
+      "scope": "YHGM duyurular (1-6. sayfa)",
+      "critical": true,
+      "discovery": {
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+      },
+      "detail": {
+        "attempted": 0,
+        "ok": 0,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 0,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
+      },
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "errors": [],
+      "state": "error"
+    },
+    {
+      "id": "saglik_is_ilanlari",
+      "url": "https://www.saglik.gov.tr/is-ilanlari/",
+      "publisher": "T.C. Sağlık Bakanlığı",
+      "scope": "Bakanlık iş ilanları",
+      "critical": false,
+      "discovery": {
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+      },
+      "detail": {
+        "attempted": 0,
+        "ok": 0,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 0,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
+      },
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "errors": [],
+      "state": "error"
     },
     {
       "id": "saglik",
