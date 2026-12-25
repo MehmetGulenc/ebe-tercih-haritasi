@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T09:38:44Z",
+  "updated_at": "2026-12-25T16:55:23Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-25T09:38:44Z",
+  "last_discovery_at": "2026-12-25T16:55:23Z",
   "critical_failure": false,
   "sources": [
     {
@@ -111,7 +111,7 @@
         "filtered": 17,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 97
+        "known_skipped": 100
       },
       "detail": {
         "attempted": 20,
@@ -120,11 +120,11 @@
         "blocked": 0
       },
       "attachment": {
-        "attempted": 6,
+        "attempted": 3,
         "ok": 3,
         "blocked": 0,
-        "failed": 3,
-        "skipped_old": 137,
+        "failed": 0,
+        "skipped_old": 112,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -134,31 +134,15 @@
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 3,
-        "P3": 29,
-        "duplicate": 7,
-        "new": 22,
-        "changed": 10
+        "P2": 0,
+        "P3": 32,
+        "duplicate": 8,
+        "new": 24,
+        "changed": 8
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2016/KPSS/TERCIH3/Tablo-3_11042016.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        },
-        {
-          "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2016/KPSS/TERCIH3/LISANSMEZUNLARIICINNITELIKKODLARI11042016.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        },
-        {
-          "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2016/KPSS/TERCIH3/2016-3KPSSTERCIHKILAVUZU11042016.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        }
-      ],
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "osym_sayisal",
@@ -173,11 +157,11 @@
         "filtered": 1,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 143
+        "known_skipped": 156
       },
       "detail": {
-        "attempted": 13,
-        "ok": 13,
+        "attempted": 1,
+        "ok": 1,
         "failed": 0,
         "blocked": 0
       },
@@ -186,21 +170,21 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 23,
+        "skipped_old": 3,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 13,
+        "ok": 1,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 13,
-        "P3": 23,
+        "P2": 1,
+        "P3": 25,
         "duplicate": 0,
-        "new": 23,
-        "changed": 13
+        "new": 25,
+        "changed": 1
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [
@@ -518,7 +502,18 @@
         "changed": 0
       },
       "zero_reason": null,
-      "errors": [],
+      "errors": [
+        {
+          "stage": "legal_reference",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2015/02/20150211-11.htm",
+          "error": "ağ hatası: gaierror"
+        },
+        {
+          "stage": "legal_reference",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2019/02/20190209-10.htm",
+          "error": "ağ hatası: gaierror"
+        }
+      ],
       "state": null
     },
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T09:38:44Z",
+  "updated_at": "2026-12-25T16:55:23Z",
   "records": [
     {
       "id": "ev-ba29838051db",
@@ -24203,7 +24203,7 @@
       "legacy_ids": [],
       "content_hash": "1a955bd4d071b8a6",
       "first_seen_at": "2026-12-05T06:08:03Z",
-      "last_checked_at": "2026-12-18T22:55:54Z",
+      "last_checked_at": "2026-12-25T16:55:23Z",
       "last_changed_at": "2026-12-05T06:08:03Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -32392,7 +32392,7 @@
       "legacy_ids": [],
       "content_hash": "6adc8fb0a031acaf",
       "first_seen_at": "2026-12-17T14:30:37Z",
-      "last_checked_at": "2026-12-25T09:38:44Z",
+      "last_checked_at": "2026-12-25T16:55:23Z",
       "last_changed_at": "2026-12-18T14:10:38Z",
       "change": "Değişti: priority: P1 → P3; decision: live → reject",
       "previous_values": {
@@ -32953,7 +32953,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-25T09:38:44Z",
+      "last_checked_at": "2026-12-25T16:55:23Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33196,7 +33196,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-25T09:38:44Z",
+      "last_checked_at": "2026-12-25T16:55:23Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33264,7 +33264,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-25T09:38:44Z",
+      "last_checked_at": "2026-12-25T16:55:23Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33332,7 +33332,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-25T09:38:44Z",
+      "last_checked_at": "2026-12-25T16:55:23Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33400,7 +33400,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-25T09:38:44Z",
+      "last_checked_at": "2026-12-25T16:55:23Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33614,7 +33614,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-25T09:38:44Z",
+      "last_checked_at": "2026-12-25T16:55:23Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -61471,7 +61471,7 @@
       },
       "seed": false,
       "verified_at": "2026-12-25T09:38:44Z",
-      "status": "verified"
+      "status": "fetch_failed"
     },
     {
       "kind": "amendment",
@@ -61488,7 +61488,7 @@
       },
       "seed": false,
       "verified_at": "2026-12-25T09:38:44Z",
-      "status": "verified"
+      "status": "fetch_failed"
     }
   ]
 }
