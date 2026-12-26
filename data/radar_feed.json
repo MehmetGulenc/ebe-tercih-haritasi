@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T19:11:27Z",
+  "updated_at": "2026-12-26T22:54:40Z",
   "date_fields": [
     "published_at",
     "event_date",
@@ -15,10 +15,10 @@
     "P0": 0,
     "P1": 3,
     "P2": 340,
-    "P3": 641
+    "P3": 503
   },
   "verified_count": 3,
-  "rejected_total": 641,
+  "rejected_total": 503,
   "rejection_breakdown": {
     "hastane_routine_progress": 1,
     "vatandas_hizmeti_istihdam_degil": 5,
@@ -95,9 +95,9 @@
       "legacy_ids": [
         "arch-2026-38bin"
       ],
-      "content_hash": "70bf403518f2825c",
+      "content_hash": "d6169f9999530ef7",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-26T19:11:27Z",
+      "last_checked_at": "2026-12-26T22:54:40Z",
       "last_changed_at": "2026-12-16T09:54:49Z",
       "change": "Değişti: published_at: None → 2026-12-16; event_date: None → 2026-12-16",
       "previous_values": {
@@ -377,9 +377,9 @@
       "legacy_ids": [
         "arch-2026-38bin"
       ],
-      "content_hash": "70bf403518f2825c",
+      "content_hash": "d6169f9999530ef7",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-26T19:11:27Z",
+      "last_checked_at": "2026-12-26T22:54:40Z",
       "last_changed_at": "2026-12-16T09:54:49Z",
       "change": "Değişti: published_at: None → 2026-12-16; event_date: None → 2026-12-16",
       "previous_values": {
