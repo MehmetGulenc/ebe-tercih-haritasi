@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T22:54:40Z",
+  "updated_at": "2026-12-27T02:04:15Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-26T22:54:40Z",
+  "last_discovery_at": "2026-12-27T02:04:15Z",
   "critical_failure": false,
   "sources": [
     {
@@ -19,44 +19,38 @@
         "filtered": 0,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 8
+        "known_skipped": 41
       },
       "detail": {
-        "attempted": 7,
-        "ok": 7,
+        "attempted": 2,
+        "ok": 2,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
         "attempted": 3,
-        "ok": 2,
+        "ok": 3,
         "blocked": 0,
-        "failed": 1,
-        "skipped_old": 20,
+        "failed": 0,
+        "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 9,
+        "ok": 5,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 5,
-        "P3": 35,
+        "P2": 0,
+        "P3": 7,
         "duplicate": 1,
         "new": 0,
-        "changed": 40
+        "changed": 7
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "attachment",
-          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
-          "error": "ağ hatası: RemoteDisconnected"
-        }
-      ],
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "osym_kpss_duyurular",
@@ -71,7 +65,7 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 30
+        "known_skipped": 318
       },
       "detail": {
         "attempted": 20,
@@ -94,11 +88,11 @@
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 12,
-        "P3": 59,
-        "duplicate": 6,
-        "new": 0,
-        "changed": 65
+        "P2": 2,
+        "P3": 68,
+        "duplicate": 9,
+        "new": 58,
+        "changed": 6
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -117,7 +111,7 @@
         "filtered": 17,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 68
+        "known_skipped": 99
       },
       "detail": {
         "attempted": 20,
@@ -126,12 +120,12 @@
         "blocked": 0
       },
       "attachment": {
-        "attempted": 3,
+        "attempted": 4,
         "ok": 3,
         "blocked": 0,
-        "failed": 0,
-        "skipped_old": 104,
-        "skipped_unchanged": 10
+        "failed": 1,
+        "skipped_old": 111,
+        "skipped_unchanged": 0
       },
       "parse": {
         "ok": 23,
@@ -140,15 +134,21 @@
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 4,
-        "P3": 32,
-        "duplicate": 1,
-        "new": 14,
-        "changed": 22
+        "P2": 1,
+        "P3": 31,
+        "duplicate": 7,
+        "new": 24,
+        "changed": 8
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [],
-      "state": "ok"
+      "errors": [
+        {
+          "stage": "attachment",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2014/KPSS/2014KPSS3TERCIHKILAVUZ05032014.pdf",
+          "error": "resmî olmayan veya https olmayan adres"
+        }
+      ],
+      "state": "partial"
     },
     {
       "id": "osym_sayisal",
@@ -163,11 +163,11 @@
         "filtered": 1,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 3
+        "known_skipped": 192
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 5,
+        "ok": 5,
         "failed": 0,
         "blocked": 0
       },
@@ -176,21 +176,21 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 72,
-        "skipped_unchanged": 4
+        "skipped_old": 1,
+        "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 20,
+        "ok": 5,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 20,
-        "P3": 3,
+        "P2": 4,
+        "P3": 34,
         "duplicate": 0,
-        "new": 0,
-        "changed": 23
+        "new": 34,
+        "changed": 4
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -301,11 +301,11 @@
         "filtered": 451,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 1
+        "known_skipped": 4
       },
       "detail": {
-        "attempted": 8,
-        "ok": 8,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
@@ -318,27 +318,20 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 8,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 4,
-        "P3": 23,
-        "duplicate": 2,
-        "new": 21,
-        "changed": 4
+        "P2": 15,
+        "P3": 59,
+        "duplicate": 5,
+        "new": 54,
+        "changed": 15
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "budget",
-          "url": "https://www.saglik.gov.tr/is-ilanlari/",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
+      "errors": [],
       "state": "ok"
     },
     {
@@ -348,15 +341,17 @@
       "scope": "Bakanlık ana sayfa bağlantıları (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        "ok": true,
+        "links": 1017,
+        "candidates": 566,
+        "filtered": 451,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 10
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 1,
+        "ok": 1,
         "failed": 0,
         "blocked": 0
       },
@@ -369,21 +364,28 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 1,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
+        "P3": 1,
+        "duplicate": 1,
         "new": 0,
         "changed": 0
       },
-      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
-      "errors": [],
-      "state": "error"
+      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "errors": [
+        {
+          "stage": "budget",
+          "url": "https://www.saglik.gov.tr/",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
+      "state": "ok"
     },
     {
       "id": "sygm",
