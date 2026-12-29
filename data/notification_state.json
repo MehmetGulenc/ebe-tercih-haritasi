@@ -8,6 +8,12 @@
       "priority": "P1",
       "first_seen_at": "2026-12-16T09:54:49Z",
       "status": "sent"
+    },
+    "kpss:2026/3:sb:tercih|2027-01-07": {
+      "event_id": "ev-e2735aaadbab",
+      "priority": "P0",
+      "first_seen_at": "2026-12-29T16:50:54Z",
+      "status": "reserved"
     }
   },
   "deliveries": [
@@ -26,6 +32,24 @@
         "priority": "P1",
         "event_id": "ev-bf7a1b03fb25",
         "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html"
+      },
+      "error": null
+    },
+    {
+      "delivery_id": "dl-98dd4ed4e2db01",
+      "notify_key": "kpss:2026/3:sb:tercih|2027-01-07",
+      "event_id": "ev-e2735aaadbab",
+      "priority": "P0",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-12-29T16:50:54Z",
+      "updated_at": "2026-12-29T16:50:54Z",
+      "message": {
+        "title": "EbeRadar P0: KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İç",
+        "text": "EbeRadar P0 · ÖSYM\nKPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar\n\nKPSS-2026/3 Sağlık Bakanlığı sözleşmeli pozisyonları; lisans tablosunda 3239 EBE (4603) pozisyonu; süre 30 Aralık 2026–7 Ocak 2027.\nAday etkisi: Lisans mezunu ebe adayları (nitelik kodu 4603) bu ilk atama sürecine doğrudan katılabilir.\nİşlem: Tercihlerinizi 7 Ocak 2027 tarihine kadar ais.osym.gov.tr üzerinden yapın; Tablo-3'teki EBE satırlarını il/kurum bazında inceleyin.\nKanıt: TABLO-3. 657 SAYILI DMK'NIN 4/B MADDESİ VE 663 SAYILI KHK'NIN 45/A MADDESİ UYARINCA ATAMA YAPILACAK SÖZLEŞMELİ PERSONEL POZİSYONLARI (LİSANS MEZUNLARI İÇİN) s. 1 — https://dokuman.osym.gov.tr/web/2026/12/tablo-3-9q439x-29124654.pdf",
+        "priority": "P0",
+        "event_id": "ev-e2735aaadbab",
+        "url": "https://dokuman.osym.gov.tr/web/2026/12/tablo-3-9q439x-29124654.pdf"
       },
       "error": null
     }
