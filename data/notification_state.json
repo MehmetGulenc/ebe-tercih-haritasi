@@ -19,7 +19,7 @@
       "event_id": "ev-f7c2f3e7f353",
       "priority": "P1",
       "first_seen_at": "2026-12-29T22:30:18Z",
-      "status": "reserved"
+      "status": "sent"
     }
   },
   "deliveries": [
@@ -64,10 +64,10 @@
       "notify_key": "hiring:29061",
       "event_id": "ev-f7c2f3e7f353",
       "priority": "P1",
-      "status": "pending",
-      "attempts": 0,
+      "status": "sent",
+      "attempts": 1,
       "created_at": "2026-12-29T22:30:18Z",
-      "updated_at": "2026-12-29T22:30:18Z",
+      "updated_at": "2026-12-29T22:34:22Z",
       "message": {
         "title": "EbeRadar P1: Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözl",
         "text": "EbeRadar P1 · Sağlık Bakanlığı YHGM\nMerkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı\n\n29.061 sözleşmeli sağlık personeli alımı açıklandı. Ebe payı açıklanmadı (bilinmiyor).\nAday etkisi: Toplam alım duyuruldu; ebe kontenjanı, başvuru tarihi ve il dağılımı henüz bilinmiyor.\nİşlem: Şimdilik başvuru yok; ÖSYM tercih kılavuzu yayımlandığında Tablo-3 EBE satırlarını kontrol edin.\nKanıt: HTML içerik ¶1 — https://yhgm.saglik.gov.tr/TR-129546/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-29061-sozlesmeli-personel-alim-ilani.html",
