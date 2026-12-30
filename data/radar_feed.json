@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T10:02:01Z",
+  "updated_at": "2026-12-30T17:50:43Z",
   "date_fields": [
     "published_at",
     "event_date",
@@ -2119,7 +2119,7 @@
       "legacy_ids": [],
       "content_hash": "a500a00f34442508",
       "first_seen_at": "2026-12-29T16:50:54Z",
-      "last_checked_at": "2026-12-30T10:02:01Z",
+      "last_checked_at": "2026-12-30T17:50:43Z",
       "last_changed_at": "2026-12-29T16:50:54Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2025/5: 805 EBE; bu dönem 3239 (+2434).",
       "priority": "P0",
@@ -4595,7 +4595,7 @@
       "legacy_ids": [],
       "content_hash": "a500a00f34442508",
       "first_seen_at": "2026-12-29T16:50:54Z",
-      "last_checked_at": "2026-12-30T10:02:01Z",
+      "last_checked_at": "2026-12-30T17:50:43Z",
       "last_changed_at": "2026-12-29T16:50:54Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2025/5: 805 EBE; bu dönem 3239 (+2434).",
       "priority": "P0",

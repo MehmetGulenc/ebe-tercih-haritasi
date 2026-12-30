@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T10:02:01Z",
+  "updated_at": "2026-12-30T17:50:43Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-30T10:02:01Z",
+  "last_discovery_at": "2026-12-30T17:50:43Z",
   "critical_failure": false,
   "sources": [
     {
@@ -121,14 +121,14 @@
       },
       "attachment": {
         "attempted": 5,
-        "ok": 5,
+        "ok": 4,
         "blocked": 0,
-        "failed": 0,
+        "failed": 1,
         "skipped_old": 111,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 25,
+        "ok": 24,
         "failed": 0
       },
       "results": {
@@ -141,8 +141,14 @@
         "changed": 8
       },
       "zero_reason": null,
-      "errors": [],
-      "state": "ok"
+      "errors": [
+        {
+          "stage": "attachment",
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
+          "error": "ağ hatası: TimeoutError"
+        }
+      ],
+      "state": "partial"
     },
     {
       "id": "osym_sayisal",

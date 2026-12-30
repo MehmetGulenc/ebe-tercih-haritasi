@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T10:02:01Z",
+  "updated_at": "2026-12-30T17:50:43Z",
   "records": [
     {
       "id": "ev-dfa67c817d8a",
@@ -67,7 +67,7 @@
       "legacy_ids": [],
       "content_hash": "d88ac8f8492b03a0",
       "first_seen_at": "2026-12-28T17:58:49Z",
-      "last_checked_at": "2026-12-30T10:02:01Z",
+      "last_checked_at": "2026-12-30T17:50:43Z",
       "last_changed_at": "2026-12-28T17:58:49Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -148,7 +148,7 @@
       "legacy_ids": [],
       "content_hash": "e45e4c6cf0575901",
       "first_seen_at": "2026-12-28T17:58:49Z",
-      "last_checked_at": "2026-12-30T10:02:01Z",
+      "last_checked_at": "2026-12-30T17:50:43Z",
       "last_changed_at": "2026-12-28T17:58:49Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -32548,8 +32548,7 @@
         "previous_target": null,
         "verified_source": true,
         "legacy": false,
-        "rows_sample": [],
-        "pdf_titles_page1": []
+        "rows_sample": []
       },
       "evidence": [
         {
@@ -32571,21 +32570,21 @@
           "publisher": "ÖSYM"
         },
         {
-          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
-          "doc_title": "Genel Bilgiler",
-          "doc_date": "2026-12-17",
-          "locator": "PDF s. 1",
-          "quote": "KAMU PERSONEL SEÇME SINAVI KPSS-2026/2 TERCİH KILAVUZU ADAYLARIN DİKKATİNE! 1) Adayların tercih işlemini tamamlamadan önce, tercih etmek istediği tüm kadro ve pozisyonların koşullarını dikkatle incelemeleri, koşullarını taşımadıkları kadro ve pozisyonlardan tercih yapmamaları son derece önemlidir. 2",
-          "doc_type": "pdf",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
           "doc_title": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
           "doc_date": "2026-12-17",
           "locator": "HTML içerik ¶4",
           "quote": "Adaylar tercihlerini, 17-24 Aralık 2026 tarihleri arasında yapabilecektir.",
           "doc_type": "html",
+          "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
+          "doc_title": "Genel Bilgiler",
+          "doc_date": "2026-12-17",
+          "locator": "PDF s. 1",
+          "quote": "KAMU PERSONEL SEÇME SINAVI KPSS-2026/2 TERCİH KILAVUZU ADAYLARIN DİKKATİNE! 1) Adayların tercih işlemini tamamlamadan önce, tercih etmek istediği tüm kadro ve pozisyonların koşullarını dikkatle incelemeleri, koşullarını taşımadıkları kadro ve pozisyonlardan tercih yapmamaları son derece önemlidir. 2",
+          "doc_type": "pdf",
           "publisher": "ÖSYM"
         },
         {
@@ -32603,7 +32602,7 @@
       "legacy_ids": [],
       "content_hash": "215a3d4d6add3cea",
       "first_seen_at": "2026-12-17T14:30:37Z",
-      "last_checked_at": "2026-12-30T10:02:01Z",
+      "last_checked_at": "2026-12-30T17:50:43Z",
       "last_changed_at": "2026-12-18T14:10:38Z",
       "change": "Değişti: priority: P1 → P3; decision: live → reject",
       "previous_values": {
@@ -33164,7 +33163,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-30T10:02:01Z",
+      "last_checked_at": "2026-12-30T17:50:43Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33406,7 +33405,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-30T10:02:01Z",
+      "last_checked_at": "2026-12-30T17:50:43Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33474,7 +33473,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-30T10:02:01Z",
+      "last_checked_at": "2026-12-30T17:50:43Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33542,7 +33541,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-30T10:02:01Z",
+      "last_checked_at": "2026-12-30T17:50:43Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33610,7 +33609,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-30T10:02:01Z",
+      "last_checked_at": "2026-12-30T17:50:43Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -61680,7 +61679,7 @@
         "doc_type": "html"
       },
       "seed": false,
-      "verified_at": "2026-12-30T10:02:01Z",
+      "verified_at": "2026-12-30T17:50:43Z",
       "status": "verified"
     },
     {
@@ -61697,7 +61696,7 @@
         "doc_type": "html"
       },
       "seed": false,
-      "verified_at": "2026-12-30T10:02:01Z",
+      "verified_at": "2026-12-30T17:50:43Z",
       "status": "verified"
     }
   ]
