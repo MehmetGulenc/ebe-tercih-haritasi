@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T22:30:18Z",
+  "updated_at": "2026-12-30T02:54:59Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-29T22:30:18Z",
+  "last_discovery_at": "2026-12-30T02:54:59Z",
   "critical_failure": false,
   "sources": [
     {
@@ -157,11 +157,11 @@
         "filtered": 1,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 185
+        "known_skipped": 196
       },
       "detail": {
-        "attempted": 13,
-        "ok": 13,
+        "attempted": 2,
+        "ok": 2,
         "failed": 0,
         "blocked": 0
       },
@@ -170,24 +170,31 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 37,
+        "skipped_old": 1,
         "skipped_unchanged": 4
       },
       "parse": {
-        "ok": 13,
+        "ok": 2,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 12,
-        "P3": 34,
+        "P2": 1,
+        "P3": 33,
         "duplicate": 1,
-        "new": 34,
-        "changed": 11
+        "new": 33,
+        "changed": 0
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [],
+      "errors": [
+        {
+          "stage": "budget",
+          "url": "https://www.osym.gov.tr/SinavGrubu/Menu/341",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
       "state": "ok"
     },
     {
@@ -197,44 +204,42 @@
       "scope": "ÖSYM genel duyurular",
       "critical": true,
       "discovery": {
-        "ok": true,
-        "links": 541,
-        "candidates": 173,
-        "filtered": 368,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 152
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 9,
-        "ok": 9,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 4,
-        "ok": 4,
+        "attempted": 0,
+        "ok": 0,
         "blocked": 0,
         "failed": 0,
         "skipped_old": 0,
-        "skipped_unchanged": 9
+        "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 13,
+        "ok": 0,
         "failed": 0
       },
       "results": {
-        "P0": 2,
+        "P0": 0,
         "P1": 0,
-        "P2": 3,
-        "P3": 16,
-        "duplicate": 10,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
         "new": 0,
-        "changed": 13
+        "changed": 0
       },
-      "zero_reason": null,
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
       "errors": [],
-      "state": "ok"
+      "state": "error"
     },
     {
       "id": "yhgm_duyurular",
@@ -243,61 +248,42 @@
       "scope": "YHGM duyurular (1-6. sayfa)",
       "critical": true,
       "discovery": {
-        "ok": true,
-        "links": 90,
-        "candidates": 79,
-        "filtered": 11,
-        "error": null,
-        "pages_ok": 6,
-        "known_skipped": 1
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 4,
-        "ok": 4,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 4,
-        "ok": 2,
+        "attempted": 0,
+        "ok": 0,
         "blocked": 0,
-        "failed": 2,
+        "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 6,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 2,
+        "P1": 0,
         "P2": 0,
-        "P3": 11,
+        "P3": 0,
         "duplicate": 0,
-        "new": 10,
-        "changed": 3
+        "new": 0,
+        "changed": 0
       },
-      "zero_reason": null,
-      "errors": [
-        {
-          "stage": "attachment",
-          "url": "https://dosyamerkez.saglik.gov.tr/Eklenti/56731/0/2026-yili-3-donem---ilk-defa-ve-yeniden-atanma-kurasi-ilan-metnipdf.pdf",
-          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
-        },
-        {
-          "stage": "attachment",
-          "url": "https://dosyamerkez.saglik.gov.tr/Eklenti/54356/0/aciktanatamakilavuzpdf.pdf",
-          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
-        },
-        {
-          "stage": "budget",
-          "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
-      "state": "partial"
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "errors": [],
+      "state": "error"
     },
     {
       "id": "saglik_is_ilanlari",
