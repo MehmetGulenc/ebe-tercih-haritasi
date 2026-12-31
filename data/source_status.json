@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T23:01:41Z",
+  "updated_at": "2026-12-31T03:45:41Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-30T23:01:41Z",
+  "last_discovery_at": "2026-12-31T03:45:41Z",
   "critical_failure": false,
   "sources": [
     {
@@ -29,14 +29,14 @@
       },
       "attachment": {
         "attempted": 2,
-        "ok": 2,
+        "ok": 1,
         "blocked": 0,
-        "failed": 0,
+        "failed": 1,
         "skipped_old": 0,
         "skipped_unchanged": 15
       },
       "parse": {
-        "ok": 9,
+        "ok": 8,
         "failed": 0
       },
       "results": {
@@ -49,8 +49,14 @@
         "changed": 10
       },
       "zero_reason": null,
-      "errors": [],
-      "state": "ok"
+      "errors": [
+        {
+          "stage": "attachment",
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-6aqtc2-29124432.pdf",
+          "error": "ağ hatası: RemoteDisconnected"
+        }
+      ],
+      "state": "partial"
     },
     {
       "id": "osym_kpss_duyurular",
@@ -65,7 +71,7 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 229
+        "known_skipped": 307
       },
       "detail": {
         "attempted": 20,
@@ -78,7 +84,7 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 1,
+        "skipped_old": 2,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -88,11 +94,11 @@
       "results": {
         "P0": 2,
         "P1": 0,
-        "P2": 7,
-        "P3": 36,
-        "duplicate": 8,
-        "new": 0,
-        "changed": 39
+        "P2": 3,
+        "P3": 71,
+        "duplicate": 9,
+        "new": 55,
+        "changed": 15
       },
       "zero_reason": null,
       "errors": [],
@@ -111,7 +117,7 @@
         "filtered": 17,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 69
+        "known_skipped": 100
       },
       "detail": {
         "attempted": 20,
@@ -120,11 +126,11 @@
         "blocked": 0
       },
       "attachment": {
-        "attempted": 8,
+        "attempted": 5,
         "ok": 5,
         "blocked": 0,
-        "failed": 3,
-        "skipped_old": 134,
+        "failed": 0,
+        "skipped_old": 111,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -134,31 +140,15 @@
       "results": {
         "P0": 1,
         "P1": 0,
-        "P2": 8,
-        "P3": 14,
-        "duplicate": 2,
-        "new": 7,
-        "changed": 16
+        "P2": 0,
+        "P3": 31,
+        "duplicate": 7,
+        "new": 25,
+        "changed": 7
       },
       "zero_reason": null,
-      "errors": [
-        {
-          "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2020/KPSS/TERCIH8/tablo3_16062020.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        },
-        {
-          "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2020/KPSS/TERCIH8/niteliklisans16062020.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        },
-        {
-          "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2020/KPSS/TERCIH8/kilavuz16062020.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        }
-      ],
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "osym_sayisal",
@@ -173,11 +163,11 @@
         "filtered": 1,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 80
+        "known_skipped": 89
       },
       "detail": {
-        "attempted": 2,
-        "ok": 2,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
@@ -186,31 +176,24 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 1,
+        "skipped_old": 63,
         "skipped_unchanged": 4
       },
       "parse": {
-        "ok": 2,
+        "ok": 20,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 2,
-        "P3": 5,
+        "P2": 20,
+        "P3": 16,
         "duplicate": 1,
-        "new": 5,
-        "changed": 1
+        "new": 16,
+        "changed": 19
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [
-        {
-          "stage": "budget",
-          "url": "https://www.osym.gov.tr/SinavGrubu/Menu/341",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
+      "errors": [],
       "state": "ok"
     },
     {
@@ -220,42 +203,55 @@
       "scope": "ÖSYM genel duyurular",
       "critical": true,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        "ok": true,
+        "links": 542,
+        "candidates": 174,
+        "filtered": 368,
+        "error": null,
+        "pages_ok": 1
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 2,
+        "ok": 2,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 2,
+        "ok": 1,
         "blocked": 0,
-        "failed": 0,
+        "failed": 1,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 3,
         "failed": 0
       },
       "results": {
-        "P0": 0,
+        "P0": 2,
         "P1": 0,
         "P2": 0,
         "P3": 0,
-        "duplicate": 0,
+        "duplicate": 2,
         "new": 0,
-        "changed": 0
+        "changed": 2
       },
-      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
-      "errors": [],
-      "state": "error"
+      "zero_reason": null,
+      "errors": [
+        {
+          "stage": "attachment",
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-6aqtc2-29124432.pdf",
+          "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        },
+        {
+          "stage": "budget",
+          "url": "https://www.osym.gov.tr/Duyurular/Index",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
+      "state": "partial"
     },
     {
       "id": "yhgm_duyurular",
