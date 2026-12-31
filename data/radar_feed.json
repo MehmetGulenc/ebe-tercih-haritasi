@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T11:42:10Z",
+  "updated_at": "2026-12-31T19:09:37Z",
   "date_fields": [
     "published_at",
     "event_date",
@@ -36,10 +36,10 @@
       "id": "ev-e2735aaadbab",
       "event_key": "kpss:2026/3:sb:tercih",
       "schema_version": 2,
-      "title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+      "title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
       "publisher": "ÖSYM",
       "source_id": "osym_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar-2",
+      "source_url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
       "urls": [
         "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
         "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
@@ -52,7 +52,7 @@
         "health_specific": true,
         "general_placement": false,
         "midwife_positions": 3239,
-        "ebe_mentioned": true,
+        "ebe_mentioned": false,
         "table_parsed": true,
         "attachment_blocked": false,
         "action_window": {
@@ -2078,21 +2078,21 @@
       },
       "evidence": [
         {
+          "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2026-12-29",
+          "locator": "HTML içerik ¶4",
+          "quote": "Adaylar tercihlerini, 30 Aralık 2026-7 Ocak 2027 tarihleri arasında yapabilecektir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        },
+        {
           "url": "https://dokuman.osym.gov.tr/web/2026/12/tablo-3-9q439x-29124654.pdf",
           "doc_title": "TABLO-3. 657 SAYILI DMK'NIN 4/B MADDESİ VE 663 SAYILI KHK'NIN 45/A MADDESİ UYARINCA ATAMA YAPILACAK SÖZLEŞMELİ PERSONEL POZİSYONLARI (LİSANS MEZUNLARI İÇİN)",
           "doc_date": "2026-12-29",
           "locator": "TABLO-3. 657 SAYILI DMK'NIN 4/B MADDESİ VE 663 SAYILI KHK'NIN 45/A MADDESİ UYARINCA ATAMA YAPILACAK SÖZLEŞMELİ PERSONEL POZİSYONLARI (LİSANS MEZUNLARI İÇİN) s. 1",
           "quote": "303010157 732076 ADANA SEYHAN İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE ADANA TAŞRA 1 4603",
           "doc_type": "pdf",
-          "publisher": "ÖSYM"
-        },
-        {
-          "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-20261230092040714",
-          "doc_title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2026-12-30",
-          "locator": "HTML içerik ¶4",
-          "quote": "Adaylar tercihlerini, 30 Aralık 2026-7 Ocak 2027 tarihleri arasında yapabilecektir.",
-          "doc_type": "html",
           "publisher": "ÖSYM"
         },
         {
@@ -2105,9 +2105,9 @@
           "publisher": "ÖSYM"
         },
         {
-          "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-20261230092040714",
           "doc_title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2026-12-29",
+          "doc_date": "2026-12-30",
           "locator": "HTML içerik ¶4",
           "quote": "Adaylar tercihlerini, 30 Aralık 2026-7 Ocak 2027 tarihleri arasında yapabilecektir.",
           "doc_type": "html",
@@ -2117,9 +2117,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "a500a00f34442508",
+      "content_hash": "f100dc0163a5962f",
       "first_seen_at": "2026-12-29T16:50:54Z",
-      "last_checked_at": "2026-12-31T11:42:10Z",
+      "last_checked_at": "2026-12-31T19:09:37Z",
       "last_changed_at": "2026-12-29T16:50:54Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2025/5: 805 EBE; bu dönem 3239 (+2434).",
       "priority": "P0",
@@ -2512,10 +2512,10 @@
       "id": "ev-e2735aaadbab",
       "event_key": "kpss:2026/3:sb:tercih",
       "schema_version": 2,
-      "title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+      "title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
       "publisher": "ÖSYM",
       "source_id": "osym_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar-2",
+      "source_url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
       "urls": [
         "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
         "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
@@ -2528,7 +2528,7 @@
         "health_specific": true,
         "general_placement": false,
         "midwife_positions": 3239,
-        "ebe_mentioned": true,
+        "ebe_mentioned": false,
         "table_parsed": true,
         "attachment_blocked": false,
         "action_window": {
@@ -4554,21 +4554,21 @@
       },
       "evidence": [
         {
+          "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2026-12-29",
+          "locator": "HTML içerik ¶4",
+          "quote": "Adaylar tercihlerini, 30 Aralık 2026-7 Ocak 2027 tarihleri arasında yapabilecektir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        },
+        {
           "url": "https://dokuman.osym.gov.tr/web/2026/12/tablo-3-9q439x-29124654.pdf",
           "doc_title": "TABLO-3. 657 SAYILI DMK'NIN 4/B MADDESİ VE 663 SAYILI KHK'NIN 45/A MADDESİ UYARINCA ATAMA YAPILACAK SÖZLEŞMELİ PERSONEL POZİSYONLARI (LİSANS MEZUNLARI İÇİN)",
           "doc_date": "2026-12-29",
           "locator": "TABLO-3. 657 SAYILI DMK'NIN 4/B MADDESİ VE 663 SAYILI KHK'NIN 45/A MADDESİ UYARINCA ATAMA YAPILACAK SÖZLEŞMELİ PERSONEL POZİSYONLARI (LİSANS MEZUNLARI İÇİN) s. 1",
           "quote": "303010157 732076 ADANA SEYHAN İLÇE SAĞLIK MÜDÜRLÜĞÜ EBE ADANA TAŞRA 1 4603",
           "doc_type": "pdf",
-          "publisher": "ÖSYM"
-        },
-        {
-          "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-20261230092040714",
-          "doc_title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2026-12-30",
-          "locator": "HTML içerik ¶4",
-          "quote": "Adaylar tercihlerini, 30 Aralık 2026-7 Ocak 2027 tarihleri arasında yapabilecektir.",
-          "doc_type": "html",
           "publisher": "ÖSYM"
         },
         {
@@ -4581,9 +4581,9 @@
           "publisher": "ÖSYM"
         },
         {
-          "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-20261230092040714",
           "doc_title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2026-12-29",
+          "doc_date": "2026-12-30",
           "locator": "HTML içerik ¶4",
           "quote": "Adaylar tercihlerini, 30 Aralık 2026-7 Ocak 2027 tarihleri arasında yapabilecektir.",
           "doc_type": "html",
@@ -4593,9 +4593,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "a500a00f34442508",
+      "content_hash": "f100dc0163a5962f",
       "first_seen_at": "2026-12-29T16:50:54Z",
-      "last_checked_at": "2026-12-31T11:42:10Z",
+      "last_checked_at": "2026-12-31T19:09:37Z",
       "last_changed_at": "2026-12-29T16:50:54Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2025/5: 805 EBE; bu dönem 3239 (+2434).",
       "priority": "P0",

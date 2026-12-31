@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T11:42:10Z",
+  "updated_at": "2026-12-31T19:09:37Z",
   "records": [
     {
       "id": "ev-dfa67c817d8a",
@@ -8,7 +8,7 @@
       "schema_version": 2,
       "title": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşların Kadro ve Pozisyonlarına Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
       "publisher": "ÖSYM",
-      "source_id": "osym_sayisal",
+      "source_id": "osym_duyurular",
       "source_url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarin-kadro-ve-pozisyonlarina-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
       "urls": [
         "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarin-kadro-ve-pozisyonlarina-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler"
@@ -67,7 +67,7 @@
       "legacy_ids": [],
       "content_hash": "d88ac8f8492b03a0",
       "first_seen_at": "2026-12-28T17:58:49Z",
-      "last_checked_at": "2026-12-31T11:42:10Z",
+      "last_checked_at": "2026-12-31T19:09:37Z",
       "last_changed_at": "2026-12-28T17:58:49Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -98,7 +98,7 @@
       "schema_version": 2,
       "title": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Sonuçları Açıklandı",
       "publisher": "ÖSYM",
-      "source_id": "osym_kpss_duyurular",
+      "source_id": "osym_duyurular",
       "source_url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-sonuclari-aciklandi",
       "urls": [
         "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-sonuclari-aciklandi"
@@ -148,7 +148,7 @@
       "legacy_ids": [],
       "content_hash": "e45e4c6cf0575901",
       "first_seen_at": "2026-12-28T17:58:49Z",
-      "last_checked_at": "2026-12-31T11:42:10Z",
+      "last_checked_at": "2026-12-31T19:09:37Z",
       "last_changed_at": "2026-12-28T17:58:49Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -239,7 +239,7 @@
       "legacy_ids": [],
       "content_hash": "d3386edf315a714b",
       "first_seen_at": "2026-12-24T22:17:01Z",
-      "last_checked_at": "2026-12-29T22:30:18Z",
+      "last_checked_at": "2026-12-31T19:09:37Z",
       "last_changed_at": "2026-12-24T22:17:01Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -32332,7 +32332,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-12-24T22:17:01Z",
-      "last_checked_at": "2026-12-29T22:30:18Z",
+      "last_checked_at": "2026-12-31T19:09:37Z",
       "last_changed_at": "2026-12-24T22:17:01Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -32400,7 +32400,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-12-24T22:17:01Z",
-      "last_checked_at": "2026-12-29T22:30:18Z",
+      "last_checked_at": "2026-12-31T19:09:37Z",
       "last_changed_at": "2026-12-24T22:17:01Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -32481,7 +32481,7 @@
       "legacy_ids": [],
       "content_hash": "289450d3135f11f1",
       "first_seen_at": "2026-12-24T22:17:01Z",
-      "last_checked_at": "2026-12-29T22:30:18Z",
+      "last_checked_at": "2026-12-31T19:09:37Z",
       "last_changed_at": "2026-12-24T22:17:01Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -32515,7 +32515,7 @@
       "schema_version": 2,
       "title": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_kilavuzlar",
+      "source_id": "osym_duyurular",
       "source_url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "urls": [
         "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
@@ -32548,8 +32548,7 @@
         "previous_target": null,
         "verified_source": true,
         "legacy": false,
-        "rows_sample": [],
-        "pdf_titles_page1": []
+        "rows_sample": []
       },
       "evidence": [
         {
@@ -32559,6 +32558,15 @@
           "locator": "PDF s. 20",
           "quote": "302012530 76328 EGE ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL EBE İZMİR BORNOVA - MERKEZ 10 4603",
           "doc_type": "pdf",
+          "publisher": "ÖSYM"
+        },
+        {
+          "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2026-12-17",
+          "locator": "HTML içerik ¶4",
+          "quote": "Adaylar tercihlerini, 17-24 Aralık 2026 tarihleri arasında yapabilecektir.",
+          "doc_type": "html",
           "publisher": "ÖSYM"
         },
         {
@@ -32580,15 +32588,6 @@
           "publisher": "ÖSYM"
         },
         {
-          "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2026-12-17",
-          "locator": "HTML içerik ¶4",
-          "quote": "Adaylar tercihlerini, 17-24 Aralık 2026 tarihleri arasında yapabilecektir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
-        {
           "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
           "doc_title": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
           "doc_date": "2026-12-17",
@@ -32603,7 +32602,7 @@
       "legacy_ids": [],
       "content_hash": "215a3d4d6add3cea",
       "first_seen_at": "2026-12-17T14:30:37Z",
-      "last_checked_at": "2026-12-31T11:42:10Z",
+      "last_checked_at": "2026-12-31T19:09:37Z",
       "last_changed_at": "2026-12-18T14:10:38Z",
       "change": "Değişti: priority: P1 → P3; decision: live → reject",
       "previous_values": {
@@ -33164,7 +33163,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-31T11:42:10Z",
+      "last_checked_at": "2026-12-31T19:09:37Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33406,7 +33405,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-31T11:42:10Z",
+      "last_checked_at": "2026-12-31T19:09:37Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33474,7 +33473,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-31T11:42:10Z",
+      "last_checked_at": "2026-12-31T19:09:37Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33542,7 +33541,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-31T11:42:10Z",
+      "last_checked_at": "2026-12-31T19:09:37Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33610,7 +33609,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-31T11:42:10Z",
+      "last_checked_at": "2026-12-31T19:09:37Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -61680,8 +61679,8 @@
         "doc_type": "html"
       },
       "seed": false,
-      "verified_at": "2026-12-31T03:45:41Z",
-      "status": "fetch_failed"
+      "verified_at": "2026-12-31T19:09:37Z",
+      "status": "verified"
     },
     {
       "kind": "amendment",
@@ -61697,8 +61696,8 @@
         "doc_type": "html"
       },
       "seed": false,
-      "verified_at": "2026-12-31T03:45:41Z",
-      "status": "fetch_failed"
+      "verified_at": "2026-12-31T19:09:37Z",
+      "status": "verified"
     }
   ]
 }
