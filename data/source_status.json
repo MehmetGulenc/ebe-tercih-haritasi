@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T03:45:41Z",
+  "updated_at": "2026-12-31T11:42:10Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2026-12-31T03:45:41Z",
+  "last_discovery_at": "2026-12-31T11:42:10Z",
   "critical_failure": false,
   "sources": [
     {
@@ -29,14 +29,14 @@
       },
       "attachment": {
         "attempted": 2,
-        "ok": 1,
+        "ok": 2,
         "blocked": 0,
-        "failed": 1,
+        "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 15
       },
       "parse": {
-        "ok": 8,
+        "ok": 9,
         "failed": 0
       },
       "results": {
@@ -49,14 +49,8 @@
         "changed": 10
       },
       "zero_reason": null,
-      "errors": [
-        {
-          "stage": "attachment",
-          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-6aqtc2-29124432.pdf",
-          "error": "ağ hatası: RemoteDisconnected"
-        }
-      ],
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "osym_kpss_duyurular",
@@ -71,7 +65,7 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 307
+        "known_skipped": 318
       },
       "detail": {
         "attempted": 20,
@@ -84,7 +78,7 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 2,
+        "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -94,11 +88,11 @@
       "results": {
         "P0": 2,
         "P1": 0,
-        "P2": 3,
-        "P3": 71,
-        "duplicate": 9,
-        "new": 55,
-        "changed": 15
+        "P2": 1,
+        "P3": 65,
+        "duplicate": 10,
+        "new": 57,
+        "changed": 5
       },
       "zero_reason": null,
       "errors": [],
@@ -142,9 +136,9 @@
         "P1": 0,
         "P2": 0,
         "P3": 31,
-        "duplicate": 7,
-        "new": 25,
-        "changed": 7
+        "duplicate": 8,
+        "new": 24,
+        "changed": 8
       },
       "zero_reason": null,
       "errors": [],
@@ -163,11 +157,11 @@
         "filtered": 1,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 89
+        "known_skipped": 196
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 2,
+        "ok": 2,
         "failed": 0,
         "blocked": 0
       },
@@ -176,21 +170,21 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 63,
+        "skipped_old": 1,
         "skipped_unchanged": 4
       },
       "parse": {
-        "ok": 20,
+        "ok": 2,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 20,
-        "P3": 16,
+        "P2": 1,
+        "P3": 34,
         "duplicate": 1,
-        "new": 16,
-        "changed": 19
+        "new": 34,
+        "changed": 0
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -514,7 +508,18 @@
         "changed": 0
       },
       "zero_reason": null,
-      "errors": [],
+      "errors": [
+        {
+          "stage": "legal_reference",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2015/02/20150211-11.htm",
+          "error": "ağ hatası: gaierror"
+        },
+        {
+          "stage": "legal_reference",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2019/02/20190209-10.htm",
+          "error": "ağ hatası: gaierror"
+        }
+      ],
       "state": null
     },
     {
