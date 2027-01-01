@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T07:44:53Z",
+  "updated_at": "2027-01-01T16:11:08Z",
   "date_fields": [
     "published_at",
     "event_date",
@@ -15,10 +15,10 @@
     "P0": 1,
     "P1": 4,
     "P2": 342,
-    "P3": 507
+    "P3": 613
   },
   "verified_count": 5,
-  "rejected_total": 507,
+  "rejected_total": 613,
   "rejection_breakdown": {
     "hastane_routine_progress": 1,
     "vatandas_hizmeti_istihdam_degil": 5,
@@ -2120,7 +2120,7 @@
       "legacy_ids": [],
       "content_hash": "a500a00f34442508",
       "first_seen_at": "2026-12-29T16:50:54Z",
-      "last_checked_at": "2027-01-01T07:44:53Z",
+      "last_checked_at": "2027-01-01T16:11:08Z",
       "last_changed_at": "2026-12-29T16:50:54Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2025/5: 805 EBE; bu dönem 3239 (+2434).",
       "priority": "P0",
@@ -2154,7 +2154,7 @@
       "schema_version": 2,
       "title": "Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı.",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik",
+      "source_id": "saglik_is_ilanlari",
       "source_url": "https://yhgm.saglik.gov.tr/TR-129546/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-29061-sozlesmeli-personel-alim-ilani.html",
       "urls": [
         "https://yhgm.saglik.gov.tr/TR-129546/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-29061-sozlesmeli-personel-alim-ilani.html"
@@ -2199,9 +2199,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "84b2eee09d5abb9c",
+      "content_hash": "6f9ba03e07817d26",
       "first_seen_at": "2026-12-29T22:30:18Z",
-      "last_checked_at": "2027-01-01T00:50:29Z",
+      "last_checked_at": "2027-01-01T16:11:08Z",
       "last_changed_at": "2026-12-29T22:30:18Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P1",
@@ -2289,9 +2289,9 @@
       "legacy_ids": [
         "arch-2026-38bin"
       ],
-      "content_hash": "2b861ba8fb38805a",
+      "content_hash": "d6dcbc2e9481ebcb",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-01T00:50:29Z",
+      "last_checked_at": "2027-01-01T16:11:08Z",
       "last_changed_at": "2026-12-16T09:54:49Z",
       "change": "Değişti: published_at: None → 2026-12-16; event_date: None → 2026-12-16",
       "previous_values": {
@@ -4596,7 +4596,7 @@
       "legacy_ids": [],
       "content_hash": "a500a00f34442508",
       "first_seen_at": "2026-12-29T16:50:54Z",
-      "last_checked_at": "2027-01-01T07:44:53Z",
+      "last_checked_at": "2027-01-01T16:11:08Z",
       "last_changed_at": "2026-12-29T16:50:54Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2025/5: 805 EBE; bu dönem 3239 (+2434).",
       "priority": "P0",
@@ -4630,7 +4630,7 @@
       "schema_version": 2,
       "title": "Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı.",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik",
+      "source_id": "saglik_is_ilanlari",
       "source_url": "https://yhgm.saglik.gov.tr/TR-129546/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-29061-sozlesmeli-personel-alim-ilani.html",
       "urls": [
         "https://yhgm.saglik.gov.tr/TR-129546/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-29061-sozlesmeli-personel-alim-ilani.html"
@@ -4675,9 +4675,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "84b2eee09d5abb9c",
+      "content_hash": "6f9ba03e07817d26",
       "first_seen_at": "2026-12-29T22:30:18Z",
-      "last_checked_at": "2027-01-01T00:50:29Z",
+      "last_checked_at": "2027-01-01T16:11:08Z",
       "last_changed_at": "2026-12-29T22:30:18Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P1",
@@ -4765,9 +4765,9 @@
       "legacy_ids": [
         "arch-2026-38bin"
       ],
-      "content_hash": "2b861ba8fb38805a",
+      "content_hash": "d6dcbc2e9481ebcb",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-01T00:50:29Z",
+      "last_checked_at": "2027-01-01T16:11:08Z",
       "last_changed_at": "2026-12-16T09:54:49Z",
       "change": "Değişti: published_at: None → 2026-12-16; event_date: None → 2026-12-16",
       "previous_values": {
