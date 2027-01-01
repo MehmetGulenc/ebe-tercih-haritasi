@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T19:09:37Z",
+  "updated_at": "2027-01-01T00:50:29Z",
   "date_fields": [
     "published_at",
     "event_date",
@@ -15,18 +15,18 @@
     "P0": 1,
     "P1": 4,
     "P2": 342,
-    "P3": 522
+    "P3": 563
   },
   "verified_count": 5,
-  "rejected_total": 522,
+  "rejected_total": 563,
   "rejection_breakdown": {
     "hastane_routine_progress": 1,
     "vatandas_hizmeti_istihdam_degil": 5,
     "yururlukten_kaldirilmis": 1,
-    "hekim_eczaci_surecleri": 60,
-    "saglik_disi_yerlestirme": 82,
+    "hekim_eczaci_surecleri": 63,
+    "saglik_disi_yerlestirme": 81,
     "genel_yerlestirmede_ebe_pozisyonu_yok": 1,
-    "ebe_istihdamiyla_ilgisiz": 225,
+    "ebe_istihdamiyla_ilgisiz": 223,
     "ebe_unvani_bulunmadi": 7,
     "rutin_insaat_ilerlemesi": 1,
     "diger_sinav": 24
@@ -36,10 +36,10 @@
       "id": "ev-e2735aaadbab",
       "event_key": "kpss:2026/3:sb:tercih",
       "schema_version": 2,
-      "title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar-2",
       "urls": [
         "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
         "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
@@ -52,7 +52,7 @@
         "health_specific": true,
         "general_placement": false,
         "midwife_positions": 3239,
-        "ebe_mentioned": false,
+        "ebe_mentioned": true,
         "table_parsed": true,
         "attachment_blocked": false,
         "action_window": {
@@ -2074,18 +2074,10 @@
             "line": "303015491 4571 T.C. SAĞLIK BAKANLIĞI KARGI AHMET HAMDİ AKPINAR İLÇE DEVLET HASTANESİ EBE ÇORUM TAŞRA 1 4603",
             "positions": 1
           }
-        ]
+        ],
+        "pdf_titles_page1": []
       },
       "evidence": [
-        {
-          "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2026-12-29",
-          "locator": "HTML içerik ¶4",
-          "quote": "Adaylar tercihlerini, 30 Aralık 2026-7 Ocak 2027 tarihleri arasında yapabilecektir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
         {
           "url": "https://dokuman.osym.gov.tr/web/2026/12/tablo-3-9q439x-29124654.pdf",
           "doc_title": "TABLO-3. 657 SAYILI DMK'NIN 4/B MADDESİ VE 663 SAYILI KHK'NIN 45/A MADDESİ UYARINCA ATAMA YAPILACAK SÖZLEŞMELİ PERSONEL POZİSYONLARI (LİSANS MEZUNLARI İÇİN)",
@@ -2105,6 +2097,15 @@
           "publisher": "ÖSYM"
         },
         {
+          "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2026-12-29",
+          "locator": "HTML içerik ¶4",
+          "quote": "Adaylar tercihlerini, 30 Aralık 2026-7 Ocak 2027 tarihleri arasında yapabilecektir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        },
+        {
           "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-20261230092040714",
           "doc_title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
           "doc_date": "2026-12-30",
@@ -2117,9 +2118,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "f100dc0163a5962f",
+      "content_hash": "a500a00f34442508",
       "first_seen_at": "2026-12-29T16:50:54Z",
-      "last_checked_at": "2026-12-31T19:09:37Z",
+      "last_checked_at": "2027-01-01T00:50:29Z",
       "last_changed_at": "2026-12-29T16:50:54Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2025/5: 805 EBE; bu dönem 3239 (+2434).",
       "priority": "P0",
@@ -2151,9 +2152,9 @@
       "id": "ev-f7c2f3e7f353",
       "event_key": "hiring:29061",
       "schema_version": 2,
-      "title": "Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı",
-      "publisher": "Sağlık Bakanlığı YHGM",
-      "source_id": "yhgm_duyurular",
+      "title": "Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı.",
+      "publisher": "T.C. Sağlık Bakanlığı",
+      "source_id": "saglik",
       "source_url": "https://yhgm.saglik.gov.tr/TR-129546/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-29061-sozlesmeli-personel-alim-ilani.html",
       "urls": [
         "https://yhgm.saglik.gov.tr/TR-129546/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-29061-sozlesmeli-personel-alim-ilani.html"
@@ -2187,22 +2188,21 @@
       "evidence": [
         {
           "url": "https://yhgm.saglik.gov.tr/TR-129546/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-29061-sozlesmeli-personel-alim-ilani.html",
-          "doc_title": "Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı",
+          "doc_title": "Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı.",
           "doc_date": "2026-12-29",
           "locator": "HTML içerik ¶1",
           "quote": "Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı",
           "doc_type": "html",
-          "publisher": "Sağlık Bakanlığı YHGM"
+          "publisher": "T.C. Sağlık Bakanlığı"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "65ab894d6cf45a14",
+      "content_hash": "84b2eee09d5abb9c",
       "first_seen_at": "2026-12-29T22:30:18Z",
-      "last_checked_at": "2026-12-29T22:30:18Z",
+      "last_checked_at": "2027-01-01T00:50:29Z",
       "last_changed_at": "2026-12-29T22:30:18Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P1",
       "decision": "live",
@@ -2289,9 +2289,9 @@
       "legacy_ids": [
         "arch-2026-38bin"
       ],
-      "content_hash": "748511aabce1c7bc",
+      "content_hash": "2b861ba8fb38805a",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-29T22:30:18Z",
+      "last_checked_at": "2027-01-01T00:50:29Z",
       "last_changed_at": "2026-12-16T09:54:49Z",
       "change": "Değişti: published_at: None → 2026-12-16; event_date: None → 2026-12-16",
       "previous_values": {
@@ -2512,10 +2512,10 @@
       "id": "ev-e2735aaadbab",
       "event_key": "kpss:2026/3:sb:tercih",
       "schema_version": 2,
-      "title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "publisher": "ÖSYM",
-      "source_id": "osym_duyurular",
-      "source_url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source_id": "osym_kilavuzlar",
+      "source_url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar-2",
       "urls": [
         "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
         "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
@@ -2528,7 +2528,7 @@
         "health_specific": true,
         "general_placement": false,
         "midwife_positions": 3239,
-        "ebe_mentioned": false,
+        "ebe_mentioned": true,
         "table_parsed": true,
         "attachment_blocked": false,
         "action_window": {
@@ -4550,18 +4550,10 @@
             "line": "303015491 4571 T.C. SAĞLIK BAKANLIĞI KARGI AHMET HAMDİ AKPINAR İLÇE DEVLET HASTANESİ EBE ÇORUM TAŞRA 1 4603",
             "positions": 1
           }
-        ]
+        ],
+        "pdf_titles_page1": []
       },
       "evidence": [
-        {
-          "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-          "doc_title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-          "doc_date": "2026-12-29",
-          "locator": "HTML içerik ¶4",
-          "quote": "Adaylar tercihlerini, 30 Aralık 2026-7 Ocak 2027 tarihleri arasında yapabilecektir.",
-          "doc_type": "html",
-          "publisher": "ÖSYM"
-        },
         {
           "url": "https://dokuman.osym.gov.tr/web/2026/12/tablo-3-9q439x-29124654.pdf",
           "doc_title": "TABLO-3. 657 SAYILI DMK'NIN 4/B MADDESİ VE 663 SAYILI KHK'NIN 45/A MADDESİ UYARINCA ATAMA YAPILACAK SÖZLEŞMELİ PERSONEL POZİSYONLARI (LİSANS MEZUNLARI İÇİN)",
@@ -4581,6 +4573,15 @@
           "publisher": "ÖSYM"
         },
         {
+          "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+          "doc_title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+          "doc_date": "2026-12-29",
+          "locator": "HTML içerik ¶4",
+          "quote": "Adaylar tercihlerini, 30 Aralık 2026-7 Ocak 2027 tarihleri arasında yapabilecektir.",
+          "doc_type": "html",
+          "publisher": "ÖSYM"
+        },
+        {
           "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-20261230092040714",
           "doc_title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
           "doc_date": "2026-12-30",
@@ -4593,9 +4594,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "f100dc0163a5962f",
+      "content_hash": "a500a00f34442508",
       "first_seen_at": "2026-12-29T16:50:54Z",
-      "last_checked_at": "2026-12-31T19:09:37Z",
+      "last_checked_at": "2027-01-01T00:50:29Z",
       "last_changed_at": "2026-12-29T16:50:54Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2025/5: 805 EBE; bu dönem 3239 (+2434).",
       "priority": "P0",
@@ -4627,9 +4628,9 @@
       "id": "ev-f7c2f3e7f353",
       "event_key": "hiring:29061",
       "schema_version": 2,
-      "title": "Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı",
-      "publisher": "Sağlık Bakanlığı YHGM",
-      "source_id": "yhgm_duyurular",
+      "title": "Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı.",
+      "publisher": "T.C. Sağlık Bakanlığı",
+      "source_id": "saglik",
       "source_url": "https://yhgm.saglik.gov.tr/TR-129546/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-29061-sozlesmeli-personel-alim-ilani.html",
       "urls": [
         "https://yhgm.saglik.gov.tr/TR-129546/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-29061-sozlesmeli-personel-alim-ilani.html"
@@ -4663,22 +4664,21 @@
       "evidence": [
         {
           "url": "https://yhgm.saglik.gov.tr/TR-129546/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-29061-sozlesmeli-personel-alim-ilani.html",
-          "doc_title": "Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı",
+          "doc_title": "Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı.",
           "doc_date": "2026-12-29",
           "locator": "HTML içerik ¶1",
           "quote": "Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı",
           "doc_type": "html",
-          "publisher": "Sağlık Bakanlığı YHGM"
+          "publisher": "T.C. Sağlık Bakanlığı"
         }
       ],
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "65ab894d6cf45a14",
+      "content_hash": "84b2eee09d5abb9c",
       "first_seen_at": "2026-12-29T22:30:18Z",
-      "last_checked_at": "2026-12-29T22:30:18Z",
+      "last_checked_at": "2027-01-01T00:50:29Z",
       "last_changed_at": "2026-12-29T22:30:18Z",
-      "previous_values": null,
       "change": "İlk kez tespit edildi.",
       "priority": "P1",
       "decision": "live",
@@ -4765,9 +4765,9 @@
       "legacy_ids": [
         "arch-2026-38bin"
       ],
-      "content_hash": "748511aabce1c7bc",
+      "content_hash": "2b861ba8fb38805a",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-29T22:30:18Z",
+      "last_checked_at": "2027-01-01T00:50:29Z",
       "last_changed_at": "2026-12-16T09:54:49Z",
       "change": "Değişti: published_at: None → 2026-12-16; event_date: None → 2026-12-16",
       "previous_values": {
