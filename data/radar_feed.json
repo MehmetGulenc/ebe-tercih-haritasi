@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T00:50:29Z",
+  "updated_at": "2027-01-01T07:44:53Z",
   "date_fields": [
     "published_at",
     "event_date",
@@ -15,10 +15,10 @@
     "P0": 1,
     "P1": 4,
     "P2": 342,
-    "P3": 563
+    "P3": 507
   },
   "verified_count": 5,
-  "rejected_total": 563,
+  "rejected_total": 507,
   "rejection_breakdown": {
     "hastane_routine_progress": 1,
     "vatandas_hizmeti_istihdam_degil": 5,
@@ -2120,7 +2120,7 @@
       "legacy_ids": [],
       "content_hash": "a500a00f34442508",
       "first_seen_at": "2026-12-29T16:50:54Z",
-      "last_checked_at": "2027-01-01T00:50:29Z",
+      "last_checked_at": "2027-01-01T07:44:53Z",
       "last_changed_at": "2026-12-29T16:50:54Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2025/5: 805 EBE; bu dönem 3239 (+2434).",
       "priority": "P0",
@@ -4596,7 +4596,7 @@
       "legacy_ids": [],
       "content_hash": "a500a00f34442508",
       "first_seen_at": "2026-12-29T16:50:54Z",
-      "last_checked_at": "2027-01-01T00:50:29Z",
+      "last_checked_at": "2027-01-01T07:44:53Z",
       "last_changed_at": "2026-12-29T16:50:54Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2025/5: 805 EBE; bu dönem 3239 (+2434).",
       "priority": "P0",

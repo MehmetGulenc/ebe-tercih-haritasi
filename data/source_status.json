@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T00:50:29Z",
+  "updated_at": "2027-01-01T07:44:53Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2027-01-01T00:50:29Z",
+  "last_discovery_at": "2027-01-01T07:44:53Z",
   "critical_failure": false,
   "sources": [
     {
@@ -64,7 +64,7 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 285
+        "known_skipped": 310
       },
       "detail": {
         "attempted": 20,
@@ -77,7 +77,7 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 11,
+        "skipped_old": 3,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -87,11 +87,11 @@
       "results": {
         "P0": 2,
         "P1": 0,
-        "P2": 8,
-        "P3": 23,
+        "P2": 6,
+        "P3": 62,
         "duplicate": 2,
-        "new": 1,
-        "changed": 31
+        "new": 56,
+        "changed": 13
       },
       "zero_reason": null,
       "errors": [],
@@ -110,7 +110,7 @@
         "filtered": 17,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 86
+        "known_skipped": 91
       },
       "detail": {
         "attempted": 20,
@@ -123,7 +123,7 @@
         "ok": 5,
         "blocked": 0,
         "failed": 3,
-        "skipped_old": 148,
+        "skipped_old": 139,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -133,27 +133,27 @@
       "results": {
         "P0": 1,
         "P1": 0,
-        "P2": 6,
-        "P3": 19,
-        "duplicate": 2,
-        "new": 18,
-        "changed": 8
+        "P2": 3,
+        "P3": 25,
+        "duplicate": 7,
+        "new": 19,
+        "changed": 10
       },
       "zero_reason": null,
       "errors": [
         {
           "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2018/KPSS/TERCIH5/TABLO3_31052018.pdf",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2016/KPSS/TERCIH3/Tablo-3_11042016.pdf",
           "error": "resmî olmayan veya https olmayan adres"
         },
         {
           "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2018/KPSS/TERCIH5/NitelikLsn_31052018.pdf",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2016/KPSS/TERCIH3/LISANSMEZUNLARIICINNITELIKKODLARI11042016.pdf",
           "error": "resmî olmayan veya https olmayan adres"
         },
         {
           "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2018/KPSS/TERCIH5/TKILAVUZ31052018.pdf",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2016/KPSS/TERCIH3/2016-3KPSSTERCIHKILAVUZU11042016.pdf",
           "error": "resmî olmayan veya https olmayan adres"
         }
       ],
@@ -172,11 +172,11 @@
         "filtered": 1,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 112
+        "known_skipped": 142
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 16,
+        "ok": 16,
         "failed": 0,
         "blocked": 0
       },
@@ -185,24 +185,31 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 55,
+        "skipped_old": 27,
         "skipped_unchanged": 4
       },
       "parse": {
-        "ok": 20,
+        "ok": 16,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 20,
-        "P3": 20,
+        "P2": 16,
+        "P3": 25,
         "duplicate": 0,
-        "new": 20,
-        "changed": 20
+        "new": 25,
+        "changed": 16
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
-      "errors": [],
+      "errors": [
+        {
+          "stage": "budget",
+          "url": "https://www.osym.gov.tr/SinavGrubu/Menu/341",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
       "state": "ok"
     },
     {
@@ -212,12 +219,11 @@
       "scope": "ÖSYM genel duyurular",
       "critical": true,
       "discovery": {
-        "ok": true,
-        "links": 5,
-        "candidates": 4,
-        "filtered": 1,
-        "error": null,
-        "pages_ok": 1
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
         "attempted": 0,
@@ -241,14 +247,14 @@
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 4,
-        "duplicate": 1,
-        "new": 3,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
         "changed": 0
       },
-      "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
       "errors": [],
-      "state": "ok"
+      "state": "error"
     },
     {
       "id": "yhgm_duyurular",
@@ -257,44 +263,42 @@
       "scope": "YHGM duyurular (1-6. sayfa)",
       "critical": true,
       "discovery": {
-        "ok": true,
-        "links": 90,
-        "candidates": 79,
-        "filtered": 11,
-        "error": null,
-        "pages_ok": 6,
-        "known_skipped": 6
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 7,
-        "ok": 7,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 7,
-        "ok": 7,
+        "attempted": 0,
+        "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 6,
+        "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 14,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 2,
+        "P1": 0,
         "P2": 0,
-        "P3": 71,
-        "duplicate": 5,
-        "new": 61,
-        "changed": 7
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
       },
-      "zero_reason": null,
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
       "errors": [],
-      "state": "ok"
+      "state": "error"
     },
     {
       "id": "saglik_is_ilanlari",
@@ -303,44 +307,42 @@
       "scope": "Bakanlık iş ilanları",
       "critical": false,
       "discovery": {
-        "ok": true,
-        "links": 1019,
-        "candidates": 566,
-        "filtered": 453,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 4
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 2,
-        "ok": 2,
+        "attempted": 0,
+        "ok": 0,
         "blocked": 0,
         "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 22,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 1,
-        "P2": 14,
-        "P3": 58,
-        "duplicate": 6,
-        "new": 53,
-        "changed": 14
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
       },
-      "zero_reason": null,
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
       "errors": [],
-      "state": "ok"
+      "state": "error"
     },
     {
       "id": "saglik",
@@ -349,51 +351,42 @@
       "scope": "Bakanlık ana sayfa bağlantıları (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": true,
-        "links": 1019,
-        "candidates": 566,
-        "filtered": 453,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 40
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 13,
-        "ok": 13,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 2,
-        "ok": 2,
+        "attempted": 0,
+        "ok": 0,
         "blocked": 0,
         "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 15,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 1,
-        "P2": 7,
-        "P3": 5,
-        "duplicate": 13,
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
         "new": 0,
         "changed": 0
       },
-      "zero_reason": null,
-      "errors": [
-        {
-          "stage": "budget",
-          "url": "https://www.saglik.gov.tr/",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
-      "state": "ok"
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "errors": [],
+      "state": "error"
     },
     {
       "id": "sygm",
