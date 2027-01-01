@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T16:11:08Z",
+  "updated_at": "2027-01-01T22:22:23Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2027-01-01T16:11:08Z",
+  "last_discovery_at": "2027-01-01T22:22:23Z",
   "critical_failure": false,
   "sources": [
     {
@@ -64,7 +64,7 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 315
+        "known_skipped": 7
       },
       "detail": {
         "attempted": 20,
@@ -77,7 +77,7 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 0,
+        "skipped_old": 1,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -87,11 +87,11 @@
       "results": {
         "P0": 2,
         "P1": 0,
-        "P2": 1,
-        "P3": 67,
-        "duplicate": 4,
-        "new": 59,
-        "changed": 10
+        "P2": 13,
+        "P3": 39,
+        "duplicate": 2,
+        "new": 0,
+        "changed": 53
       },
       "zero_reason": null,
       "errors": [],
@@ -110,7 +110,7 @@
         "filtered": 17,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 94
+        "known_skipped": 54
       },
       "detail": {
         "attempted": 20,
@@ -119,12 +119,12 @@
         "blocked": 0
       },
       "attachment": {
-        "attempted": 8,
+        "attempted": 5,
         "ok": 5,
         "blocked": 0,
-        "failed": 3,
-        "skipped_old": 134,
-        "skipped_unchanged": 0
+        "failed": 0,
+        "skipped_old": 91,
+        "skipped_unchanged": 10
       },
       "parse": {
         "ok": 25,
@@ -133,31 +133,15 @@
       "results": {
         "P0": 1,
         "P1": 0,
-        "P2": 3,
-        "P3": 26,
-        "duplicate": 8,
-        "new": 19,
-        "changed": 11
+        "P2": 5,
+        "P3": 32,
+        "duplicate": 2,
+        "new": 8,
+        "changed": 30
       },
       "zero_reason": null,
-      "errors": [
-        {
-          "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2015/KPSS/Tercih3/Tablo3A_LisansMerkeziYonetimButcesi.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        },
-        {
-          "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2015/KPSS/Tercih3/Tablo3B_LisansDonerSermaye.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        },
-        {
-          "stage": "attachment",
-          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2015/KPSS/Tercih3/LisansMezunlariIcinNitelikKodlari.pdf",
-          "error": "resmî olmayan veya https olmayan adres"
-        }
-      ],
-      "state": "partial"
+      "errors": [],
+      "state": "ok"
     },
     {
       "id": "osym_sayisal",
@@ -171,8 +155,7 @@
         "candidates": 231,
         "filtered": 1,
         "error": null,
-        "pages_ok": 1,
-        "known_skipped": 166
+        "pages_ok": 1
       },
       "detail": {
         "attempted": 20,
@@ -185,8 +168,8 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 33,
-        "skipped_unchanged": 4
+        "skipped_old": 68,
+        "skipped_unchanged": 8
       },
       "parse": {
         "ok": 20,
@@ -196,10 +179,10 @@
         "P0": 0,
         "P1": 0,
         "P2": 20,
-        "P3": 28,
+        "P3": 4,
         "duplicate": 0,
-        "new": 28,
-        "changed": 20
+        "new": 0,
+        "changed": 24
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -263,34 +246,34 @@
         "filtered": 11,
         "error": null,
         "pages_ok": 6,
-        "known_skipped": 6
+        "known_skipped": 5
       },
       "detail": {
-        "attempted": 7,
-        "ok": 7,
+        "attempted": 8,
+        "ok": 8,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 7,
-        "ok": 7,
+        "attempted": 4,
+        "ok": 4,
         "blocked": 0,
         "failed": 0,
         "skipped_old": 6,
-        "skipped_unchanged": 0
+        "skipped_unchanged": 3
       },
       "parse": {
-        "ok": 14,
+        "ok": 12,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 2,
-        "P2": 0,
+        "P2": 1,
         "P3": 71,
         "duplicate": 5,
         "new": 61,
-        "changed": 7
+        "changed": 8
       },
       "zero_reason": null,
       "errors": [],
@@ -312,8 +295,8 @@
         "known_skipped": 2
       },
       "detail": {
-        "attempted": 11,
-        "ok": 11,
+        "attempted": 15,
+        "ok": 15,
         "failed": 0,
         "blocked": 0
       },
@@ -326,17 +309,17 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 13,
+        "ok": 17,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 1,
-        "P2": 6,
-        "P3": 41,
-        "duplicate": 4,
-        "new": 39,
-        "changed": 5
+        "P2": 9,
+        "P3": 46,
+        "duplicate": 5,
+        "new": 42,
+        "changed": 9
       },
       "zero_reason": null,
       "errors": [
