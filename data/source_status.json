@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T16:41:24Z",
+  "updated_at": "2027-01-02T21:17:35Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2027-01-02T16:41:24Z",
+  "last_discovery_at": "2027-01-02T21:17:35Z",
   "critical_failure": false,
   "sources": [
     {
@@ -64,7 +64,7 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 315
+        "known_skipped": 314
       },
       "detail": {
         "attempted": 20,
@@ -88,10 +88,10 @@
         "P0": 2,
         "P1": 0,
         "P2": 1,
-        "P3": 67,
+        "P3": 68,
         "duplicate": 4,
         "new": 59,
-        "changed": 10
+        "changed": 11
       },
       "zero_reason": null,
       "errors": [],
@@ -110,7 +110,7 @@
         "filtered": 17,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 99
+        "known_skipped": 98
       },
       "detail": {
         "attempted": 20,
@@ -119,11 +119,11 @@
         "blocked": 0
       },
       "attachment": {
-        "attempted": 5,
+        "attempted": 6,
         "ok": 4,
         "blocked": 0,
-        "failed": 1,
-        "skipped_old": 114,
+        "failed": 2,
+        "skipped_old": 113,
         "skipped_unchanged": 0
       },
       "parse": {
@@ -133,18 +133,23 @@
       "results": {
         "P0": 1,
         "P1": 0,
-        "P2": 0,
-        "P3": 31,
+        "P2": 1,
+        "P3": 30,
         "duplicate": 8,
-        "new": 24,
-        "changed": 8
+        "new": 23,
+        "changed": 9
       },
       "zero_reason": null,
       "errors": [
         {
           "stage": "attachment",
           "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
-          "error": "ağ hatası: RemoteDisconnected"
+          "error": "ağ hatası: TimeoutError"
+        },
+        {
+          "stage": "attachment",
+          "url": "http://dokuman.osym.gov.tr/pdfdokuman/2014/KPSS/2014KPSS3TERCIHKILAVUZ05032014.pdf",
+          "error": "resmî olmayan veya https olmayan adres"
         }
       ],
       "state": "partial"
@@ -162,11 +167,11 @@
         "filtered": 1,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 196
+        "known_skipped": 192
       },
       "detail": {
-        "attempted": 2,
-        "ok": 2,
+        "attempted": 6,
+        "ok": 6,
         "failed": 0,
         "blocked": 0
       },
@@ -179,17 +184,17 @@
         "skipped_unchanged": 4
       },
       "parse": {
-        "ok": 2,
+        "ok": 6,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 1,
+        "P2": 5,
         "P3": 34,
         "duplicate": 0,
         "new": 34,
-        "changed": 1
+        "changed": 5
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -302,8 +307,8 @@
         "known_skipped": 4
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 19,
+        "ok": 19,
         "failed": 0,
         "blocked": 0
       },
@@ -316,20 +321,27 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 22,
+        "ok": 21,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 1,
-        "P2": 14,
+        "P2": 13,
         "P3": 58,
         "duplicate": 6,
         "new": 53,
-        "changed": 14
+        "changed": 13
       },
       "zero_reason": null,
-      "errors": [],
+      "errors": [
+        {
+          "stage": "budget",
+          "url": "https://www.saglik.gov.tr/is-ilanlari/",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
       "state": "ok"
     },
     {
@@ -339,63 +351,16 @@
       "scope": "Bakanlık ana sayfa bağlantıları (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": true,
-        "links": 1019,
-        "candidates": 566,
-        "filtered": 453,
-        "error": null,
-        "pages_ok": 1,
-        "known_skipped": 57
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 0,
+        "ok": 0,
         "failed": 0,
-        "blocked": 0
-      },
-      "attachment": {
-        "attempted": 2,
-        "ok": 2,
-        "blocked": 0,
-        "failed": 0,
-        "skipped_old": 0,
-        "skipped_unchanged": 0
-      },
-      "parse": {
-        "ok": 22,
-        "failed": 0
-      },
-      "results": {
-        "P0": 0,
-        "P1": 1,
-        "P2": 14,
-        "P3": 5,
-        "duplicate": 20,
-        "new": 0,
-        "changed": 0
-      },
-      "zero_reason": null,
-      "errors": [],
-      "state": "ok"
-    },
-    {
-      "id": "sygm",
-      "url": "https://sygm.saglik.gov.tr/",
-      "publisher": "Sağlık Bakanlığı SYGM",
-      "scope": "Sağlık yatırımları (yalnız keşif)",
-      "critical": false,
-      "discovery": {
-        "ok": true,
-        "links": 51,
-        "candidates": 36,
-        "filtered": 15,
-        "error": null,
-        "pages_ok": 1
-      },
-      "detail": {
-        "attempted": 7,
-        "ok": 6,
-        "failed": 1,
         "blocked": 0
       },
       "attachment": {
@@ -407,33 +372,65 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 6,
+        "ok": 0,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 1,
-        "P2": 4,
-        "P3": 28,
-        "duplicate": 1,
-        "new": 26,
-        "changed": 6
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
       },
-      "zero_reason": null,
-      "errors": [
-        {
-          "stage": "detail",
-          "url": "https://sygm.saglik.gov.tr/TR-33027/saglik-yatirimlari-atlasi.html",
-          "error": "ağ hatası: TimeoutError"
-        },
-        {
-          "stage": "budget",
-          "url": "https://sygm.saglik.gov.tr/",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
-      "state": "partial"
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "errors": [],
+      "state": "error"
+    },
+    {
+      "id": "sygm",
+      "url": "https://sygm.saglik.gov.tr/",
+      "publisher": "Sağlık Bakanlığı SYGM",
+      "scope": "Sağlık yatırımları (yalnız keşif)",
+      "critical": false,
+      "discovery": {
+        "ok": false,
+        "links": 0,
+        "candidates": 0,
+        "filtered": 0,
+        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+      },
+      "detail": {
+        "attempted": 0,
+        "ok": 0,
+        "failed": 0,
+        "blocked": 0
+      },
+      "attachment": {
+        "attempted": 0,
+        "ok": 0,
+        "blocked": 0,
+        "failed": 0,
+        "skipped_old": 0,
+        "skipped_unchanged": 0
+      },
+      "parse": {
+        "ok": 0,
+        "failed": 0
+      },
+      "results": {
+        "P0": 0,
+        "P1": 0,
+        "P2": 0,
+        "P3": 0,
+        "duplicate": 0,
+        "new": 0,
+        "changed": 0
+      },
+      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "errors": [],
+      "state": "error"
     },
     {
       "id": "khgm",
@@ -568,14 +565,5 @@
       "state": null
     }
   ],
-  "hospital_changes": [
-    {
-      "change_id": "d417983270e1191d",
-      "type": "rejected",
-      "priority": null,
-      "notify_eligible": false,
-      "hospital_id": null,
-      "reason": "unmatched_project"
-    }
-  ]
+  "hospital_changes": []
 }
