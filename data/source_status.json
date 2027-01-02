@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T22:22:23Z",
+  "updated_at": "2027-01-02T02:46:52Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2027-01-01T22:22:23Z",
+  "last_discovery_at": "2027-01-02T02:46:52Z",
   "critical_failure": false,
   "sources": [
     {
@@ -64,7 +64,7 @@
         "filtered": 31,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 7
+        "known_skipped": 276
       },
       "detail": {
         "attempted": 20,
@@ -87,11 +87,11 @@
       "results": {
         "P0": 2,
         "P1": 0,
-        "P2": 13,
-        "P3": 39,
-        "duplicate": 2,
-        "new": 0,
-        "changed": 53
+        "P2": 3,
+        "P3": 101,
+        "duplicate": 3,
+        "new": 57,
+        "changed": 48
       },
       "zero_reason": null,
       "errors": [],
@@ -110,7 +110,7 @@
         "filtered": 17,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 54
+        "known_skipped": 98
       },
       "detail": {
         "attempted": 20,
@@ -123,8 +123,8 @@
         "ok": 5,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 91,
-        "skipped_unchanged": 10
+        "skipped_old": 124,
+        "skipped_unchanged": 0
       },
       "parse": {
         "ok": 25,
@@ -133,11 +133,11 @@
       "results": {
         "P0": 1,
         "P1": 0,
-        "P2": 5,
-        "P3": 32,
-        "duplicate": 2,
-        "new": 8,
-        "changed": 30
+        "P2": 1,
+        "P3": 30,
+        "duplicate": 7,
+        "new": 24,
+        "changed": 8
       },
       "zero_reason": null,
       "errors": [],
@@ -155,11 +155,12 @@
         "candidates": 231,
         "filtered": 1,
         "error": null,
-        "pages_ok": 1
+        "pages_ok": 1,
+        "known_skipped": 186
       },
       "detail": {
-        "attempted": 20,
-        "ok": 20,
+        "attempted": 12,
+        "ok": 12,
         "failed": 0,
         "blocked": 0
       },
@@ -168,21 +169,21 @@
         "ok": 0,
         "blocked": 0,
         "failed": 0,
-        "skipped_old": 68,
-        "skipped_unchanged": 8
+        "skipped_old": 14,
+        "skipped_unchanged": 4
       },
       "parse": {
-        "ok": 20,
+        "ok": 12,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 0,
-        "P2": 20,
-        "P3": 4,
+        "P2": 11,
+        "P3": 34,
         "duplicate": 0,
-        "new": 0,
-        "changed": 24
+        "new": 34,
+        "changed": 11
       },
       "zero_reason": "gercek_sifir: aday belgeler arşiv (P2) veya ret (P3) olarak sınıflandı",
       "errors": [],
@@ -246,11 +247,11 @@
         "filtered": 11,
         "error": null,
         "pages_ok": 6,
-        "known_skipped": 5
+        "known_skipped": 6
       },
       "detail": {
-        "attempted": 8,
-        "ok": 8,
+        "attempted": 7,
+        "ok": 7,
         "failed": 0,
         "blocked": 0
       },
@@ -263,17 +264,17 @@
         "skipped_unchanged": 3
       },
       "parse": {
-        "ok": 12,
+        "ok": 11,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 2,
-        "P2": 1,
+        "P2": 0,
         "P3": 71,
         "duplicate": 5,
         "new": 61,
-        "changed": 8
+        "changed": 7
       },
       "zero_reason": null,
       "errors": [],
@@ -292,11 +293,11 @@
         "filtered": 453,
         "error": null,
         "pages_ok": 1,
-        "known_skipped": 2
+        "known_skipped": 4
       },
       "detail": {
-        "attempted": 15,
-        "ok": 15,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
@@ -309,27 +310,20 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 17,
+        "ok": 22,
         "failed": 0
       },
       "results": {
         "P0": 0,
         "P1": 1,
-        "P2": 9,
-        "P3": 46,
-        "duplicate": 5,
-        "new": 42,
-        "changed": 9
+        "P2": 14,
+        "P3": 58,
+        "duplicate": 6,
+        "new": 53,
+        "changed": 14
       },
       "zero_reason": null,
-      "errors": [
-        {
-          "stage": "budget",
-          "url": "https://www.saglik.gov.tr/is-ilanlari/",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
+      "errors": [],
       "state": "ok"
     },
     {

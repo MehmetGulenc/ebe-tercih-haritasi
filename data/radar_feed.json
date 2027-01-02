@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T22:22:23Z",
+  "updated_at": "2027-01-02T02:46:52Z",
   "date_fields": [
     "published_at",
     "event_date",
@@ -15,10 +15,10 @@
     "P0": 1,
     "P1": 3,
     "P2": 343,
-    "P3": 518
+    "P3": 636
   },
   "verified_count": 4,
-  "rejected_total": 518,
+  "rejected_total": 636,
   "rejection_breakdown": {
     "hastane_routine_progress": 1,
     "vatandas_hizmeti_istihdam_degil": 5,
@@ -2120,7 +2120,7 @@
       "legacy_ids": [],
       "content_hash": "a500a00f34442508",
       "first_seen_at": "2026-12-29T16:50:54Z",
-      "last_checked_at": "2027-01-01T22:22:23Z",
+      "last_checked_at": "2027-01-02T02:46:52Z",
       "last_changed_at": "2026-12-29T16:50:54Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2025/5: 805 EBE; bu dönem 3239 (+2434).",
       "priority": "P0",
@@ -2199,9 +2199,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "b2df7efb2a104d61",
+      "content_hash": "75cb7a5a118bdd46",
       "first_seen_at": "2026-12-29T22:30:18Z",
-      "last_checked_at": "2027-01-01T22:22:23Z",
+      "last_checked_at": "2027-01-02T02:46:52Z",
       "last_changed_at": "2026-12-29T22:30:18Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P1",
@@ -2289,9 +2289,9 @@
       "legacy_ids": [
         "arch-2026-38bin"
       ],
-      "content_hash": "42f22fb58ac3df1c",
+      "content_hash": "118a0f061a0098ad",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-01T22:22:23Z",
+      "last_checked_at": "2027-01-02T02:46:52Z",
       "last_changed_at": "2026-12-16T09:54:49Z",
       "change": "Değişti: published_at: None → 2026-12-16; event_date: None → 2026-12-16",
       "previous_values": {
@@ -4507,7 +4507,7 @@
       "legacy_ids": [],
       "content_hash": "a500a00f34442508",
       "first_seen_at": "2026-12-29T16:50:54Z",
-      "last_checked_at": "2027-01-01T22:22:23Z",
+      "last_checked_at": "2027-01-02T02:46:52Z",
       "last_changed_at": "2026-12-29T16:50:54Z",
       "change": "Önceki Sağlık Bakanlığı alımı KPSS-2025/5: 805 EBE; bu dönem 3239 (+2434).",
       "priority": "P0",
@@ -4586,9 +4586,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "b2df7efb2a104d61",
+      "content_hash": "75cb7a5a118bdd46",
       "first_seen_at": "2026-12-29T22:30:18Z",
-      "last_checked_at": "2027-01-01T22:22:23Z",
+      "last_checked_at": "2027-01-02T02:46:52Z",
       "last_changed_at": "2026-12-29T22:30:18Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P1",
@@ -4676,9 +4676,9 @@
       "legacy_ids": [
         "arch-2026-38bin"
       ],
-      "content_hash": "42f22fb58ac3df1c",
+      "content_hash": "118a0f061a0098ad",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-01T22:22:23Z",
+      "last_checked_at": "2027-01-02T02:46:52Z",
       "last_changed_at": "2026-12-16T09:54:49Z",
       "change": "Değişti: published_at: None → 2026-12-16; event_date: None → 2026-12-16",
       "previous_values": {
