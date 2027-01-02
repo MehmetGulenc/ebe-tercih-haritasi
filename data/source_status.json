@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T09:42:42Z",
+  "updated_at": "2027-01-02T16:41:24Z",
   "discover": true,
   "scan_ok": true,
-  "last_discovery_at": "2027-01-02T09:42:42Z",
+  "last_discovery_at": "2027-01-02T16:41:24Z",
   "critical_failure": false,
   "sources": [
     {
@@ -120,14 +120,14 @@
       },
       "attachment": {
         "attempted": 5,
-        "ok": 3,
+        "ok": 4,
         "blocked": 0,
-        "failed": 2,
+        "failed": 1,
         "skipped_old": 114,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 23,
+        "ok": 24,
         "failed": 0
       },
       "results": {
@@ -143,12 +143,7 @@
       "errors": [
         {
           "stage": "attachment",
-          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-6aqtc2-29124432.pdf",
-          "error": "ağ hatası: RemoteDisconnected"
-        },
-        {
-          "stage": "attachment",
-          "url": "https://dokuman.osym.gov.tr/web/2026/12/tablo-3-lisans-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-9h81io-16151244.pdf",
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
           "error": "ağ hatası: RemoteDisconnected"
         }
       ],
@@ -258,7 +253,7 @@
         "filtered": 11,
         "error": null,
         "pages_ok": 6,
-        "known_skipped": 2
+        "known_skipped": 6
       },
       "detail": {
         "attempted": 7,
@@ -282,20 +277,13 @@
         "P0": 0,
         "P1": 2,
         "P2": 0,
-        "P3": 43,
-        "duplicate": 2,
-        "new": 36,
+        "P3": 71,
+        "duplicate": 5,
+        "new": 61,
         "changed": 7
       },
       "zero_reason": null,
-      "errors": [
-        {
-          "stage": "budget",
-          "url": "https://yhgm.saglik.gov.tr/TR%2C10084/duyurular.html",
-          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
-        }
-      ],
-      "budget_exhausted": true,
+      "errors": [],
       "state": "ok"
     },
     {
@@ -305,42 +293,44 @@
       "scope": "Bakanlık iş ilanları",
       "critical": false,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        "ok": true,
+        "links": 1019,
+        "candidates": 566,
+        "filtered": 453,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 4
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 2,
+        "ok": 2,
         "blocked": 0,
         "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 22,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "P1": 1,
+        "P2": 14,
+        "P3": 58,
+        "duplicate": 6,
+        "new": 53,
+        "changed": 14
       },
-      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "zero_reason": null,
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "saglik",
@@ -349,42 +339,44 @@
       "scope": "Bakanlık ana sayfa bağlantıları (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        "ok": true,
+        "links": 1019,
+        "candidates": 566,
+        "filtered": 453,
+        "error": null,
+        "pages_ok": 1,
+        "known_skipped": 57
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 20,
+        "ok": 20,
         "failed": 0,
         "blocked": 0
       },
       "attachment": {
-        "attempted": 0,
-        "ok": 0,
+        "attempted": 2,
+        "ok": 2,
         "blocked": 0,
         "failed": 0,
         "skipped_old": 0,
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 22,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
+        "P1": 1,
+        "P2": 14,
+        "P3": 5,
+        "duplicate": 20,
         "new": 0,
         "changed": 0
       },
-      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
+      "zero_reason": null,
       "errors": [],
-      "state": "error"
+      "state": "ok"
     },
     {
       "id": "sygm",
@@ -393,16 +385,17 @@
       "scope": "Sağlık yatırımları (yalnız keşif)",
       "critical": false,
       "discovery": {
-        "ok": false,
-        "links": 0,
-        "candidates": 0,
-        "filtered": 0,
-        "error": "koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek"
+        "ok": true,
+        "links": 51,
+        "candidates": 36,
+        "filtered": 15,
+        "error": null,
+        "pages_ok": 1
       },
       "detail": {
-        "attempted": 0,
-        "ok": 0,
-        "failed": 0,
+        "attempted": 7,
+        "ok": 6,
+        "failed": 1,
         "blocked": 0
       },
       "attachment": {
@@ -414,21 +407,33 @@
         "skipped_unchanged": 0
       },
       "parse": {
-        "ok": 0,
+        "ok": 6,
         "failed": 0
       },
       "results": {
         "P0": 0,
-        "P1": 0,
-        "P2": 0,
-        "P3": 0,
-        "duplicate": 0,
-        "new": 0,
-        "changed": 0
+        "P1": 1,
+        "P2": 4,
+        "P3": 28,
+        "duplicate": 1,
+        "new": 26,
+        "changed": 6
       },
-      "zero_reason": "kesif_hatasi: koşu zaman bütçesi aşıldı; sonraki koşuda devam edilecek",
-      "errors": [],
-      "state": "error"
+      "zero_reason": null,
+      "errors": [
+        {
+          "stage": "detail",
+          "url": "https://sygm.saglik.gov.tr/TR-33027/saglik-yatirimlari-atlasi.html",
+          "error": "ağ hatası: TimeoutError"
+        },
+        {
+          "stage": "budget",
+          "url": "https://sygm.saglik.gov.tr/",
+          "error": "koşu zaman bütçesi aşıldı; kalan adaylar sonraki koşuda"
+        }
+      ],
+      "budget_exhausted": true,
+      "state": "partial"
     },
     {
       "id": "khgm",
@@ -563,5 +568,14 @@
       "state": null
     }
   ],
-  "hospital_changes": []
+  "hospital_changes": [
+    {
+      "change_id": "d417983270e1191d",
+      "type": "rejected",
+      "priority": null,
+      "notify_eligible": false,
+      "hospital_id": null,
+      "reason": "unmatched_project"
+    }
+  ]
 }

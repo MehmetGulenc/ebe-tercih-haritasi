@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T09:42:42Z",
+  "updated_at": "2027-01-02T16:41:24Z",
   "records": [
     {
       "id": "ev-dfa67c817d8a",
@@ -67,7 +67,7 @@
       "legacy_ids": [],
       "content_hash": "d88ac8f8492b03a0",
       "first_seen_at": "2026-12-28T17:58:49Z",
-      "last_checked_at": "2027-01-02T09:42:42Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-12-28T17:58:49Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -148,7 +148,7 @@
       "legacy_ids": [],
       "content_hash": "e45e4c6cf0575901",
       "first_seen_at": "2026-12-28T17:58:49Z",
-      "last_checked_at": "2027-01-02T09:42:42Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-12-28T17:58:49Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -324,9 +324,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "9cf699d26f0a822a",
+      "content_hash": "c2efe06e77f46f3b",
       "first_seen_at": "2026-12-12T10:41:16Z",
-      "last_checked_at": "2026-12-27T20:50:07Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-12-12T10:41:16Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -489,9 +489,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "36d880b817462da3",
+      "content_hash": "dae3d9ead3ee8092",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-27T20:50:07Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -1382,7 +1382,7 @@
           "value": null,
           "claim": null,
           "quote": "Şehir Hastaneleri Tanıtım Filmleri",
-          "locator": "HTML içerik ¶19"
+          "locator": "HTML içerik ¶18"
         },
         "document_type": "yatirim_haberi",
         "previous_target": null,
@@ -1391,6 +1391,15 @@
         "rows_sample": []
       },
       "evidence": [
+        {
+          "url": "https://sygm.saglik.gov.tr/TR-88962/2026-yili-yatirim-programi.html",
+          "doc_title": "2026 Yılı Yatırım Programı",
+          "doc_date": "2026-02-19",
+          "locator": "HTML içerik ¶18",
+          "quote": "Şehir Hastaneleri Tanıtım Filmleri",
+          "doc_type": "html",
+          "publisher": "Sağlık Bakanlığı SYGM"
+        },
         {
           "url": "https://sygm.saglik.gov.tr/TR-88962/2026-yili-yatirim-programi.html",
           "doc_title": "2026 Yılı Yatırım Programı",
@@ -1406,9 +1415,9 @@
       "legacy_ids": [
         "714cd95f8530"
       ],
-      "content_hash": "0d5942007bdee499",
+      "content_hash": "ec841a635dcb74b3",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-26T07:55:01Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -8582,9 +8591,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "48dd0bd740a04845",
+      "content_hash": "0ba1990a64267e04",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-26T07:55:01Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -27405,7 +27414,7 @@
       "schema_version": 2,
       "title": "Halk Sağlığı Alanında Haşerelere Karşı İlaçlama Usul ve Esasları Hakkında Yönetmelik",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik_is_ilanlari",
+      "source_id": "saglik",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/185/0/ythaseremucadeledoc.doc?_tag1=7E2CB5B577CEE182BF88656345C97F5DD779DBC3",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/185/0/ythaseremucadeledoc.doc?_tag1=7E2CB5B577CEE182BF88656345C97F5DD779DBC3"
@@ -27442,7 +27451,7 @@
       "legacy_ids": [],
       "content_hash": "7e2cb5b577cee182",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T02:46:52Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -28019,7 +28028,7 @@
       "schema_version": 2,
       "title": "Kanser Erken Teşhis ve Tarama Merkezleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik_is_ilanlari",
+      "source_id": "saglik",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/257/0/kansererkenteshisvetaramamerkeziyonetmelikdegisikligizip.zip?_tag1=364FDAE2D8B6CD7707334108EDB116B93652F208",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/257/0/kansererkenteshisvetaramamerkeziyonetmelikdegisikligizip.zip?_tag1=364FDAE2D8B6CD7707334108EDB116B93652F208"
@@ -28056,7 +28065,7 @@
       "legacy_ids": [],
       "content_hash": "364fdae2d8b6cd77",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T02:46:52Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -28624,7 +28633,7 @@
       "schema_version": 2,
       "title": "Sağlik Bakanlıgı Teftiş Kurulu Yönetmeliği (23 Ağustos 2022 tarih ve 31932 sayılı Resmi Gazete)",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik_is_ilanlari",
+      "source_id": "saglik",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/43885/0/saglik-bakanligi-teftis-kurulu-baskanligi-yonetmelikpdf.pdf?_tag1=79377CCBB54D6C8502490ED65039F9C4ACC7F806",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/43885/0/saglik-bakanligi-teftis-kurulu-baskanligi-yonetmelikpdf.pdf?_tag1=79377CCBB54D6C8502490ED65039F9C4ACC7F806"
@@ -28671,7 +28680,7 @@
       "legacy_ids": [],
       "content_hash": "79377ccbb54d6c85",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T02:46:52Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -28778,7 +28787,7 @@
       "schema_version": 2,
       "title": "Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik_is_ilanlari",
+      "source_id": "saglik",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/336/0/ozel-hastdoc.doc?_tag1=DA2529B03C57723D2E377DACA2EC847223B8C492",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/336/0/ozel-hastdoc.doc?_tag1=DA2529B03C57723D2E377DACA2EC847223B8C492"
@@ -28823,7 +28832,7 @@
       "legacy_ids": [],
       "content_hash": "da2529b03c57723d",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T02:46:52Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -28932,7 +28941,7 @@
       "schema_version": 2,
       "title": "Sağlık Bakanlığı Hizmetiçi Eğitim Yönetmeliği",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik_is_ilanlari",
+      "source_id": "saglik",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/214/0/saglik-bakanligi-hizmet-ici-egitim-yonetmeligi-son-degisiklik-31122012-36239pdf.pdf?_tag1=8C2B4F9B68735D459BBA309A11D9028C42AC85E9",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/214/0/saglik-bakanligi-hizmet-ici-egitim-yonetmeligi-son-degisiklik-31122012-36239pdf.pdf?_tag1=8C2B4F9B68735D459BBA309A11D9028C42AC85E9"
@@ -28979,7 +28988,7 @@
       "legacy_ids": [],
       "content_hash": "8c2b4f9b68735d45",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T02:46:52Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -29155,7 +29164,7 @@
       "schema_version": 2,
       "title": "Diş Protez Laboratuvarları Yönetmeliğinde Değişiklik Yapılması Hakkında Yönetmelik",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik_is_ilanlari",
+      "source_id": "saglik",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/349/0/dis-protez-lab-yonetmelik-degisikligi-ve-ekleri-2pdf.pdf?_tag1=65F736CD63E01888B522866AB41E1A336442762B",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/349/0/dis-protez-lab-yonetmelik-degisikligi-ve-ekleri-2pdf.pdf?_tag1=65F736CD63E01888B522866AB41E1A336442762B"
@@ -29202,7 +29211,7 @@
       "legacy_ids": [],
       "content_hash": "65f736cd63e01888",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T02:46:52Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -29320,7 +29329,7 @@
       "schema_version": 2,
       "title": "Sağlık Bakanlığı Sicil Amirleri Yönetmeliği",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik_is_ilanlari",
+      "source_id": "saglik",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/211/0/1626pdf.pdf?_tag1=7C4353BD5B2A68E21DF9108D41951E8147F2264C",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/167/0/ytsicilpdf.pdf?_tag1=64F572D07D63545B45D5992453935C14159A8B8E",
@@ -29377,7 +29386,7 @@
       "legacy_ids": [],
       "content_hash": "7c4353bd5b2a68e2",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T02:46:52Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -29640,7 +29649,7 @@
       "schema_version": 2,
       "title": "Hemşirelik Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik_is_ilanlari",
+      "source_id": "saglik",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/345/0/hemsirelik-yonetmeligidoc.doc?_tag1=550EECA704D37A58D24129382C63E3142B73D860",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/345/0/hemsirelik-yonetmeligidoc.doc?_tag1=550EECA704D37A58D24129382C63E3142B73D860"
@@ -29677,7 +29686,7 @@
       "legacy_ids": [],
       "content_hash": "550eeca704d37a58",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T02:46:52Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -30094,7 +30103,7 @@
       "schema_version": 2,
       "title": "Sağlık Bakanlığı Trafik Hizmetleri Döner Sermaye İşletme Yönetmeliği",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik_is_ilanlari",
+      "source_id": "saglik",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4817&MevzuatTur=7&MevzuatTertip=5",
       "urls": [
         "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4817&MevzuatTur=7&MevzuatTertip=5"
@@ -30129,9 +30138,9 @@
       "missing_evidence_reason": "Belge metni yalnız başlıktan ibaret.",
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "9f1aca7b46382dc1",
+      "content_hash": "8ddd8a2fa061ed5d",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T02:46:52Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -30792,7 +30801,7 @@
       "schema_version": 2,
       "title": "Sağlık Bakanlığı Hizmet İçi Eğitim Yönetmeliği",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik_is_ilanlari",
+      "source_id": "saglik",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/279/0/hieyonetmelikpdf.pdf?_tag1=C339AB31601F8788C7E99E9F0226615A447DD924",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/279/0/hieyonetmelikpdf.pdf?_tag1=C339AB31601F8788C7E99E9F0226615A447DD924"
@@ -30839,7 +30848,7 @@
       "legacy_ids": [],
       "content_hash": "c339ab31601f8788",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T02:46:52Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -31035,7 +31044,7 @@
       "schema_version": 2,
       "title": "Kordon Kanı Bankacılığı Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik_is_ilanlari",
+      "source_id": "saglik",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/272/0/kordonyonetmelikdoc.doc?_tag1=23815B2B7B36770F71827E00A440A1A8E20D3DFD",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/272/0/kordonyonetmelikdoc.doc?_tag1=23815B2B7B36770F71827E00A440A1A8E20D3DFD"
@@ -31072,7 +31081,7 @@
       "legacy_ids": [],
       "content_hash": "23815b2b7b36770f",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T02:46:52Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -31526,7 +31535,7 @@
       "schema_version": 2,
       "title": "Kanser Kayıt Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik_is_ilanlari",
+      "source_id": "saglik",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/262/0/kanserkayitmerkeziyonetmelikdegisikligizip.zip?_tag1=C78DA52F67FAB342D6CAA534E35BA831EF439D83",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/262/0/kanserkayitmerkeziyonetmelikdegisikligizip.zip?_tag1=C78DA52F67FAB342D6CAA534E35BA831EF439D83"
@@ -31563,7 +31572,7 @@
       "legacy_ids": [],
       "content_hash": "c78da52f67fab342",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T02:46:52Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -31740,7 +31749,7 @@
       "schema_version": 2,
       "title": "Sağlık Bakanlığına Bağlı Eğitim Kurumlarını Hizmete Açma , Kapatma ve Bunlara Ad Verme Usul ve Esaslarına ...",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik_is_ilanlari",
+      "source_id": "saglik",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/164/0/ytacmakapamapdf.pdf?_tag1=C5A37C811D5D404E8B9DCE5D5FD2D18BBDC3AF95",
       "urls": [
         "https://dosyasb.saglik.gov.tr/Eklenti/164/0/ytacmakapamapdf.pdf?_tag1=C5A37C811D5D404E8B9DCE5D5FD2D18BBDC3AF95"
@@ -31787,7 +31796,7 @@
       "legacy_ids": [],
       "content_hash": "c5a37c811d5d404e",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T02:46:52Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P2",
@@ -32226,7 +32235,7 @@
       "schema_version": 2,
       "title": "Sözleşmeli Sağlık Personeli Atama ve Nakil Yönetmeliği",
       "publisher": "T.C. Sağlık Bakanlığı",
-      "source_id": "saglik_is_ilanlari",
+      "source_id": "saglik",
       "source_url": "https://dosyasb.saglik.gov.tr/Eklenti/223/0/1631pdf.pdf?_tag1=31740D45EB8ADCE2EC916C7DD484C2A3BC0CDA01",
       "urls": [
         "https://www.saglik.gov.tr/TR-10455/sozlesmeli-saglik-personeli-atama-ve-nakil-yonetmeligi.html",
@@ -32286,7 +32295,7 @@
       ],
       "content_hash": "31740d45eb8adce2",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T02:46:52Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -32641,25 +32650,24 @@
         "previous_target": null,
         "verified_source": true,
         "legacy": false,
-        "rows_sample": [],
-        "pdf_titles_page1": []
+        "rows_sample": []
       },
       "evidence": [
+        {
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/tablo-3-lisans-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-9h81io-16151244.pdf",
+          "doc_title": "TABLO-3. Lisans Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar",
+          "doc_date": "2026-12-17",
+          "locator": "PDF s. 20",
+          "quote": "302012530 76328 EGE ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL EBE İZMİR BORNOVA - MERKEZ 10 4603",
+          "doc_type": "pdf",
+          "publisher": "ÖSYM"
+        },
         {
           "url": "https://dokuman.osym.gov.tr/web/2026/12/lisans-mezunlari-cin-nitelik-kodlari-yas7q7-16152004.pdf",
           "doc_title": "Lisans Mezunları İçin Nitelik Kodları",
           "doc_date": "2026-12-17",
           "locator": "PDF s. 16",
           "quote": "4603 Ebelik lisans programından mezun olmak. 3155",
-          "doc_type": "pdf",
-          "publisher": "ÖSYM"
-        },
-        {
-          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
-          "doc_title": "Genel Bilgiler",
-          "doc_date": "2026-12-17",
-          "locator": "PDF s. 1",
-          "quote": "KAMU PERSONEL SEÇME SINAVI KPSS-2026/2 TERCİH KILAVUZU ADAYLARIN DİKKATİNE! 1) Adayların tercih işlemini tamamlamadan önce, tercih etmek istediği tüm kadro ve pozisyonların koşullarını dikkatle incelemeleri, koşullarını taşımadıkları kadro ve pozisyonlardan tercih yapmamaları son derece önemlidir. 2",
           "doc_type": "pdf",
           "publisher": "ÖSYM"
         },
@@ -32673,11 +32681,11 @@
           "publisher": "ÖSYM"
         },
         {
-          "url": "https://dokuman.osym.gov.tr/web/2026/12/tablo-3-lisans-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-9h81io-16151244.pdf",
-          "doc_title": "TABLO-3. Lisans Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar",
+          "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
+          "doc_title": "Genel Bilgiler",
           "doc_date": "2026-12-17",
-          "locator": "PDF s. 20",
-          "quote": "302012530 76328 EGE ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL EBE İZMİR BORNOVA - MERKEZ 10 4603",
+          "locator": "PDF s. 1",
+          "quote": "KAMU PERSONEL SEÇME SINAVI KPSS-2026/2 TERCİH KILAVUZU ADAYLARIN DİKKATİNE! 1) Adayların tercih işlemini tamamlamadan önce, tercih etmek istediği tüm kadro ve pozisyonların koşullarını dikkatle incelemeleri, koşullarını taşımadıkları kadro ve pozisyonlardan tercih yapmamaları son derece önemlidir. 2",
           "doc_type": "pdf",
           "publisher": "ÖSYM"
         },
@@ -32696,7 +32704,7 @@
       "legacy_ids": [],
       "content_hash": "215a3d4d6add3cea",
       "first_seen_at": "2026-12-17T14:30:37Z",
-      "last_checked_at": "2027-01-02T09:42:42Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-12-18T14:10:38Z",
       "change": "Değişti: priority: P1 → P3; decision: live → reject",
       "previous_values": {
@@ -33257,7 +33265,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T09:42:42Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33352,9 +33360,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "9ffc62b113f47099",
+      "content_hash": "e391fb8cb0569f49",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T09:42:42Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33430,9 +33438,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "b8d87a828cddd5fd",
+      "content_hash": "d6fedbbf31dd758a",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T09:42:42Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33500,7 +33508,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T09:42:42Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33568,7 +33576,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T09:42:42Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33636,7 +33644,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2027-01-01T00:50:29Z",
-      "last_checked_at": "2027-01-02T09:42:42Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2027-01-01T00:50:29Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33704,7 +33712,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2027-01-01T00:50:29Z",
-      "last_checked_at": "2027-01-02T09:42:42Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2027-01-01T00:50:29Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33772,7 +33780,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2027-01-01T00:50:29Z",
-      "last_checked_at": "2027-01-02T09:42:42Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2027-01-01T00:50:29Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33840,7 +33848,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T09:42:42Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33908,7 +33916,7 @@
       "legacy_ids": [],
       "content_hash": null,
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T09:42:42Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -33984,9 +33992,9 @@
         "trabzon-sehir"
       ],
       "legacy_ids": [],
-      "content_hash": "4f6cdb280cd2836c",
+      "content_hash": "ed255a0f15a4697b",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2026-12-27T20:50:07Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -38214,9 +38222,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "d93f6e8d9259b97d",
+      "content_hash": "ac7d4e2ecb221a81",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T09:42:42Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -39788,9 +39796,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "d6131aac95958cc4",
+      "content_hash": "7944ac2c10ed0a6c",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T09:42:42Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -42123,9 +42131,9 @@
       "missing_evidence_reason": null,
       "hospital_ids": [],
       "legacy_ids": [],
-      "content_hash": "27868a71d284a6fd",
+      "content_hash": "aa6bec86377fc44b",
       "first_seen_at": "2026-11-30T00:18:23Z",
-      "last_checked_at": "2027-01-02T09:42:42Z",
+      "last_checked_at": "2027-01-02T16:41:24Z",
       "last_changed_at": "2026-11-30T00:18:23Z",
       "change": "İlk kez tespit edildi.",
       "priority": "P3",
@@ -61744,7 +61752,7 @@
         "doc_type": "html"
       },
       "seed": false,
-      "verified_at": "2027-01-02T09:42:42Z",
+      "verified_at": "2027-01-02T16:41:24Z",
       "status": "verified"
     },
     {
@@ -61761,7 +61769,7 @@
         "doc_type": "html"
       },
       "seed": false,
-      "verified_at": "2027-01-02T09:42:42Z",
+      "verified_at": "2027-01-02T16:41:24Z",
       "status": "verified"
     }
   ]
